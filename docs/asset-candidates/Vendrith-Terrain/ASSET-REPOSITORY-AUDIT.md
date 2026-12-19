@@ -67,3 +67,26 @@ All TER-001 through TER-011 payload folders now sit directly under this single `
 - Moved the corrected candidate ZIP, byte-preserved, to _source-archives/candidate-deliveries/ rather than mixing it with approved/custody archives.
 - Preserved all pre-existing TER-014 preparation files (including initial briefs, Gemini prompts, and the brief-only owner approval record) under _documentation/TER-014/production-preparation/.
 - Updated the terrain directory index. TER-014 remains PRODUCTION CANDIDATE — RELEASE HOLD; no runtime integration or Git operation was performed.
+
+
+## 8. Current-state index addendum (2026-12-19)
+
+This dated addendum updates the administrative index only. Sections 1–7 above remain the original 2026-12-10 organization audit and are not rewritten as current inventory claims. For the current consolidated TER-001–TER-018 inventory, integrity results, owner decisions, compatibility screening, and runtime distinctions, see [`_documentation/CONSOLIDATED-AUDIT-TER-001-TER-018-2026-12-19.md`](_documentation/CONSOLIDATED-AUDIT-TER-001-TER-018-2026-12-19.md). The terrain root [`README.md`](README.md) is the navigation index.
+
+### TER-015 current status
+
+- Owner-approved candidate: v3 only, exact SHA-256 `80881df8ee403a28921c379038ca09181ec9c3919e17d51a4548bc11634ae2f3` (approval dated 2026-12-18).
+- Seamless/repetition QA: CONDITIONAL PASS; renderer: NOT SUPPORTED / NOT INTEGRATED; license/rights: UNKNOWN / NOT CLEARED; release: HOLD.
+- An exact-hash copy was observed in `assets/terrain/mud/mud_base.png` during the 2026-12-19 audit. No application/renderer reference was found; file presence is not integration.
+- Current status records: `TER-015/documentation/RELEASE-STATUS.md` and `TER-015/documentation/STATUS-RECONCILIATION-2026-12-19.md`.
+
+### TER-017 current status
+
+- Owner-approved candidate: rev6 only, exact SHA-256 `c39552a3e64b54cbef512878545625ae88a1fbbd7ab1c098a31e4a477d621290` (approval dated 2026-12-18).
+- Independent technical QA and visual screening: COMPLETE; cross-asset screening completed 2026-12-19 with Stone–Gravel and Dirt–Mud retained as visual watch pairs; 32×32 editor-context review remains open.
+- License/rights: UNKNOWN / NOT CLEARED; runtime integration: NOT AUTHORIZED; release: HOLD.
+- Current status records: `TER-017/documentation/RELEASE-STATUS.md` and `TER-017/documentation/STATUS-RECONCILIATION-2026-12-19.md`.
+
+### Record preservation
+
+Historical QA reports retain their original wording and findings. This addendum and the per-asset status reconciliations supersede stale owner-pending summary text only where an exact-hash owner approval record exists. No master PNG, ZIP archive, QA report, provenance record, source generator, or checksum manifest was changed by this documentation update.

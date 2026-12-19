@@ -5,7 +5,7 @@
 - **Asset Pack:** Vendrith Map Asset Pack — Terrain Pack v1.1
 - **Target Repository:** `rakarakaa775/Map-editor-vendrith`
 - **Terrain Standard:** `docs/standards/terrain-asset-standard.md`
-- **Status:** **PRODUCTION CANDIDATE — PENDING INDEPENDENT QA AND OWNER APPROVAL**
+- **Current Status:** **OWNER-APPROVED CANDIDATE (v3) — RELEASE HOLD**
 
 ---
 
@@ -13,7 +13,7 @@
 
 ```text
 TER-015-Mud-Base/
-├── TER-015-mud-base.png                  # Final 64x64 RGBA seamless terrain tile (unchanged v2)
+├── TER-015-mud-base.png                  # Preserved historical v2 source; not the selected revision
 ├── documentation/
 │   ├── production_report.md              # Full production methodology, runtime spec, and audit summary
 │   ├── technical_qa_report.md            # Technical checks (resolution, alpha, colors, seams, SHA-256, repro)
@@ -43,15 +43,19 @@ TER-015-Mud-Base/
 - **Format & Color Mode:** `PNG`, `RGBA`, `Alpha = 255` (fully opaque)
 - **Projection & Style:** Orthographic top-down HD pixel art
 - **Unique Colors:** `8` discrete earthy mud colors
-- **PNG SHA-256:** `bd3f44aa38a255f5c46dfce51ae34714eeafb109970a75b5b5db341007ef908e` (unchanged from `v2`)
+- **Historical v2 PNG SHA-256:** `bd3f44aa38a255f5c46dfce51ae34714eeafb109970a75b5b5db341007ef908e`
+- **Current owner-approved v3 PNG SHA-256:** `80881df8ee403a28921c379038ca09181ec9c3919e17d51a4548bc11634ae2f3`
 
 ## 3. Tile Usage & Integration Notes
 - Designed as a **seamless base terrain tile** (`intended_use: "Seamless terrain tile"`, `semantic_key: "terrain.base.mud"`).
 - Render each `64 × 64` source tile into a single `32 × 32` logical map cell (`2:1` pixel density) using strict `nearest-neighbor` sampling with `bilinear` and `bicubic` filtering disabled.
-- **Runtime Renderer Status:** `NOT TESTED` inside `rakarakaa775/Map-editor-vendrith`.
-- **Integration Gate:** This asset remains a **PRODUCTION CANDIDATE** only. Do not mark as approved, integrated, or runtime-ready until independent audit via Desktop Commander and owner approval are completed.
+- **Runtime Renderer Status:** `NOT SUPPORTED / NOT INTEGRATED` for mud in the 2026-12-18 renderer inspection. A later 2026-12-19 repository audit found an exact-hash v3 copy at `assets/terrain/mud/mud_base.png`, but no application/renderer reference. File presence is not renderer integration.
+- **Integration Gate:** v3 is owner-approved as an asset selection only. Do not mark integrated or runtime-ready until the terrain type/registry and renderer path are implemented and verified.
 
 ## 4. QA, Reproducibility & License Summary
 - **Technical QA:** `PASS` on format, dimensions, opacity, 8-color palette, edge/corner seamlessness, and byte-for-byte generator reproduction (`source/generate_ter015_mud_base.py`). Direct visual differentiation against `TER-002`, `TER-014`, and `TER-012` was completed on 2026-12-18 and passed; runtime renderer integration remains `NOT TESTED`.
 - **Visual QA & 3 × 3 Repetition Evaluation:** **`B. CONDITIONAL PASS — seamless tetapi repetisi cukup terlihat`** (see `documentation/visual_qa_report.md`).
-- **License Status:** `UNKNOWN` (repository license not verified in this environment).
+- **License Status:** `UNKNOWN / NOT CLEARED`.
+- **Owner decision:** v3 exact-hash approval recorded 2026-12-18; see `../variants/v3/OWNER-APPROVAL-ADDENDUM-2026-12-18.md`.
+- **Current gate summary:** seamless/repetition QA `CONDITIONAL PASS`; renderer `NOT SUPPORTED / NOT INTEGRATED`; license/rights `UNKNOWN / NOT CLEARED`; release `HOLD`.
+- Current reconciled status: `RELEASE-STATUS.md` and `STATUS-RECONCILIATION-2026-12-19.md`. Historical QA reports are preserved unchanged.
