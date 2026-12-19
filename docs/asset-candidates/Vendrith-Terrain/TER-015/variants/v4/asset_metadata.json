@@ -1,0 +1,45 @@
+{
+  "asset_id": "TER-015",
+  "variant": "v4",
+  "status": "ALTERNATE PRODUCTION CANDIDATE — PENDING OWNER REVIEW",
+  "source_file": "TER-015-mud-base-v4.png",
+  "resolution_px": [
+    64,
+    64
+  ],
+  "format": "PNG",
+  "color_mode": "RGBA",
+  "alpha_min": 255,
+  "alpha_max": 255,
+  "unique_colors": 8,
+  "sha256": "641113d531085130157659ab6dc9cae40002ecde07c0425259f6e38960214833",
+  "generator": "source/generate_ter015_mud_base_v4.py",
+  "seed": 2026121802,
+  "environment": {
+    "python": "3.14.2",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0"
+  },
+  "changes_from_v3": [
+    "Reduced broad low-frequency contribution",
+    "Expanded mid-frequency clod harmonics to diversify macro silhouettes",
+    "Added additional fold harmonics and clay variation frequencies"
+  ],
+  "qa": {
+    "png_decode": "PASS",
+    "dimensions": "PASS",
+    "rgba": "PASS",
+    "full_opacity": "PASS",
+    "palette_8_colors": "PASS",
+    "3x3_visual_review": "CONDITIONAL — periodic motifs still visible but less diagonal and more fragmented",
+    "reference_material_comparison": "NOT REPEATED",
+    "runtime_integration": "NOT TESTED",
+    "edge_jump_mean_rgb": {
+      "horizontal_seam": 6.51,
+      "vertical_seam": 5.432,
+      "horizontal_internal": 8.018,
+      "vertical_internal": 7.892
+    }
+  },
+  "license_status": "UNKNOWN"
+}

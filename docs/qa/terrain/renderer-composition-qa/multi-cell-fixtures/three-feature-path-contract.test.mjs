@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+const dir=path.dirname(new URL(import.meta.url).pathname);
+const contract=JSON.parse(fs.readFileSync(path.join(dir,'THREE-FEATURE-PATH-CONTRACT.json'),'utf8'));
+const metrics=JSON.parse(fs.readFileSync(path.join(dir,'TOPOLOGY-STRESS-METRICS.json'),'utf8'));
+const joins=Object.fromEntries(metrics.topologies.map(x=>[x.id,x]));
+test('contract is explicitly an adjacency path, not a three-way renderer junction',()=>{assert.equal(contract.status,'THREE_FEATURE_ADJACENCY_PATH_CONTRACT_ONLY_NOT_RENDERER_GOLDEN');assert.match(contract.placement,/no common pixel junction/);});
+test('outer-left TER-007 A → TER-004 A → TER-003 A path uses documented directed joins',()=>{const p=contract.paths.find(x=>x.id==='OUTER-LEFT-CORNER-RIDGE-FACE');assert.deepEqual(p.features,['TER-007-A','TER-004-A','TER-003-A']);assert.deepEqual(p.steps,['OUTER-LEFT-CORNER-TO-RIDGE','RIDGE-TO-FACE']);for(const id of p.steps)assert.ok(joins[id]);});
+test('inner-left TER-007 C → TER-004 A → TER-003 A path uses documented directed joins',()=>{const p=contract.paths.find(x=>x.id==='INNER-LEFT-CORNER-RIDGE-FACE');assert.deepEqual(p.features,['TER-007-C','TER-004-A','TER-003-A']);assert.deepEqual(p.steps,['INNER-LEFT-CORNER-TO-RIDGE','RIDGE-TO-FACE']);for(const id of p.steps)assert.ok(joins[id]);});
+test('all copied metrics exactly match the source topology measurements',()=>{for(const p of contract.paths)for(const j of p.measuredJoins){assert.equal(j.meanRgbDelta,joins[j.id].meanRgbDelta);assert.equal(j.maxChannelDelta,joins[j.id].maxChannelDelta);assert.equal(j.exactRgbPixels,joins[j.id].exactRgbPixels);}});
+test('TER-007 composite and unresolved geometry safeguards are explicit',()=>{assert.ok(contract.guards.some(x=>x.includes('not decomposed')));assert.ok(contract.guards.some(x=>x.includes('No logical occupancy')));assert.ok(contract.guards.some(x=>x.includes('not a simultaneous three-way pixel junction')));});
+test('exactly two supported three-feature paths are defined',()=>{assert.equal(contract.paths.length,2);for(const p of contract.paths){assert.equal(p.features.length,3);assert.equal(p.steps.length,2);}});

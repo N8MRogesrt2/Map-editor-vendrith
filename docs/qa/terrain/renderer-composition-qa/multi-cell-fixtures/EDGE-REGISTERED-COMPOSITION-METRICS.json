@@ -1,0 +1,193 @@
+{
+  "status": "SOURCE_EDGE_REGISTERED_COMPOSITION_ONLY_NOT_RENDERER_CALIBRATION",
+  "logicalTileSizeUsed": null,
+  "scaleUsed": 1,
+  "placementRule": "native 64px tiles placed edge-to-edge at exact source-edge contact; no overlap, crop, clipping, offset, or resampling",
+  "sourceAssets": {
+    "ridge": {
+      "file": "TER-004/TER-004-A.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "a6288244d0682263ff267b016b3dab691a36450074ba7d324e4673f542910436"
+    },
+    "face": {
+      "file": "TER-003/dirt_cliff_face_A_v4.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "fa0c6d81a2738edc174e7326b079ff2f1128a48a99015bc8089284d58d29eb53"
+    },
+    "foot": {
+      "file": "TER-005/TER-005-A.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "9f511bc375027cf6ed1b84e2ac4a2adc2bb2114b52272fa028b2502a1c856a50"
+    },
+    "cornerA": {
+      "file": "TER-007/TER-007-A.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "c5dc70f2b052622bfd5d932bf0bcc124603176f1d261e2891f8637aa563a8c7c"
+    },
+    "cornerB": {
+      "file": "TER-007/TER-007-B.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "8c6f9f897b18a099957173ea36b8ec9e106e928d37903cbcaf9feac4cf57080c"
+    },
+    "cornerC": {
+      "file": "TER-007/TER-007-C.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "317058624f7eac6bd47e21f2312a38b5d0fa2d944202de5519b7911e48e9ad48"
+    },
+    "cornerD": {
+      "file": "TER-007/TER-007-D.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "93ddcd9187b95a4115ad5d73fddeb95dec09613a9e20a76ea27a8546e627cf54"
+    }
+  },
+  "compositions": [
+    {
+      "id": "VERTICAL-RIDGE-FACE-FOOT",
+      "sequence": [
+        "TER-004-A",
+        "TER-003-A",
+        "TER-005-A"
+      ],
+      "relation": "TER-004 bottom contacts TER-003 top; TER-003 bottom contacts TER-005 top",
+      "placement": "native 64px edge-to-edge"
+    },
+    {
+      "id": "TER-007-HORIZONTAL-AUTHORED-JOINS",
+      "joins": [
+        {
+          "label": "TER-007-A right → TER-004-A left",
+          "first": {
+            "file": "TER-007/TER-007-A.png",
+            "edge": "right"
+          },
+          "second": {
+            "file": "TER-004/TER-004-A.png",
+            "edge": "left"
+          },
+          "meanRgbDelta": 4.703125,
+          "maxChannelDelta": 42,
+          "maxAlphaDelta": 0
+        },
+        {
+          "label": "TER-007-B left → TER-004-A right",
+          "first": {
+            "file": "TER-007/TER-007-B.png",
+            "edge": "left"
+          },
+          "second": {
+            "file": "TER-004/TER-004-A.png",
+            "edge": "right"
+          },
+          "meanRgbDelta": 4.208333333333333,
+          "maxChannelDelta": 32,
+          "maxAlphaDelta": 0
+        },
+        {
+          "label": "TER-007-C right → TER-004-A left",
+          "first": {
+            "file": "TER-007/TER-007-C.png",
+            "edge": "right"
+          },
+          "second": {
+            "file": "TER-004/TER-004-A.png",
+            "edge": "left"
+          },
+          "meanRgbDelta": 4.0625,
+          "maxChannelDelta": 32,
+          "maxAlphaDelta": 0
+        },
+        {
+          "label": "TER-007-D left → TER-004-A right",
+          "first": {
+            "file": "TER-007/TER-007-D.png",
+            "edge": "left"
+          },
+          "second": {
+            "file": "TER-004/TER-004-A.png",
+            "edge": "right"
+          },
+          "meanRgbDelta": 4.677083333333333,
+          "maxChannelDelta": 32,
+          "maxAlphaDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "TER-007-VERTICAL-AUTHORED-JOINS",
+      "joins": [
+        {
+          "label": "TER-007-C bottom → TER-007-B top",
+          "first": {
+            "file": "TER-007/TER-007-C.png",
+            "edge": "bottom"
+          },
+          "second": {
+            "file": "TER-007/TER-007-B.png",
+            "edge": "top"
+          },
+          "meanRgbDelta": 10.901041666666666,
+          "maxChannelDelta": 67,
+          "maxAlphaDelta": 0
+        },
+        {
+          "label": "TER-007-D bottom → TER-007-A top",
+          "first": {
+            "file": "TER-007/TER-007-D.png",
+            "edge": "bottom"
+          },
+          "second": {
+            "file": "TER-007/TER-007-A.png",
+            "edge": "top"
+          },
+          "meanRgbDelta": 12.015625,
+          "maxChannelDelta": 77,
+          "maxAlphaDelta": 0
+        }
+      ]
+    }
+  ],
+  "additionalVerticalStackEdgeMetrics": [
+    {
+      "label": "TER-004-A bottom → TER-003-A top",
+      "first": {
+        "file": "TER-004/TER-004-A.png",
+        "edge": "bottom"
+      },
+      "second": {
+        "file": "TER-003/dirt_cliff_face_A_v4.png",
+        "edge": "top"
+      },
+      "meanRgbDelta": 0,
+      "maxChannelDelta": 0,
+      "maxAlphaDelta": 0
+    },
+    {
+      "label": "TER-003-A bottom → TER-005-A top",
+      "first": {
+        "file": "TER-003/dirt_cliff_face_A_v4.png",
+        "edge": "bottom"
+      },
+      "second": {
+        "file": "TER-005/TER-005-A.png",
+        "edge": "top"
+      },
+      "meanRgbDelta": 10.265625,
+      "maxChannelDelta": 44,
+      "maxAlphaDelta": 0
+    }
+  ],
+  "limits": [
+    "A/B/C/D source variants are retained exactly as authored; no rotations or mirroring.",
+    "The 64px source-edge contact layout is not a logical-cell coordinate or renderer placement proposal.",
+    "No evidence is provided for sprite anchors, offsets, draw order, clipping, or multi-cell destination bounds.",
+    "Only selected representative A variants are used in the vertical stack; all 16 face/foot numeric pairings remain a separate compatibility set.",
+    "No runtime renderer or PixiJS was invoked."
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "status": "SOURCE_TOPOLOGY_STRESS_ONLY_NOT_RENDERER_GOLDEN",
+  "placement": "native 64x64 source canvas, exact edge-to-edge contact, no scale/crop/overlap/clip/rotation/mirroring",
+  "sourceAssets": {
+    "A": {
+      "file": "TER-007/TER-007-A.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "c5dc70f2b052622bfd5d932bf0bcc124603176f1d261e2891f8637aa563a8c7c"
+    },
+    "B": {
+      "file": "TER-007/TER-007-B.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "8c6f9f897b18a099957173ea36b8ec9e106e928d37903cbcaf9feac4cf57080c"
+    },
+    "C": {
+      "file": "TER-007/TER-007-C.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "317058624f7eac6bd47e21f2312a38b5d0fa2d944202de5519b7911e48e9ad48"
+    },
+    "D": {
+      "file": "TER-007/TER-007-D.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "93ddcd9187b95a4115ad5d73fddeb95dec09613a9e20a76ea27a8546e627cf54"
+    },
+    "R": {
+      "file": "TER-004/TER-004-A.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "a6288244d0682263ff267b016b3dab691a36450074ba7d324e4673f542910436"
+    },
+    "F": {
+      "file": "TER-003/dirt_cliff_face_A_v4.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "fa0c6d81a2738edc174e7326b079ff2f1128a48a99015bc8089284d58d29eb53"
+    },
+    "T": {
+      "file": "TER-005/TER-005-A.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "9f511bc375027cf6ed1b84e2ac4a2adc2bb2114b52272fa028b2502a1c856a50"
+    },
+    "G": {
+      "file": "TER-002/dirt_base_v2.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "c5ffea87b4dd5515801a49a2e6ee43c4bc5413e1acd952a13ad4499e43dddfc9"
+    }
+  },
+  "topologies": [
+    {
+      "id": "OUTER-HEADLAND-A-TO-B",
+      "a": "A",
+      "ae": "right",
+      "b": "B",
+      "be": "left",
+      "relation": "A right edge → B left edge",
+      "source": "TER-007 diagnostic: 2-tile headland connection",
+      "meanRgbDelta": 2.4322916666666665,
+      "maxChannelDelta": 42,
+      "exactRgbPixels": 51
+    },
+    {
+      "id": "INNER-ALCOVE-C-TO-D",
+      "a": "C",
+      "ae": "right",
+      "b": "D",
+      "be": "left",
+      "relation": "C right edge → D left edge",
+      "source": "TER-007 diagnostic: 2-tile alcove connection",
+      "meanRgbDelta": 3.15625,
+      "maxChannelDelta": 16,
+      "exactRgbPixels": 44
+    },
+    {
+      "id": "LEFT-TURN-C-OVER-B",
+      "a": "C",
+      "ae": "bottom",
+      "b": "B",
+      "be": "top",
+      "relation": "C bottom edge → B top edge",
+      "source": "TER-007 diagnostic: documented left vertical turn",
+      "meanRgbDelta": 10.901041666666666,
+      "maxChannelDelta": 67,
+      "exactRgbPixels": 12
+    },
+    {
+      "id": "RIGHT-TURN-D-OVER-A",
+      "a": "D",
+      "ae": "bottom",
+      "b": "A",
+      "be": "top",
+      "relation": "D bottom edge → A top edge",
+      "source": "TER-007 diagnostic: documented right vertical turn",
+      "meanRgbDelta": 12.015625,
+      "maxChannelDelta": 77,
+      "exactRgbPixels": 16
+    },
+    {
+      "id": "OUTER-LEFT-CORNER-TO-RIDGE",
+      "a": "A",
+      "ae": "right",
+      "b": "R",
+      "be": "left",
+      "relation": "A right edge → TER-004-A left edge",
+      "source": "TER-007 diagnostic: horizontal straight ridge continuation",
+      "meanRgbDelta": 4.703125,
+      "maxChannelDelta": 42,
+      "exactRgbPixels": 40
+    },
+    {
+      "id": "OUTER-RIGHT-CORNER-TO-RIDGE",
+      "a": "R",
+      "ae": "right",
+      "b": "B",
+      "be": "left",
+      "relation": "TER-004-A right edge → B left edge",
+      "source": "TER-007 diagnostic: horizontal straight ridge continuation",
+      "meanRgbDelta": 4.208333333333333,
+      "maxChannelDelta": 32,
+      "exactRgbPixels": 39
+    },
+    {
+      "id": "INNER-LEFT-CORNER-TO-RIDGE",
+      "a": "C",
+      "ae": "right",
+      "b": "R",
+      "be": "left",
+      "relation": "C right edge → TER-004-A left edge",
+      "source": "TER-007 diagnostic: horizontal straight ridge continuation",
+      "meanRgbDelta": 4.0625,
+      "maxChannelDelta": 32,
+      "exactRgbPixels": 41
+    },
+    {
+      "id": "INNER-RIGHT-CORNER-TO-RIDGE",
+      "a": "R",
+      "ae": "right",
+      "b": "D",
+      "be": "left",
+      "relation": "TER-004-A right edge → D left edge",
+      "source": "TER-007 diagnostic: horizontal straight ridge continuation",
+      "meanRgbDelta": 4.677083333333333,
+      "maxChannelDelta": 32,
+      "exactRgbPixels": 36
+    },
+    {
+      "id": "RIDGE-TO-FACE",
+      "a": "R",
+      "ae": "bottom",
+      "b": "F",
+      "be": "top",
+      "relation": "TER-004-A bottom edge → TER-003-A top edge",
+      "source": "TER-004 diagnostic: vertical cliff-face continuation",
+      "meanRgbDelta": 0,
+      "maxChannelDelta": 0,
+      "exactRgbPixels": 64
+    },
+    {
+      "id": "FACE-TO-FOOT",
+      "a": "F",
+      "ae": "bottom",
+      "b": "T",
+      "be": "top",
+      "relation": "TER-003-A bottom edge → TER-005-A top edge",
+      "source": "TER-005 diagnostic: upper face continuation",
+      "meanRgbDelta": 10.265625,
+      "maxChannelDelta": 44,
+      "exactRgbPixels": 14
+    },
+    {
+      "id": "FOOT-TO-WALKABLE-DIRT",
+      "a": "T",
+      "ae": "bottom",
+      "b": "G",
+      "be": "top",
+      "relation": "TER-005-A bottom edge → TER-002 V2 top edge",
+      "source": "TER-005 diagnostic: lower walkable dirt transition",
+      "meanRgbDelta": 0,
+      "maxChannelDelta": 0,
+      "exactRgbPixels": 64
+    }
+  ],
+  "limits": [
+    "Four TER-007 topology patterns are independent documented pairs; this board does not invent a 2x2 corner topology.",
+    "TER-007 remains a fully opaque composite and is never decomposed or overlaid with TER-003/004/005 across its canvas.",
+    "Straight vertical stack R→F→T→G is a distinct topology, not an overlay instruction for TER-007.",
+    "Source-edge pixel deltas measure numerical compatibility only; high-frequency visual continuity still requires human visual review.",
+    "No renderer coordinate, logical cell occupancy, anchor, offset, clipping, collision, or walkability is inferred."
+  ]
+}

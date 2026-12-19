@@ -1,0 +1,20 @@
+PROJECT: Vendrith Map Asset Pack (World-of-vendrith)
+ASSET_ID: TER-005
+NAME: Dirt Cliff Foot Transition
+VERSION: v1.0
+CATEGORY: Terrain / Cliff Transition
+VARIANTS: TER-005-A.png, TER-005-B.png, TER-005-C.png, TER-005-D.png
+RESOLUTION: 64x64
+FORMAT: PNG
+COLOR_MODE: RGBA
+ALPHA_MODE: Opaque (255..255)
+MAX_COLORS_PER_TILE: 16
+STYLE: Top-down 2D RPG pixel art
+INTEGRATION_STATUS: Candidate Asset Only (Not Integrated into Runtime)
+
+FILE [TER-005-A.png]: size=64x64, mode=RGBA, unique_colors=8, alpha=255..255, bytes=2533, sha256=9f511bc375027cf6ed1b84e2ac4a2adc2bb2114b52272fa028b2502a1c856a50
+FILE [TER-005-B.png]: size=64x64, mode=RGBA, unique_colors=12, alpha=255..255, bytes=2469, sha256=21bc169b89a3de39db8b17ca74519c6f01e32c34478c5cc5f3df63f7f008efa3
+FILE [TER-005-C.png]: size=64x64, mode=RGBA, unique_colors=10, alpha=255..255, bytes=2525, sha256=fb9bac3c40c56d332524d751b626d3edc297a239d95e143e4c1b99f262e30da3
+FILE [TER-005-D.png]: size=64x64, mode=RGBA, unique_colors=8, alpha=255..255, bytes=2517, sha256=d2942161db58e2a0be8d04c3e757460c69f6719c9fc2eecd509c3359de3870c9
+FILE [TER-005_preview_3x3.png]: size=192x192, mode=RGBA, unique_colors=12, alpha=255..255, bytes=12022, sha256=90cc88ee139a5224e266b272c671cd881099583e5d6b225bc81b6a2da7f7b118
+FILE [TER-005_preview_5x5.png]: size=320x320, mode=RGBA, unique_colors=12, alpha=255..255, bytes=23950, sha256=e0a36ecdf854b95a3f99edcdab381f7dabd057b56543e88d60c98e2990174f18

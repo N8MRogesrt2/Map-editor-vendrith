@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="620" viewBox="0 0 600 620">
+<title>TER-007 Stage 10M candidate source-art trace overlay</title>
+<desc>Four original TER-007 source images with separate candidate diagonal traces. Red lines show sparse centerline anchors in native 64 by 64 source pixel coordinates. These are reconstructed visual annotations pending owner review.</desc>
+<rect width="600" height="620" fill="#171717"/>
+<style>
+.label{font: bold 16px sans-serif;fill:#fff}.sub{font:12px sans-serif;fill:#ddd}.grid{stroke:#fff;stroke-opacity:.20;stroke-width:.15}.trace{fill:none;stroke:#ff3355;stroke-width:.8;stroke-linecap:round;stroke-linejoin:round}.pt{fill:#ffe45c;stroke:#171717;stroke-width:.25}
+</style>
+<text x="20" y="24" class="label">TER-007 Stage 10M — Candidate diagonal traces</text>
+<text x="20" y="40" class="sub">Native 64×64 coordinates • red = trace • yellow = sampled anchors • owner review pending</text>
+<g transform="translate(20 58)">
+ <text x="0" y="-6" class="label">A — D4/D5 outer-left</text>
+ <svg width="256" height="256" viewBox="0 0 64 64" overflow="hidden"><image href="../../.terrain-transfer-staging/extracted/Asset/TER-007/TER-007-A.png" width="64" height="64" image-rendering="pixelated"/>
+ <path class="grid" d="M8 0V64 M16 0V64 M24 0V64 M32 0V64 M40 0V64 M48 0V64 M56 0V64 M0 8H64 M0 16H64 M0 24H64 M0 32H64 M0 40H64 M0 48H64 M0 56H64"/>
+ <polyline class="trace" points="31,18 28,22 25,26 22,30 19,34 16,38 13,42 11,43"/>
+ <g class="pt"><circle cx="31" cy="18" r="1"/><circle cx="28" cy="22" r="1"/><circle cx="25" cy="26" r="1"/><circle cx="22" cy="30" r="1"/><circle cx="19" cy="34" r="1"/><circle cx="16" cy="38" r="1"/><circle cx="13" cy="42" r="1"/><circle cx="11" cy="43" r="1"/></g></svg>
+</g>
+<g transform="translate(320 58)">
+ <text x="0" y="-6" class="label">B — D4/D5 outer-right</text>
+ <svg width="256" height="256" viewBox="0 0 64 64" overflow="hidden"><image href="../../.terrain-transfer-staging/extracted/Asset/TER-007/TER-007-B.png" width="64" height="64" image-rendering="pixelated"/>
+ <path class="grid" d="M8 0V64 M16 0V64 M24 0V64 M32 0V64 M40 0V64 M48 0V64 M56 0V64 M0 8H64 M0 16H64 M0 24H64 M0 32H64 M0 40H64 M0 48H64 M0 56H64"/>
+ <polyline class="trace" points="32,18 35,22 38,26 41,30 44,34 47,38 50,42 52,43"/>
+ <g class="pt"><circle cx="32" cy="18" r="1"/><circle cx="35" cy="22" r="1"/><circle cx="38" cy="26" r="1"/><circle cx="41" cy="30" r="1"/><circle cx="44" cy="34" r="1"/><circle cx="47" cy="38" r="1"/><circle cx="50" cy="42" r="1"/><circle cx="52" cy="43" r="1"/></g></svg>
+</g>
+<g transform="translate(20 370)">
+ <text x="0" y="-6" class="label">C — D0/D1 inner-left</text>
+ <svg width="256" height="256" viewBox="0 0 64 64" overflow="hidden"><image href="../../.terrain-transfer-staging/extracted/Asset/TER-007/TER-007-C.png" width="64" height="64" image-rendering="pixelated"/>
+ <path class="grid" d="M8 0V64 M16 0V64 M24 0V64 M32 0V64 M40 0V64 M48 0V64 M56 0V64 M0 8H64 M0 16H64 M0 24H64 M0 32H64 M0 40H64 M0 48H64 M0 56H64"/>
+ <polyline class="trace" points="30,25 33,29 36,33 39,37 42,41 45,45 48,48 50,49"/>
+ <g class="pt"><circle cx="30" cy="25" r="1"/><circle cx="33" cy="29" r="1"/><circle cx="36" cy="33" r="1"/><circle cx="39" cy="37" r="1"/><circle cx="42" cy="41" r="1"/><circle cx="45" cy="45" r="1"/><circle cx="48" cy="48" r="1"/><circle cx="50" cy="49" r="1"/></g></svg>
+</g>
+<g transform="translate(320 370)">
+ <text x="0" y="-6" class="label">D — D0/D1 inner-right</text>
+ <svg width="256" height="256" viewBox="0 0 64 64" overflow="hidden"><image href="../../.terrain-transfer-staging/extracted/Asset/TER-007/TER-007-D.png" width="64" height="64" image-rendering="pixelated"/>
+ <path class="grid" d="M8 0V64 M16 0V64 M24 0V64 M32 0V64 M40 0V64 M48 0V64 M56 0V64 M0 8H64 M0 16H64 M0 24H64 M0 32H64 M0 40H64 M0 48H64 M0 56H64"/>
+ <polyline class="trace" points="32,25 29,29 26,33 23,37 20,41 17,45 14,48 12,49"/>
+ <g class="pt"><circle cx="32" cy="25" r="1"/><circle cx="29" cy="29" r="1"/><circle cx="26" cy="33" r="1"/><circle cx="23" cy="37" r="1"/><circle cx="20" cy="41" r="1"/><circle cx="17" cy="45" r="1"/><circle cx="14" cy="48" r="1"/><circle cx="12" cy="49" r="1"/></g></svg>
+</g>
+<text x="20" y="608" class="sub">Sparse trace anchors only; V, R-in, R-out and eight-turn assignment remain OPEN.</text>
+</svg>

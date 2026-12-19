@@ -1,0 +1,363 @@
+PRODUCTION PROMPT — TER-016: FOREST FLOOR BASE TERRAIN
+
+Vendrith Map Asset Pack — Terrain Pack v1.1
+
+You are acting as a Senior Pixel Artist, Technical Artist, Procedural Texture Artist, and Game Asset Production Specialist for World of Vendrith.
+
+Your task is to produce TER-016 — Forest Floor Base Terrain.
+
+Target repository:
+
+"rakarakaa775/Map-editor-vendrith"
+
+This is a standalone base terrain asset production task. Do not produce transitions, variants, or unrelated assets.
+
+1. PRODUCTION OBJECTIVE
+
+Create a seamless, natural forest floor terrain tile representing a forest ground surface covered with decomposing leaf litter, organic material, and compacted humus.
+
+The asset must communicate the appearance of an established forest floor.
+
+Its visual identity should be based on:
+
+- Decomposing leaves.
+- Small irregular leaf fragments.
+- Compact organic humus.
+- Dark earthy substrate.
+- Subtle overlapping organic layers.
+- Natural variation in leaf decomposition.
+
+The surface must look organic, grounded, and naturally irregular.
+
+Forest Floor must have a distinct visual identity from:
+
+- TER-001 — Grass Base Terrain.
+- TER-002 — Dirt Base Terrain.
+- TER-008 — Sand Base Terrain.
+- TER-012 — Stone Base Terrain.
+- TER-014 — Gravel Base Terrain.
+- TER-015 — Mud Base Terrain.
+
+Do not simply recolor an existing terrain asset.
+
+2. TECHNICAL SPECIFICATIONS
+
+Parameter| Required Specification
+Asset ID| TER-016
+Asset Name| Forest Floor Base Terrain
+Category| Ground Terrain — Base Tile
+Source Resolution| 64 × 64 pixels
+Format| PNG
+Color Mode| RGBA
+Alpha| 255, fully opaque
+Projection| Orthographic top-down
+Style| HD pixel art
+Palette| 8 discrete colors
+Tiling| Seamless toroidal
+Intended Use| Seamless base terrain tile
+Runtime Logical Scale| 32 × 32 pixels where the consuming renderer requires 2:1 scaling
+
+Do not change the source resolution.
+
+3. VISUAL DESIGN DIRECTION
+
+Create a forest floor with three visually integrated material layers.
+
+A. Organic Leaf Litter
+
+The primary visual identity.
+
+- Small overlapping decomposed leaves.
+- Irregular leaf fragments.
+- Naturally broken organic silhouettes.
+- Uneven distribution.
+- Muted brown and reddish-brown colors.
+- Avoid recognizable large individual leaves dominating the tile.
+
+B. Decomposed Humus
+
+The underlying ground material.
+
+- Dark earthy brown.
+- Compact organic soil.
+- Fine irregular organic particles.
+- Subtle variation in brightness.
+- No wet mud appearance.
+
+C. Organic Surface Variation
+
+Add controlled details to communicate natural decomposition.
+
+- Small irregular patches.
+- Subtle material transitions.
+- Natural clusters and gaps.
+- Limited muted olive-brown tones where appropriate.
+
+All elements must belong to the terrain surface itself.
+
+Do not make the asset look like a collection of separate environmental objects.
+
+4. COLOR PALETTE
+
+Use exactly eight discrete RGBA colors.
+
+Suggested color direction:
+
+- Dark organic brown.
+- Deep humus brown.
+- Medium decomposed-leaf brown.
+- Warm reddish brown.
+- Muted ochre.
+- Light dry-leaf brown.
+- Subdued olive-brown.
+- Dark contact-shadow brown.
+
+These are color roles, not permission to invent a ninth color.
+
+Record the actual eight HEX values and pixel counts in "color_palette.json".
+
+Avoid:
+
+- Bright green grass dominance.
+- Bright yellow autumn foliage.
+- Highly saturated orange.
+- Excessive black shadows.
+- Wet reflective highlights.
+
+5. MATERIAL DIFFERENTIATION
+
+This requirement is mandatory.
+
+Forest Floor must not resemble:
+
+Grass Base: No continuous green grass coverage.
+
+Dirt Base: No uniform bare soil or predominantly granular dirt surface.
+
+Sand Base: No fine sandy grain distribution.
+
+Stone Base: No large angular rock formations.
+
+Gravel Base: No dominant individual pebbles.
+
+Mud Base: No cohesive wet-mud clods, wet folds, or muddy surface relief.
+
+The defining material must remain decomposed forest leaf litter mixed with organic humus.
+
+6. VISUAL RESTRICTIONS
+
+Do not include:
+
+- Living grass tufts.
+- Flowers.
+- Mushrooms.
+- Large branches.
+- Tree trunks.
+- Roots extending across the surface.
+- Large stones.
+- Water puddles.
+- Footprints.
+- Animal tracks.
+- Bones.
+- Environmental props.
+- Decorative objects.
+- Tile borders.
+- Text or watermarks.
+
+Do not create a forest scene.
+
+Create only the ground surface.
+
+7. PIXEL ART REQUIREMENTS
+
+- Hard pixel edges.
+- No anti-aliasing.
+- No Gaussian blur.
+- No motion blur.
+- No smooth digital gradients.
+- No photographic texture.
+- No 3D rendering.
+- No excessive random noise.
+- No post-production resampling that damages pixel structure.
+- Use a limited, consistent color palette.
+- Maintain consistent upper-left lighting if directional relief is used.
+
+The native source must remain exactly 64 × 64 pixels.
+
+8. SEAMLESS TILING
+
+The tile must support seamless repetition.
+
+Required tests:
+
+1. Horizontal edge continuity.
+2. Vertical edge continuity.
+3. Four-corner wrap continuity.
+4. 3 × 3 repeated tile test.
+5. 5 × 5 repeated tile test.
+6. Inspection at 100%, 200%, and 400%.
+
+Special attention:
+
+Avoid recognizable leaf clusters, diagonal formations, repeated large silhouettes, and obvious periodic patterns.
+
+A tile that has matching edge colors but visible repeated landmarks is not sufficient.
+
+Document the actual test results.
+
+Do not claim a PASS without performing the test.
+
+9. REFERENCE COMPATIBILITY
+
+If available, inspect the actual source files:
+
+- TER-001 Grass Base.
+- TER-002 Dirt Base.
+- TER-008 Sand Base.
+- TER-012 Stone Base.
+- TER-014 Gravel Base.
+- TER-015 Mud Base.
+
+Do not fabricate reference inspection.
+
+If a reference is unavailable, explicitly record it as NOT TESTED.
+
+Preserve the existing Vendrith terrain visual standard.
+
+10. REQUIRED PRODUCTION DELIVERABLES
+
+Create this package:
+
+"TER-016-Forest-Floor/"
+
+Required structure:
+
+Root
+
+- "TER-016-forest-floor.png"
+- "SHA256SUMS.txt"
+
+documentation/
+
+- "README.md"
+- "PRODUCTION-BRIEF.md"
+- "production_report.md"
+- "technical_qa_report.md"
+- "visual_qa_report.md"
+- "asset_metadata.json"
+- "color_palette.json"
+- "PROVENANCE.md"
+- "LICENSE-AND-PROVENANCE-RECORD.md"
+- "OWNER-APPROVAL-RECORD.md"
+- "RELEASE-STATUS.md"
+
+qa-evidence/
+
+- "forest-floor-preview.png"
+- "forest-floor-3x3-test.png"
+- "forest-floor-5x5-test.png"
+- "forest-floor-200-percent.png"
+- "forest-floor-400-percent.png"
+
+source/
+
+- "original_prompt.txt"
+- "revision_history.md"
+- "generation_source_or_script.py" (only if actually used)
+
+11. DOCUMENTATION REQUIREMENTS
+
+All documents must contain real production information.
+
+Record:
+
+- Asset identity.
+- Production date.
+- Production method.
+- Actual tools and software.
+- Actual generation model, if AI was used.
+- Actual source dimensions.
+- PNG color mode.
+- Alpha verification.
+- Unique color count.
+- Actual color palette.
+- SHA-256.
+- Seamless tiling test results.
+- Visual inspection results.
+- Reference comparison results.
+- Known limitations.
+- License status.
+- Revision history.
+- Integration restrictions.
+
+Do not generate empty template documents.
+
+Do not claim tests were performed when they were not.
+
+Do not invent scripts, software, model versions, or provenance evidence.
+
+12. CHECKSUM AND ARCHIVE VERIFICATION
+
+Calculate SHA-256 from the actual source PNG.
+
+Generate "SHA256SUMS.txt" covering all package files except the manifest itself.
+
+Create:
+
+"TER-016-Forest-Floor-Production-Candidate.zip"
+
+The ZIP must contain the complete package.
+
+Perform:
+
+1. ZIP CRC verification.
+2. Full extraction test.
+3. SHA-256 verification of every manifest entry.
+4. JSON parsing validation.
+5. PNG integrity validation.
+6. Confirmation that the extracted source PNG remains 64 × 64 RGBA.
+
+Store the ZIP outside the payload folder.
+
+Report the actual ZIP size and SHA-256.
+
+13. PROVENANCE AND LICENSE
+
+Be transparent about AI-assisted production.
+
+Preserve the original prompt and actual generation evidence.
+
+Do not claim that the asset is legally cleared merely because it was generated specifically for Vendrith.
+
+License status must remain UNKNOWN until the applicable Vendrith World license and rights review are completed.
+
+14. FINAL STATUS
+
+The initial delivery must be classified as:
+
+"PRODUCTION CANDIDATE — PENDING INDEPENDENT QA AND OWNER APPROVAL"
+
+Do not mark it:
+
+- APPROVED.
+- INTEGRATED.
+- RUNTIME READY.
+- LICENSE CLEARED.
+
+These statuses require separate evidence and authorization.
+
+FINAL INSTRUCTION
+
+Produce exactly one asset:
+
+TER-016 — Forest Floor Base Terrain.
+
+Target resolution: 64 × 64 pixels.
+
+Deliver the original PNG, complete documentation, actual QA evidence, source provenance, checksum manifest, and one complete ZIP archive.
+
+Do not produce TER-017 or any terrain transitions.
+
+After production, provide the ZIP archive and a concise production summary for independent Desktop Commander audit.
+
+The original PNG must be included in the ZIP, not merely displayed as a preview.

@@ -1,0 +1,18 @@
+PRODUCTION PROMPT — TER-015: MUD BASE TERRAIN
+Vendrith Map Asset Pack — Terrain Pack v1.1
+Repository: rakarakaa775/Map-editor-vendrith
+
+Target Asset:
+- Asset ID: TER-015
+- Asset Name: Mud Base Terrain
+- Target resolution: 64 x 64 pixels
+- Format: PNG, Color mode: RGBA, Alpha: 255 (fully opaque)
+- Style: HD top-down pixel art, Projection: Orthographic top-down
+- Intended use: Seamless terrain tile (Runtime logical tile: 32 x 32 pixels; Source asset resolution: 64 x 64 pixels)
+
+Visual & Quality Constraints:
+- Natural muddy brown surface with dark brown, medium brown, and subtle yellowish-brown clay-mud variations.
+- Organic, compact, slightly uneven damp mud texture without looking like water puddles, dirt, gravel, stone, or swamp.
+- Strictly prohibited: grass/plants, large rocks, dominant gravel, water puddles, footprints, bones/props, mushrooms, tree roots, perspective shadows, tile borders/frames.
+- Pixel art rules: no anti-aliasing, no Gaussian/motion blur, no smooth digital gradients, no photographic textures, no excessive random noise, limited consistent palette, crisp pixel edges, full seamless tiling across edges and corners.
+- Final Status: PRODUCTION CANDIDATE — PENDING INDEPENDENT QA AND OWNER APPROVAL

@@ -1,0 +1,65 @@
+ASSET_ID: TER-006
+ASSET_NAME: Snow Terrain
+VERSION: 1.0 Revision 1 (Final Documentation Reconciliation)
+STATUS: CANDIDATE — REVISION 1 — DOCUMENTATION CORRECTED — AWAITING OWNER REVIEW
+SPECIFICATION_BASIS: Reconstructed production brief
+LICENSE_STATUS: UNKNOWN
+REPOSITORY_STATUS: NOT INTEGRATED
+RUNTIME_TEST_STATUS: NOT TESTED
+TARGET_PROJECT: World of Vendrith (Vendrith Map Asset Pack)
+INTEGRATION_STATE: Isolated candidate staging package (not committed, pushed, merged, or deployed)
+
+FINAL_DELIVERABLE_ARCHIVE:
+  TARGET_ARCHIVE_FILENAME: TER-006-revision1-correction1-final.zip
+  INTERNAL_ROOT_DIRECTORY: TER-006/
+  INTERNAL_FILE_COUNT: 10 (9 deliverables + SHA256SUMS.txt)
+  OUTER_ZIP_HASH_POLICY: Outer ZIP byte size and outer ZIP SHA-256 are computed directly from the final packaged archive bytes after packaging (not embedded inside internal text files to prevent self-referential hash invalidation); all 9 internal deliverables are verified 9/9 via TER-006/SHA256SUMS.txt.
+
+AUDITED_ARCHIVE_BASELINE:
+  AUDITED_ARCHIVE_FILENAME: TER-006 revisi.zip
+  AUDITED_ARCHIVE_SIZE_BYTES: 65898
+  AUDITED_ARCHIVE_SHA256: 6b408bb1e83cdec61aaaab8d9de60d56e65ab88069bc6ecd397c94d5b0456cd7
+  PRIOR_REVISION1_ARCHIVE: TER-006-revision1.zip (63,094 bytes, SHA-256: ec88eb57fe528dc6cf2dc2cf367f2bc8db30f38e722b48b0d2a6189157a59e65)
+  PRIOR_LIBRARY_BASELINE: TER-006(1).zip (63,800 bytes, SHA-256: a734e7618771d22b9490cf5f707cac4553153f11fb46aa19d28f6a5dafe6c2be)
+  PRODUCTION_PNG_MODIFICATION: NONE (all 4 production tiles and 2 previews preserved byte-for-byte)
+
+TILE_SPECIFICATIONS:
+  NATIVE_TILE_DIMENSIONS: 64x64 px
+  LOGICAL_CELL_SCALE: 32x32 px (2x2 pixel-art sub-grid)
+  COLOR_MODE: RGBA (8-bit per channel)
+  ALPHA_PROFILE: Fully opaque (alpha min=255, max=255 across all 4,096 pixels per tile)
+  SCALING_POLICY: Nearest-neighbor only (no bilinear/bicubic filtering, no anti-aliasing)
+  UNIQUE_COLORS_PER_TILE: 8 (strictly locked to winter palette S0-S7)
+
+VARIANT_MAPPING:
+  TER-006-A.png: Normal snow-ground variant A (broad wind-sculpted snow drifts, open snowfield)
+  TER-006-B.png: Normal snow-ground variant B (complementary open snowfield drift phase)
+  TER-006-C.png: Compact snow-ground variant C (denser 2-4 px snow facets for narrow paths/compact zones)
+  TER-006-D.png: Compact snow-ground variant D (complementary compact snowpack phase)
+
+FOUR_CORNER_ACTUAL_VALUES (TL, TR, BL, BR):
+  TER-006-A.png: TL=(216,228,240) TR=(216,228,240) BL=(216,228,240) BR=(216,228,240) [S4 #D8E4F0] - Intra-tile 4 corners match
+  TER-006-B.png: TL=(231,240,248) TR=(231,240,248) BL=(231,240,248) BR=(231,240,248) [S5 #E7F0F8] - Intra-tile 4 corners match
+  TER-006-C.png: TL=(216,228,240) TR=(216,228,240) BL=(216,228,240) BR=(216,228,240) [S4 #D8E4F0] - Intra-tile 4 corners match
+  TER-006-D.png: TL=(231,240,248) TR=(231,240,248) BL=(231,240,248) BR=(231,240,248) [S5 #E7F0F8] - Intra-tile 4 corners match
+  INTER_TILE_CORNER_NOTE: Tiles A/C use S4 (#D8E4F0) corners while Tiles B/D use S5 (#E7F0F8) corners (adjacent palette step, delta 11.67 mean / 15.0 max RGB).
+
+PALETTE_DEFINITION (8 COLORS):
+  S0: 138,156,178 (#8A9CB2) - Deep blue-gray drift shadow crevice
+  S1: 158,176,198 (#9EB0C6) - Cool blue-gray drift shadow
+  S2: 178,195,214 (#B2C3D6) - Soft shaded snow slope
+  S3: 198,213,229 (#C6D5E5) - Lower midtone snowpack
+  S4: 216,228,240 (#D8E4F0) - Primary natural snow base
+  S5: 231,240,248 (#E7F0F8) - Sunlit snow surface
+  S6: 243,249,253 (#F3F9FD) - Crisp drift crest highlight
+  S7: 252,254,255 (#FCFEFF) - Specular frost glint
+
+PREVIEW_SPECIFICATIONS:
+  previews/TER-006_preview_3x3.png: 384x384 px (3x3 tiles of 64x64 native = 192x192, scaled 2x nearest-neighbor)
+  previews/TER-006_preview_5x5.png: 640x640 px (5x5 tiles of 64x64 native = 320x320, scaled 2x nearest-neighbor)
+  PREVIEW_ARRANGEMENT_RULE: Mixed Normal (A/B) and Compact (C/D) layout with zero orthogonal adjacent identical tiles
+
+FINAL_ARCHIVE_RECONCILIATION_NOTES:
+  - Reconciled archive metadata to reference audited archive "TER-006 revisi.zip" (65,898 bytes, SHA-256: 6b408bb1e83cdec61aaaab8d9de60d56e65ab88069bc6ecd397c94d5b0456cd7) and final deliverable filename "TER-006-revision1-correction1-final.zip".
+  - Removed any reference to superseded intermediate archive size/hash as final archive metadata.
+  - Preserved all 4 production tiles, 2 preview renders, four-corner measurements, and 16 directed adjacency diagnostics unchanged.

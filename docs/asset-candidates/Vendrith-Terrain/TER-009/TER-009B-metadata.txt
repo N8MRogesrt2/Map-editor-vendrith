@@ -1,0 +1,55 @@
+ASSET_ID: TER-009B
+PARENT_SERIES: TER-009 (Water Base Terrain)
+ASSET_NAME: Deep Water Base Terrain
+PROJECT: Vendrith Map Editor
+CATEGORY: Water Terrain / Base Surface
+SUBTYPE: Deep Water Base Tile (Homogeneous / Non-Transition)
+PRODUCTION_STAGE: QA Documentation & Archive Correction
+ACCEPTANCE_STATUS: CANDIDATE — PENDING INDEPENDENT QA AND OWNER APPROVAL
+
+[TECHNICAL_SPECIFICATIONS]
+SOURCE_FILE: TER-009B-deep-water.png
+SOURCE_SIZE_BYTES: 2195
+SOURCE_SHA256: df935a763f3e3b9fedd4cc245d2b3f7ba8e49c254eae983b88ffeddf33bd6e09
+CANVAS_WIDTH_PX: 64
+CANVAS_HEIGHT_PX: 64
+TOTAL_PIXELS: 4096
+FILE_FORMAT: PNG (Lossless, unscaled native binary)
+COLOR_MODE: RGBA (8-bit per channel, 32-bit total)
+ALPHA_RANGE: 255..255 (100% opaque, 0 transparent pixels)
+ORIENTATION: Neutral top-down deep-water surface
+TILING_MODE: Seamless toroidal repetition (Horizontal + Vertical)
+SCALING_POLICY: Nearest-neighbor only (zero blur, zero anti-aliasing, zero smooth gradients)
+COLOR_COUNT: 8 indexed dark navy-blue / marine-blue / restrained medium-blue tones
+
+[COLORIMETRY_AND_STATISTICS]
+CALCULATION_METHOD: Direct uncompressed 64x64 RGBA pixel array evaluation (N = 4096 pixels; Rec.709 Y = 0.2126*R + 0.7152*G + 0.0722*B)
+MEAN_TILE_RGB: 35.96, 84.62, 146.24 (exact: 35.964355, 84.617432, 146.239990)
+MEAN_REC709_LUMINANCE: 78.72 / 255 (30.87%, exact: 78.722936)
+
+[COLOR_PALETTE]
+DPW0: #102B54 | RGB( 16,  43,  84) |   52 px ( 1.27%) | Deep navy-blue swell trough (non-black)
+DPW1: #153768 | RGB( 21,  55, 104) |  437 px (10.67%) | Dark pelagic blue shadow
+DPW2: #1B447C | RGB( 27,  68, 124) |  773 px (18.87%) | Lower midtone deep marine blue
+DPW3: #225290 | RGB( 34,  82, 144) | 1252 px (30.57%) | Dominant deep sapphire-blue water
+DPW4: #2A61A4 | RGB( 42,  97, 164) |  949 px (23.17%) | Calm open-water medium-deep blue
+DPW5: #3471B7 | RGB( 52, 113, 183) |  561 px (13.70%) | Restrained medium-blue swell crest
+DPW6: #4082C9 | RGB( 64, 130, 201) |   56 px ( 1.37%) | Soft surface swell highlight
+DPW7: #4E94DA | RGB( 78, 148, 218) |   16 px ( 0.39%) | Subtle muted azure micro-glint
+
+[ART_AND_CONTENT_CONSTRAINTS]
+STANDALONE_WATER_BASE: True (independent source asset; separate from TER-009A Shallow Water)
+CONTAINS_TRANSITIONS: False (no shoreline, sand, shallow-to-deep transition, or edge pixels)
+CONTAINS_PROPS: False (no rocks, seabed decorations, foam, or decorative objects)
+GAMEPLAY_PROPERTIES_DEFINED: None (no collision, movement, or depth mechanics implemented)
+
+[TECHNICAL_QA_SUMMARY]
+TECHNICAL_QA_RESULT: PASS (Candidate — awaiting independent QA & owner approval)
+HORIZONTAL_MEAN_RGB_DELTA: 6.59375 (Interior baseline: 5.01042)
+HORIZONTAL_MAX_CHANNEL_DIFF: 59 (Interior baseline max: 97)
+VERTICAL_MEAN_RGB_DELTA: 5.62500 (Interior baseline: 5.75992)
+VERTICAL_MAX_CHANNEL_DIFF: 40 (Interior baseline max: 79)
+CORNER_CONTINUITY_DELTA_RGB: TL<->BR 14.50 | TR<->BL 14.67
+PREVIEW_3X3_FILE: previews/TER-009B-preview-3x3.png (192x192 RGBA, 7366 bytes, SHA256: c2752e3a6b11a4c006da5b4be75b772124876bdc22a0e452134ed4f549e5de36)
+PREVIEW_5X5_FILE: previews/TER-009B-preview-5x5.png (320x320 RGBA, 13877 bytes, SHA256: b691c0ee4a87f9c4875270c7af60998eb16baccca0fe904b9228a40255bb1d8d)
+SEAM_QA_REPORT_FILE: TER-009B-seam-qa.md (final size & SHA-256 recorded in TER-009-SHA256SUMS.txt and TER-009-archive-integrity-report.md)

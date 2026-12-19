@@ -1,0 +1,48 @@
+{
+  "asset_id": "TER-015",
+  "variant": "v3",
+  "status": "OWNER-APPROVED CANDIDATE — EXACT PNG HASH",
+  "source_file": "TER-015-mud-base-v3.png",
+  "resolution_px": [
+    64,
+    64
+  ],
+  "format": "PNG",
+  "color_mode": "RGBA",
+  "alpha_min": 255,
+  "alpha_max": 255,
+  "unique_colors": 8,
+  "sha256": "80881df8ee403a28921c379038ca09181ec9c3919e17d51a4548bc11634ae2f3",
+  "generator": "source/generate_ter015_mud_base_v3.py",
+  "seed": 2026121801,
+  "environment": {
+    "python": "3.14.2",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0"
+  },
+  "changes_from_v2": [
+    "Reduced broad field contribution and increased medium-scale clod contribution",
+    "Reduced diagonal directional relief weighting",
+    "Raised clay accent and bright highlight thresholds"
+  ],
+  "qa": {
+    "native_image_decode": "PASS",
+    "dimensions": "PASS",
+    "opacity": "PASS",
+    "palette_cardinality": "PASS",
+    "3x3_visual_review": "CONDITIONAL — repeated macro forms remain visible",
+    "reference_comparison": "VISUAL REVIEW COMPLETED — TER-002/012/014; documented in TER-015 qa-evidence/VARIANT-SELECTION-REVIEW-2026-12-18.md",
+    "runtime_integration": "NOT TESTED",
+    "seamless_toroidal": "CONDITIONAL PASS — mild border/internal delta and limited high-contrast boundary samples; no strong grid seam in 3x3 previews",
+    "renderer": "NOT SUPPORTED — MapCanvas CanvasTile excludes mud and no TER-015 runtime asset is registered",
+    "build": "PASS",
+    "core_tests": "PASS — 103/103"
+  },
+  "license_status": "UNKNOWN",
+  "owner_approval": {
+    "status": "APPROVED",
+    "date": "2026-12-18",
+    "approved_sha256": "80881df8ee403a28921c379038ca09181ec9c3919e17d51a4548bc11634ae2f3",
+    "scope": "Exact TER-015-mud-base-v3.png only; no license clearance, full seamless QA, runtime integration, or release authorization implied."
+  }
+}

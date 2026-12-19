@@ -1,0 +1,150 @@
+{
+  "contractId": "VMA-TER-ANCHOR-ROLE-MATRIX-001",
+  "status": "ROLE_SPECIFIC_CANDIDATE_MODEL_REVIEW_COMPLETE_NO_MODEL_APPROVED",
+  "models": {
+    "CELL_ORIGIN": {
+      "strength": "Simple deterministic baseline; uses approved logical cell origin convention.",
+      "weakness": "No evidence links source canvas origin to any cliff feature attachment; no footprint/overhang proof.",
+      "disposition": "KEEP_AS_BASELINE_ONLY"
+    },
+    "FEATURE_BOUNDARY": {
+      "strength": "Expresses directed logical topology and named boundary ownership for ridge/face/foot roles.",
+      "weakness": "Source landmark and exact logical attachment are still unresolved; source edge contact is not an anchor.",
+      "disposition": "PREFERRED_CANDIDATE_FOR_STRAIGHT_ROLES_ONLY"
+    },
+    "FEATURE_BOUNDS": {
+      "strength": "Represents multi-cell/opaque composite placements and overhang without assuming one source pixel equals one cell.",
+      "weakness": "Requires explicit footprint cells, destination rectangle, overlap ownership, and clipping.",
+      "disposition": "PREFERRED_CANDIDATE_FOR_TER007_COMPOSITES_ONLY"
+    }
+  },
+  "roles": [
+    {
+      "role": "CLIFF_RIDGE_TOP",
+      "asset": "TER-004 A-D",
+      "candidateModel": "FEATURE_BOUNDARY",
+      "status": "CANDIDATE_FOR_OWNER_REVIEW",
+      "basis": "One owner-approved ridge placement attaches to the cliff feature's authoritative top boundary. TER-004 row y=0 and grass lower-envelope profiles remain internal visual references, not anchors.",
+      "notApproved": [
+        "source pixel coordinate",
+        "logical boundary cell/edge mapping",
+        "destination bounds",
+        "scale",
+        "offset",
+        "clip"
+      ]
+    },
+    {
+      "role": "CLIFF_FACE",
+      "asset": "TER-003 A-D",
+      "candidateModel": "FEATURE_BOUNDARY",
+      "status": "CANDIDATE_FOR_OWNER_REVIEW",
+      "basis": "Face is semantically between ridge/face and face/foot joins. Both joins may constrain the placement, but do not create two independent placements or anchors without separate evidence.",
+      "notApproved": [
+        "which join owns placement datum",
+        "source pixel coordinate",
+        "destination bounds",
+        "scale",
+        "offset",
+        "clip"
+      ]
+    },
+    {
+      "role": "CLIFF_FOOT",
+      "asset": "TER-005 A-D",
+      "candidateModel": "FEATURE_BOUNDARY",
+      "status": "CANDIDATE_FOR_OWNER_REVIEW",
+      "basis": "Foot transition connects the face to lower ground; the upper and ground-facing edges are adjacency evidence, not a renderer origin.",
+      "notApproved": [
+        "logical lower-boundary ownership",
+        "source pixel coordinate",
+        "destination bounds",
+        "scale",
+        "offset",
+        "clip"
+      ]
+    },
+    {
+      "role": "CLIFF_CORNER_OUTER_LEFT",
+      "asset": "TER-007-A",
+      "candidateModel": "FEATURE_BOUNDS",
+      "status": "CANDIDATE_FOR_OWNER_REVIEW",
+      "basis": "Opaque authored outer-left composite; should be treated as one logical corner footprint rather than decomposed layers.",
+      "notApproved": [
+        "footprint cell set",
+        "corner vertex/boundary ownership",
+        "destination rectangle",
+        "scale",
+        "overlap suppression",
+        "clip"
+      ]
+    },
+    {
+      "role": "CLIFF_CORNER_OUTER_RIGHT",
+      "asset": "TER-007-B",
+      "candidateModel": "FEATURE_BOUNDS",
+      "status": "CANDIDATE_FOR_OWNER_REVIEW",
+      "basis": "Opaque authored outer-right composite; fixed orientation and documented edge adjacency support a feature-relative footprint model.",
+      "notApproved": [
+        "footprint cell set",
+        "corner vertex/boundary ownership",
+        "destination rectangle",
+        "scale",
+        "overlap suppression",
+        "clip"
+      ]
+    },
+    {
+      "role": "CLIFF_CORNER_INNER_LEFT",
+      "asset": "TER-007-C",
+      "candidateModel": "FEATURE_BOUNDS",
+      "status": "CANDIDATE_FOR_OWNER_REVIEW",
+      "basis": "Opaque authored inner-left composite; palette mask spans full canvas and cannot define an anchor or footprint, so logical bounds must come from feature topology.",
+      "notApproved": [
+        "footprint cell set",
+        "corner vertex/boundary ownership",
+        "destination rectangle",
+        "scale",
+        "overlap suppression",
+        "clip"
+      ]
+    },
+    {
+      "role": "CLIFF_CORNER_INNER_RIGHT",
+      "asset": "TER-007-D",
+      "candidateModel": "FEATURE_BOUNDS",
+      "status": "CANDIDATE_FOR_OWNER_REVIEW",
+      "basis": "Opaque authored inner-right composite; fixed orientation and documented adjacency support feature-relative bounds, not a guessed center anchor.",
+      "notApproved": [
+        "footprint cell set",
+        "corner vertex/boundary ownership",
+        "destination rectangle",
+        "scale",
+        "overlap suppression",
+        "clip"
+      ]
+    }
+  ],
+  "globalConstraints": [
+    "CELL_ORIGIN remains a comparison baseline for every role.",
+    "FEATURE_BOUNDARY is only a candidate for TER-004/003/005 straight cliff roles.",
+    "FEATURE_BOUNDS is only a candidate for opaque TER-007 corner composites.",
+    "No source coordinate, destination size, scale, offset, clip, or overlap rule is assigned.",
+    "TER-007 composite placements remain opaque and must not be auto-decomposed.",
+    "TER-004's one-ridge-placement Option A remains authoritative; its two visual references are not two logical anchors."
+  ],
+  "nextGate": [
+    "Owner confirms or revises the candidate model per role.",
+    "Owner identifies the logical attachment boundary/vertex or feature footprint.",
+    "Only then nominate exact source pixel landmarks where visually unambiguous.",
+    "Define scale/destination bounds, offsets, clipping and overlap separately.",
+    "Build fixture-backed geometry profiles and later seek separate Pixi golden-render authorization."
+  ],
+  "governance": {
+    "stagingOnly": true,
+    "numericGeometryAssigned": false,
+    "sourceAssetsModified": false,
+    "runtimeModified": false,
+    "integrationPerformed": false
+  }
+}

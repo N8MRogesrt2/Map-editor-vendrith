@@ -1,0 +1,225 @@
+{
+  "status": "VISUAL_REFERENCE_ONLY_NOT_ANCHOR_APPROVAL",
+  "assets": [
+    {
+      "name": "TER-003 A",
+      "role": "TER-003 CLIFF FACE",
+      "path": "TER-003/dirt_cliff_face_A_v4.png",
+      "sha256": "fa0c6d81a2738edc174e7326b079ff2f1128a48a99015bc8089284d58d29eb53",
+      "canvas": [
+        64,
+        64
+      ],
+      "alpha": "opaque",
+      "displayScale": 4,
+      "gridStepSourcePixels": 8
+    },
+    {
+      "name": "TER-003 B",
+      "role": "TER-003 CLIFF FACE",
+      "path": "TER-003/dirt_cliff_face_B_v4.png",
+      "sha256": "baa3ac5ab5ff474a6f3cb24b82aabf623069143962a7e1a346c2c1258709d238",
+      "canvas": [
+        64,
+        64
+      ],
+      "alpha": "opaque",
+      "displayScale": 4,
+      "gridStepSourcePixels": 8
+    },
+    {
+      "name": "TER-003 C",
+      "role": "TER-003 CLIFF FACE",
+      "path": "TER-003/dirt_cliff_face_C_v4.png",
+      "sha256": "b48ce454545585bba191557ce475beef6d5ee041c893192125e648b47b655774",
+      "canvas": [
+        64,
+        64
+      ],
+      "alpha": "opaque",
+      "displayScale": 4,
+      "gridStepSourcePixels": 8
+    },
+    {
+      "name": "TER-003 D",
+      "role": "TER-003 CLIFF FACE",
+      "path": "TER-003/dirt_cliff_face_D_v4.png",
+      "sha256": "aa91957329845e13a902b673857b994bee2b1ad816a05c6bc7a9a62b39e5e195",
+      "canvas": [
+        64,
+        64
+      ],
+      "alpha": "opaque",
+      "displayScale": 4,
+      "gridStepSourcePixels": 8
+    },
+    {
+      "name": "TER-004 A",
+      "role": "TER-004 RIDGE TOP",
+      "path": "TER-004/TER-004-A.png",
+      "sha256": "a6288244d0682263ff267b016b3dab691a36450074ba7d324e4673f542910436",
+      "canvas": [
+        64,
+        64
+      ],
+      "alpha": "opaque",
+      "displayScale": 4,
+      "gridStepSourcePixels": 8
+    },
+    {
+      "name": "TER-004 B",
+      "role": "TER-004 RIDGE TOP",
+      "path": "TER-004/TER-004-B.png",
+      "sha256": "7874f4a2583763410778740858d0d6d39082fd56a196c7dff2857df8b4896604",
+      "canvas": [
+        64,
+        64
+      ],
+      "alpha": "opaque",
+      "displayScale": 4,
+      "gridStepSourcePixels": 8
+    },
+    {
+      "name": "TER-004 C",
+      "role": "TER-004 RIDGE TOP",
+      "path": "TER-004/TER-004-C.png",
+      "sha256": "3f9e89c647955dd879afcd79fcba9b00f058d35b65920f2bb5621aa9982a0beb",
+      "canvas": [
+        64,
+        64
+      ],
+      "alpha": "opaque",
+      "displayScale": 4,
+      "gridStepSourcePixels": 8
+    },
+    {
+      "name": "TER-004 D",
+      "role": "TER-004 RIDGE TOP",
+      "path": "TER-004/TER-004-D.png",
+      "sha256": "d7aed42325edb34b5df0ae8bc3fd1b5a18e8c18cf3d198e8df9178473a80493d",
+      "canvas": [
+        64,
+        64
+      ],
+      "alpha": "opaque",
+      "displayScale": 4,
+      "gridStepSourcePixels": 8
+    },
+    {
+      "name": "TER-005 A",
+      "role": "TER-005 CLIFF FOOT",
+      "path": "TER-005/TER-005-A.png",
+      "sha256": "9f511bc375027cf6ed1b84e2ac4a2adc2bb2114b52272fa028b2502a1c856a50",
+      "canvas": [
+        64,
+        64
+      ],
+      "alpha": "opaque",
+      "displayScale": 4,
+      "gridStepSourcePixels": 8
+    },
+    {
+      "name": "TER-005 B",
+      "role": "TER-005 CLIFF FOOT",
+      "path": "TER-005/TER-005-B.png",
+      "sha256": "21bc169b89a3de39db8b17ca74519c6f01e32c34478c5cc5f3df63f7f008efa3",
+      "canvas": [
+        64,
+        64
+      ],
+      "alpha": "opaque",
+      "displayScale": 4,
+      "gridStepSourcePixels": 8
+    },
+    {
+      "name": "TER-005 C",
+      "role": "TER-005 CLIFF FOOT",
+      "path": "TER-005/TER-005-C.png",
+      "sha256": "fb9bac3c40c56d332524d751b626d3edc297a239d95e143e4c1b99f262e30da3",
+      "canvas": [
+        64,
+        64
+      ],
+      "alpha": "opaque",
+      "displayScale": 4,
+      "gridStepSourcePixels": 8
+    },
+    {
+      "name": "TER-005 D",
+      "role": "TER-005 CLIFF FOOT",
+      "path": "TER-005/TER-005-D.png",
+      "sha256": "d2942161db58e2a0be8d04c3e757460c69f6719c9fc2eecd509c3359de3870c9",
+      "canvas": [
+        64,
+        64
+      ],
+      "alpha": "opaque",
+      "displayScale": 4,
+      "gridStepSourcePixels": 8
+    },
+    {
+      "name": "TER-007 A",
+      "role": "TER-007 OPAQUE CORNER COMPOSITE",
+      "path": "TER-007/TER-007-A.png",
+      "sha256": "c5dc70f2b052622bfd5d932bf0bcc124603176f1d261e2891f8637aa563a8c7c",
+      "canvas": [
+        64,
+        64
+      ],
+      "alpha": "opaque",
+      "displayScale": 4,
+      "gridStepSourcePixels": 8
+    },
+    {
+      "name": "TER-007 B",
+      "role": "TER-007 OPAQUE CORNER COMPOSITE",
+      "path": "TER-007/TER-007-B.png",
+      "sha256": "8c6f9f897b18a099957173ea36b8ec9e106e928d37903cbcaf9feac4cf57080c",
+      "canvas": [
+        64,
+        64
+      ],
+      "alpha": "opaque",
+      "displayScale": 4,
+      "gridStepSourcePixels": 8
+    },
+    {
+      "name": "TER-007 C",
+      "role": "TER-007 OPAQUE CORNER COMPOSITE",
+      "path": "TER-007/TER-007-C.png",
+      "sha256": "317058624f7eac6bd47e21f2312a38b5d0fa2d944202de5519b7911e48e9ad48",
+      "canvas": [
+        64,
+        64
+      ],
+      "alpha": "opaque",
+      "displayScale": 4,
+      "gridStepSourcePixels": 8
+    },
+    {
+      "name": "TER-007 D",
+      "role": "TER-007 OPAQUE CORNER COMPOSITE",
+      "path": "TER-007/TER-007-D.png",
+      "sha256": "93ddcd9187b95a4115ad5d73fddeb95dec09613a9e20a76ea27a8546e627cf54",
+      "canvas": [
+        64,
+        64
+      ],
+      "alpha": "opaque",
+      "displayScale": 4,
+      "gridStepSourcePixels": 8
+    }
+  ],
+  "grid": {
+    "stepSourcePixels": 8,
+    "displayScale": 4,
+    "centerCrosshair": "visual center only; not a proposed semantic anchor"
+  },
+  "prohibitions": [
+    "no crop approval",
+    "no scale approval",
+    "no role anchor assignment",
+    "no destination bounds or offsets",
+    "no TER-007 decomposition"
+  ]
+}

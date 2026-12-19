@@ -1,0 +1,49 @@
+{
+  "stage": "10N",
+  "asset_id": "TER-007",
+  "date": "2026-11-27",
+  "technical_review": "visual-sparse-anchor-correspondence-pass",
+  "owner_acceptance": "approved-all-four-unchanged",
+  "coordinate_changes": false,
+  "sources": [
+    {
+      "source_file": "TER-007-A.png",
+      "feature_id": "D4/D5",
+      "technical_result": "provisional-pass",
+      "owner_decision": "approved-unchanged",
+      "review_note": "Eight sparse anchors follow the visible outer-left diagonal arris."
+    },
+    {
+      "source_file": "TER-007-B.png",
+      "feature_id": "D4/D5",
+      "technical_result": "provisional-pass",
+      "owner_decision": "approved-unchanged",
+      "review_note": "Eight sparse anchors follow the independently traced outer-right diagonal arris."
+    },
+    {
+      "source_file": "TER-007-C.png",
+      "feature_id": "D0/D1",
+      "technical_result": "provisional-pass",
+      "owner_decision": "approved-unchanged",
+      "review_note": "Eight sparse anchors follow the visible inner-left shaded gully crease."
+    },
+    {
+      "source_file": "TER-007-D.png",
+      "feature_id": "D0/D1",
+      "technical_result": "provisional-pass",
+      "owner_decision": "approved-unchanged",
+      "review_note": "Eight sparse anchors follow the independently traced inner-right shaded gully crease."
+    }
+  ],
+  "unresolved": [
+    "V",
+    "R-in",
+    "R-out",
+    "high-ground-left-registration",
+    "turf-logical-boundary-attachment",
+    "eight-turn-mapping"
+  ],
+  "eight_turn_mapping": "OPEN",
+  "renderer_placement": "NOT_AUTHORIZED",
+  "owner_acceptance_date": "2026-11-27"
+}

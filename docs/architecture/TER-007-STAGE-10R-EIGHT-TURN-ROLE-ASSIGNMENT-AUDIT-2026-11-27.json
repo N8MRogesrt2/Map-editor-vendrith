@@ -1,0 +1,34 @@
+{
+  "stage": "10R",
+  "asset_id": "TER-007",
+  "date": "2026-11-27",
+  "status": "eight-turn-classification-verified-exact-role-assignment-open",
+  "binding_conventions": {
+    "r1_observer": "faces-along-incoming-segment-toward-vertex",
+    "traveler_left": "(dy,-dx)",
+    "traveler_right": "(-dy,dx)",
+    "grid_x": "East",
+    "grid_y": "South",
+    "high_ground_side": "left-of-directed-boundary",
+    "source_transform": "none"
+  },
+  "turns": [
+    {"id": 1, "incoming": "E", "outgoing": "N", "outgoing_side": "traveler-left", "class": "convex-outer", "eligible": ["A", "B"], "selected": null, "status": "OPEN"},
+    {"id": 2, "incoming": "E", "outgoing": "S", "outgoing_side": "traveler-right", "class": "concave-inner", "eligible": ["C", "D"], "selected": null, "status": "OPEN"},
+    {"id": 3, "incoming": "W", "outgoing": "N", "outgoing_side": "traveler-right", "class": "concave-inner", "eligible": ["C", "D"], "selected": null, "status": "OPEN"},
+    {"id": 4, "incoming": "W", "outgoing": "S", "outgoing_side": "traveler-left", "class": "convex-outer", "eligible": ["A", "B"], "selected": null, "status": "OPEN"},
+    {"id": 5, "incoming": "N", "outgoing": "E", "outgoing_side": "traveler-right", "class": "concave-inner", "eligible": ["C", "D"], "selected": null, "status": "OPEN"},
+    {"id": 6, "incoming": "N", "outgoing": "W", "outgoing_side": "traveler-left", "class": "convex-outer", "eligible": ["A", "B"], "selected": null, "status": "OPEN"},
+    {"id": 7, "incoming": "S", "outgoing": "E", "outgoing_side": "traveler-left", "class": "convex-outer", "eligible": ["A", "B"], "selected": null, "status": "OPEN"},
+    {"id": 8, "incoming": "S", "outgoing": "W", "outgoing_side": "traveler-right", "class": "concave-inner", "eligible": ["C", "D"], "selected": null, "status": "OPEN"}
+  ],
+  "counts": {"convex_outer": 4, "concave_inner": 4, "exact_assignments": 0},
+  "stage_10q_pair_semantics": "NORMATIVE_PAIRED_COMPOSITION",
+  "pair_to_topology_turn_cardinality": "OPEN",
+  "source_edge_to_rays": "NOT_ESTABLISHED",
+  "topology_vertex_policy": "V_TOPOLOGY_OWNED_UNDER_OPTION_B",
+  "placement_geometry": "OPEN",
+  "renderer_placement": "NOT_AUTHORIZED",
+  "implementation": "NOT_AUTHORIZED",
+  "asset_integration": "NOT_AUTHORIZED"
+}

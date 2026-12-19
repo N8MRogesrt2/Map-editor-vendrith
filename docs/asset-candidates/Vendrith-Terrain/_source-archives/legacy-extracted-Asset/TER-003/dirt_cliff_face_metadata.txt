@@ -1,0 +1,21 @@
+PROJECT: Vendrith Map Asset Pack
+ASSET_ID: TER-003
+REVISION: v4 (Natural Strata & Multi-Variant Refinement A, B, C, D)
+REFERENCE_ARCHIVE: TER-003-dirt-cliff-face-v3.zip
+RESOLUTION: 64x64
+FORMAT: PNG
+COLOR_MODE: RGBA
+BIT_DEPTH: 8-bit per channel
+ALPHA_MODE: Opaque (255..255)
+STYLE: HD top-down pixel art (vertical cliff face)
+UNIQUE_COLORS_PER_TILE: 8
+VARIANTS: dirt_cliff_face_A_v4.png, dirt_cliff_face_B_v4.png, dirt_cliff_face_C_v4.png, dirt_cliff_face_D_v4.png
+PREVIEW_3X3: dirt_cliff_face_preview_3x3.png (192x192, mixed A/B/C/D)
+PREVIEW_5X5: dirt_cliff_face_preview_5x5.png (320x320, mixed A/B/C/D)
+APPROVAL_STATUS: Candidate Asset Set (Pending Project Owner Review; Not Integrated into World-of-vendrith)
+FILE_SHA256 [dirt_cliff_face_A_v4.png]: fa0c6d81a2738edc174e7326b079ff2f1128a48a99015bc8089284d58d29eb53 (1546 bytes, 64x64)
+FILE_SHA256 [dirt_cliff_face_B_v4.png]: baa3ac5ab5ff474a6f3cb24b82aabf623069143962a7e1a346c2c1258709d238 (1701 bytes, 64x64)
+FILE_SHA256 [dirt_cliff_face_C_v4.png]: b48ce454545585bba191557ce475beef6d5ee041c893192125e648b47b655774 (1871 bytes, 64x64)
+FILE_SHA256 [dirt_cliff_face_D_v4.png]: aa91957329845e13a902b673857b994bee2b1ad816a05c6bc7a9a62b39e5e195 (1732 bytes, 64x64)
+FILE_SHA256 [dirt_cliff_face_preview_3x3.png]: a03a788bbebdf2c0466a7d588a8386a9c7e881dde580c1d50ab83aed5eebf7a8 (11522 bytes, 192x192)
+FILE_SHA256 [dirt_cliff_face_preview_5x5.png]: 5132127224dad241917d9a22400aa7042cfd09acb386ad535eb5233c5134b60c (25284 bytes, 320x320)

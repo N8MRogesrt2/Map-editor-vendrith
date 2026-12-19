@@ -1,0 +1,127 @@
+{
+  "asset_id": "TER-016",
+  "asset_name": "Forest Floor Base Terrain",
+  "target_repository": "rakarakaa775/Map-editor-vendrith",
+  "source_resolution": {
+    "width": 64,
+    "height": 64,
+    "total_pixels": 4096
+  },
+  "color_mode": "RGBA",
+  "alpha_verified_opaque": true,
+  "discrete_color_count": 8,
+  "palette": [
+    {
+      "index": 0,
+      "role": "Dark contact-shadow brown",
+      "name": "Dark Contact-Shadow Brown",
+      "hex": "#1B130E",
+      "rgba": [
+        27,
+        19,
+        14,
+        255
+      ],
+      "pixel_count": 317,
+      "percentage": 7.74
+    },
+    {
+      "index": 1,
+      "role": "Deep humus brown",
+      "name": "Deep Humus Brown",
+      "hex": "#2B1F16",
+      "rgba": [
+        43,
+        31,
+        22,
+        255
+      ],
+      "pixel_count": 1160,
+      "percentage": 28.32
+    },
+    {
+      "index": 2,
+      "role": "Dark organic brown",
+      "name": "Dark Organic Brown",
+      "hex": "#3E2D20",
+      "rgba": [
+        62,
+        45,
+        32,
+        255
+      ],
+      "pixel_count": 926,
+      "percentage": 22.61
+    },
+    {
+      "index": 3,
+      "role": "Medium decomposed-leaf brown",
+      "name": "Medium Decomposed-Leaf Brown",
+      "hex": "#573E29",
+      "rgba": [
+        87,
+        62,
+        41,
+        255
+      ],
+      "pixel_count": 931,
+      "percentage": 22.73
+    },
+    {
+      "index": 4,
+      "role": "Subdued olive-brown",
+      "name": "Subdued Olive-Brown",
+      "hex": "#5B5331",
+      "rgba": [
+        91,
+        83,
+        49,
+        255
+      ],
+      "pixel_count": 115,
+      "percentage": 2.81
+    },
+    {
+      "index": 5,
+      "role": "Warm reddish brown",
+      "name": "Warm Reddish Brown",
+      "hex": "#6E442B",
+      "rgba": [
+        110,
+        68,
+        43,
+        255
+      ],
+      "pixel_count": 313,
+      "percentage": 7.64
+    },
+    {
+      "index": 6,
+      "role": "Muted ochre",
+      "name": "Muted Ochre",
+      "hex": "#845A36",
+      "rgba": [
+        132,
+        90,
+        54,
+        255
+      ],
+      "pixel_count": 313,
+      "percentage": 7.64
+    },
+    {
+      "index": 7,
+      "role": "Light dry-leaf brown",
+      "name": "Light Dry-Leaf Brown",
+      "hex": "#986D43",
+      "rgba": [
+        152,
+        109,
+        67,
+        255
+      ],
+      "pixel_count": 21,
+      "percentage": 0.51
+    }
+  ]
+}

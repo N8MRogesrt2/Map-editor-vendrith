@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+const d=path.dirname(new URL(import.meta.url).pathname);
+const p=JSON.parse(fs.readFileSync(path.join(d,'ANCHOR-FOOTPRINT-CANDIDATES.json'),'utf8'));
+const md=fs.readFileSync(path.join(d,'ANCHOR-FOOTPRINT-CANDIDATE-REVIEW.md'),'utf8');
+test('three anchor models are explicit and none is approved',()=>{assert.deepEqual(p.candidateModels.map(x=>x.id),['CELL_ORIGIN','FEATURE_BOUNDARY','FEATURE_BOUNDS']);assert.ok(p.candidateModels.every(x=>x.approved===false));});
+test('all seven semantic roles have hypotheses but no numeric anchor or selected model',()=>{assert.equal(p.roleHypotheses.length,7);assert.ok(p.roleHypotheses.every(x=>x.numericAnchor===null&&x.selectedModel===null));});
+test('TER-007 corner assets remain opaque composites',()=>{const c=p.roleHypotheses.filter(x=>x.role.startsWith('CLIFF_CORNER_'));assert.equal(c.length,4);assert.ok(c.every(x=>x.attachment.includes('opaque composite')));});
+test('fixture coverage includes straight, corners, map edges and multiple tile sizes',()=>{assert.equal(p.requiredFixtures.length,6);assert.ok(p.requiredFixtures.some(x=>x.includes('map-edge')));assert.ok(p.requiredFixtures.some(x=>x.includes('multiple document.tileSize')));});
+test('no implementation or integration is authorized',()=>{for(const v of Object.values(p.governance))assert.equal(v,false);assert.match(md,/Keep `CELL_ORIGIN` as a baseline comparison candidate, not a production default/);});

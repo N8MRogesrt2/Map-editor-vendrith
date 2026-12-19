@@ -1,0 +1,27 @@
+{
+  "stage": "10Q",
+  "asset_id": "TER-007",
+  "date": "2026-11-27",
+  "status": "source-edge-semantics-classified",
+  "classification": "NORMATIVE_PAIRED_COMPOSITION",
+  "classification_scope": "owner-approved-source-art-semantic-pair-compatibility-only",
+  "owner_approval_basis": {
+    "document": ".terrain-transfer-staging/renderer-composition-qa/CLIFF-ASSET-VISUAL-LOGICAL-MAPPING-PROPOSAL.md",
+    "approval_date": "2026-11-23",
+    "covers": ["semantic-roles", "documented-adjacency", "opaque-composite-corner-handling"]
+  },
+  "joins": [
+    {"id": "outer-headland-horizontal", "source_edge_a": "A.right", "source_edge_b": "B.left", "meaning": "two-tile-outer-headland-composition"},
+    {"id": "inner-alcove-horizontal", "source_edge_a": "C.right", "source_edge_b": "D.left", "meaning": "two-tile-inner-alcove-composition"},
+    {"id": "inner-left-to-outer-right-vertical", "source_edge_a": "C.bottom", "source_edge_b": "B.top", "meaning": "C-above-B-left-turn-composition"},
+    {"id": "inner-right-to-outer-left-vertical", "source_edge_a": "D.bottom", "source_edge_b": "A.top", "meaning": "D-above-A-right-turn-composition"}
+  ],
+  "pair_to_single_topology_turn": "OPEN",
+  "source_edge_to_R_in_R_out": "NOT_ESTABLISHED",
+  "V_source_pixel": "NOT_ESTABLISHED",
+  "eight_turn_exact_variant_lookup": "OPEN",
+  "numeric_placement_geometry": "OPEN",
+  "renderer_placement": "NOT_AUTHORIZED",
+  "implementation": "NOT_AUTHORIZED",
+  "asset_integration": "NOT_AUTHORIZED"
+}

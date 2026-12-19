@@ -1,0 +1,121 @@
+{
+  "asset_id": "TER-015",
+  "asset_name": "Mud Base Terrain",
+  "unique_color_count": 8,
+  "total_pixels": 4096,
+  "alpha_value": 255,
+  "colors": [
+    {
+      "index": 0,
+      "name": "Deep Mud Crevice",
+      "hex": "#2E1E14",
+      "rgba": [
+        46,
+        30,
+        20,
+        255
+      ],
+      "pixel_count": 219,
+      "coverage_percent": 5.35,
+      "role": "Tight dark mud fold shadow and deep compressed crevice"
+    },
+    {
+      "index": 1,
+      "name": "Dark Wet Mud",
+      "hex": "#3E291B",
+      "rgba": [
+        62,
+        41,
+        27,
+        255
+      ],
+      "pixel_count": 718,
+      "coverage_percent": 17.53,
+      "role": "Saturated dark mud furrow and lower-slope shadow"
+    },
+    {
+      "index": 2,
+      "name": "Rich Mud Shadow",
+      "hex": "#4F3523",
+      "rgba": [
+        79,
+        53,
+        35,
+        255
+      ],
+      "pixel_count": 935,
+      "coverage_percent": 22.83,
+      "role": "Dark-medium damp mud trough and shaded body"
+    },
+    {
+      "index": 3,
+      "name": "Core Mud Brown",
+      "hex": "#61422C",
+      "rgba": [
+        97,
+        66,
+        44,
+        255
+      ],
+      "pixel_count": 738,
+      "coverage_percent": 18.02,
+      "role": "Primary muddy brown midtone surface"
+    },
+    {
+      "index": 4,
+      "name": "Packed Moist Mud",
+      "hex": "#735035",
+      "rgba": [
+        115,
+        80,
+        53,
+        255
+      ],
+      "pixel_count": 341,
+      "coverage_percent": 8.33,
+      "role": "Raised dense mud mound body"
+    },
+    {
+      "index": 5,
+      "name": "Yellowish Clay Mud",
+      "hex": "#855E3E",
+      "rgba": [
+        133,
+        94,
+        62,
+        255
+      ],
+      "pixel_count": 755,
+      "coverage_percent": 18.43,
+      "role": "Warm yellowish-brown clay-mud material variation"
+    },
+    {
+      "index": 6,
+      "name": "Ochre Mud Ridge",
+      "hex": "#976E49",
+      "rgba": [
+        151,
+        110,
+        73,
+        255
+      ],
+      "pixel_count": 278,
+      "coverage_percent": 6.79,
+      "role": "Damp elevated mud ridge and upper-left mound crest"
+    },
+    {
+      "index": 7,
+      "name": "Moist Sheen Accent",
+      "hex": "#A87E55",
+      "rgba": [
+        168,
+        126,
+        85,
+        255
+      ],
+      "pixel_count": 112,
+      "coverage_percent": 2.73,
+      "role": "Controlled damp surface accent suggesting moisture without water glare"
+    }
+  ]
+}

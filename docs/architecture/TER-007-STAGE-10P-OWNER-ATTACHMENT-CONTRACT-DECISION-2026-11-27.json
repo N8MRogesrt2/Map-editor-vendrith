@@ -1,0 +1,40 @@
+{
+  "stage": "10P",
+  "asset_id": "TER-007",
+  "date": "2026-11-27",
+  "status": "owner-approved-contract-principle-only",
+  "options": {
+    "A": {
+      "name": "pixel-encoded-vertex-and-rays",
+      "evidence_status": "not-supported-by-current-evidence",
+      "requires": [
+        "native-pixel-or-boundary-coordinate-for-V",
+        "explicit-R-in-source-attachment",
+        "explicit-R-out-source-attachment",
+        "reproducible-source-construction-evidence"
+      ]
+    },
+    "B": {
+      "name": "topology-only-V-with-separate-visual-attachment-datum",
+      "evidence_status": "recommended",
+      "requires_future_approval": [
+        "logical-owner-and-boundary-pair",
+        "topology-vertex-and-directed-rays",
+        "exact-A-B-C-D-role",
+        "source-identity-and-bounds",
+        "placement-transform",
+        "composite-footprint",
+        "straight-placement-suppression",
+        "overlap-clipping-draw-order"
+      ]
+    }
+  },
+  "recommendation": "B",
+  "owner_decision": "APPROVED_OPTION_B",
+  "source_edge_adjacency_semantics": "OPEN",
+  "eight_turn_exact_variant_lookup": "OPEN",
+  "renderer_placement": "NOT_AUTHORIZED",
+  "implementation": "NOT_AUTHORIZED",
+  "owner_decision_date": "2026-11-27",
+  "owner_decision_scope": "attachment-contract-principle-only"
+}

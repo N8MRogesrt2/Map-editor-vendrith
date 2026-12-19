@@ -1,0 +1,91 @@
+{
+  "stage": "10M",
+  "asset_id": "TER-007",
+  "date": "2026-11-27",
+  "status": "candidate-traces-captured-review-pending",
+  "owner_approval": {
+    "convention": "approved",
+    "basis": "New Flattened-PNG Annotation Convention approved by project owner after Stage 10L",
+    "scope": "Separate reconstructed visual annotations only; no renderer placement or implementation"
+  },
+  "coordinate_system": {
+    "source_size": [64, 64],
+    "coordinate_type": "integer pixel indices / pixel centers",
+    "origin": "top-left",
+    "positive_x": "east",
+    "positive_y": "south",
+    "valid_x": [0, 63],
+    "valid_y": [0, 63],
+    "trace_order": "upper/north endpoint toward lower/south endpoint (increasing y)",
+    "trace_points_are": "sparse centerline anchors, not exhaustive contour pixels"
+  },
+  "authoring_basis": "reconstructed visual interpretation from unmodified flattened PNG; not historical authoring metadata",
+  "sources": [
+    {
+      "source_file": "TER-007-A.png",
+      "sha256": "c5dc70f2b052622bfd5d932bf0bcc124603176f1d261e2891f8637aa563a8c7c",
+      "semantic_role": "outer-left / convex",
+      "feature_id": "D4/D5",
+      "feature_description": "visible diagonal outer ridge/arris",
+      "polyline": [[31,18],[28,22],[25,26],[22,30],[19,34],[16,38],[13,42],[11,43]],
+      "confidence": "medium",
+      "reviewer_decision": "pending",
+      "V_pixel": "UNRESOLVED",
+      "R_in_polyline": "UNRESOLVED",
+      "R_out_polyline": "UNRESOLVED",
+      "high_ground_side": "UNRESOLVED",
+      "turf_landmarks": "UNRESOLVED as logical boundary attachments",
+      "notes": "Independently traced; do not derive B by mirroring A."
+    },
+    {
+      "source_file": "TER-007-B.png",
+      "sha256": "8c6f9f897b18a099957173ea36b8ec9e106e928d37903cbcaf9feac4cf57080c",
+      "semantic_role": "outer-right / convex",
+      "feature_id": "D4/D5",
+      "feature_description": "visible diagonal outer ridge/arris",
+      "polyline": [[32,18],[35,22],[38,26],[41,30],[44,34],[47,38],[50,42],[52,43]],
+      "confidence": "medium",
+      "reviewer_decision": "pending",
+      "V_pixel": "UNRESOLVED",
+      "R_in_polyline": "UNRESOLVED",
+      "R_out_polyline": "UNRESOLVED",
+      "high_ground_side": "UNRESOLVED",
+      "turf_landmarks": "UNRESOLVED as logical boundary attachments",
+      "notes": "Independently traced; not derived by mirroring A."
+    },
+    {
+      "source_file": "TER-007-C.png",
+      "sha256": "317058624f7eac6bd47e21f2312a38b5d0fa2d944202de5519b7911e48e9ad48",
+      "semantic_role": "inner-left / concave",
+      "feature_id": "D0/D1",
+      "feature_description": "visible shaded inner gully crease",
+      "polyline": [[30,25],[33,29],[36,33],[39,37],[42,41],[45,45],[48,48],[50,49]],
+      "confidence": "medium",
+      "reviewer_decision": "pending",
+      "V_pixel": "UNRESOLVED",
+      "R_in_polyline": "UNRESOLVED",
+      "R_out_polyline": "UNRESOLVED",
+      "high_ground_side": "UNRESOLVED",
+      "turf_landmarks": "UNRESOLVED as logical boundary attachments",
+      "notes": "Independently traced; do not derive D by mirroring C."
+    },
+    {
+      "source_file": "TER-007-D.png",
+      "sha256": "93ddcd9187b95a4115ad5d73fddeb95dec09613a9e20a76ea27a8546e627cf54",
+      "semantic_role": "inner-right / concave",
+      "feature_id": "D0/D1",
+      "feature_description": "visible shaded inner gully crease",
+      "polyline": [[32,25],[29,29],[26,33],[23,37],[20,41],[17,45],[14,48],[12,49]],
+      "confidence": "medium",
+      "reviewer_decision": "pending",
+      "V_pixel": "UNRESOLVED",
+      "R_in_polyline": "UNRESOLVED",
+      "R_out_polyline": "UNRESOLVED",
+      "high_ground_side": "UNRESOLVED",
+      "turf_landmarks": "UNRESOLVED as logical boundary attachments",
+      "notes": "Independently traced; not derived by mirroring C."
+    }
+  ],
+  "eight_turn_mapping": "OPEN",
+  "renderer_placement": "NOT_AUTHORIZED"
+}

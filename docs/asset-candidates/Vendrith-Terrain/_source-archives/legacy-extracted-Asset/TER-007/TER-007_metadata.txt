@@ -1,0 +1,36 @@
+PROJECT: Vendrith Map Asset Pack (World-of-vendrith)
+ASSET_ID: TER-007
+ASSET_NAME: Dirt Cliff Corner Transitions
+VERSION: v1.0
+CATEGORY: Terrain / Cliff Transition
+STATUS: CANDIDATE — NOT INTEGRATED — AWAITING OWNER REVIEW
+REPOSITORY_INTEGRATION: NOT_INTEGRATED (No existing assets or repositories modified)
+
+VARIANTS:
+  - TER-007-A.png : Outer corner — left (convex 90-degree projecting earth mass; 64x64 RGBA; 15 colors; 3008 bytes; SHA-256: c5dc70f2b052622bfd5d932bf0bcc124603176f1d261e2891f8637aa563a8c7c)
+  - TER-007-B.png : Outer corner — right (convex 90-degree projecting earth mass; 64x64 RGBA; 15 colors; 2800 bytes; SHA-256: 8c6f9f897b18a099957173ea36b8ec9e106e928d37903cbcaf9feac4cf57080c)
+  - TER-007-C.png : Inner corner — left (concave 90-degree recessed cliff corner; 64x64 RGBA; 14 colors; 4351 bytes; SHA-256: 317058624f7eac6bd47e21f2312a38b5d0fa2d944202de5519b7911e48e9ad48)
+  - TER-007-D.png : Inner corner — right (concave 90-degree recessed cliff corner; 64x64 RGBA; 14 colors; 4584 bytes; SHA-256: 93ddcd9187b95a4115ad5d73fddeb95dec09613a9e20a76ea27a8546e627cf54)
+
+PREVIEWS (NEAREST-NEIGHBOR 2X):
+  - TER-007_preview_3x3.png : 3x3 tile arrangement (192x192 native -> 384x384 2x nearest-neighbor; 21082 bytes; SHA-256: f9969f62a4efa3098839ce564a2ea0aacb041d084456511af93616a4e3ee9aff)
+  - TER-007_preview_5x5.png : 5x5 static mock map demonstrating all four corner variants connected to straight cliff-wall sections (320x320 native -> 640x640 2x nearest-neighbor; 47640 bytes; SHA-256: b5b5f6c5d923af87cd6dadb9b62360d47f001332f8da7f23811e038f3ebcdf2e)
+
+TECHNICAL_SPECIFICATION:
+  - Native Resolution: 64x64 px
+  - Logical Game Cell: 32x32 px
+  - Format: PNG
+  - Color Mode: RGBA (8-bit per channel)
+  - Alpha Channel: Opaque (255..255 across all 4,096 pixels per tile)
+  - Max Colors Per Tile: 16 (Vendrith Shared Terrain Palette: grass_8 + dirt_and_cliff_8)
+  - Scaling / Rendering: Nearest-neighbor only (zero anti-aliasing, blur, gradients, noise, labels, borders, or watermarks)
+
+REFERENCES_READ_ONLY:
+  - VMA-GRASS-003 v1.0 (grass_base.png, SHA-256: 97682afaae999f282d06047b590d0725accb484c3c9735827a58291a8f573a32)
+  - TER-002 V2 (dirt_base_v2.png, SHA-256: c5ffea87b4dd5515801a49a2e6ee43c4bc5413e1acd952a13ad4499e43dddfc9)
+  - TER-003 V4 (dirt_cliff_face_A_v4.png..D_v4.png)
+  - TER-004 V1.0 (TER-004-A.png..D.png)
+  - TER-005 V1.0 (TER-005-A.png..D.png)
+
+RUNTIME_TESTING_DISCLOSURE:
+  - PixiJS runtime, collision polygon, and map-editor integration tests were NOT executed on this candidate package.

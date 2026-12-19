@@ -1,0 +1,237 @@
+{
+  "contractId": "VMA-TER-005-FEATURE-BOUNDARY-PLACEMENT-DTO-001",
+  "status": "DESIGN_CONTRACT_NOT_IMPLEMENTED",
+  "ownerDecision": {
+    "model": "FEATURE_BOUNDARY",
+    "status": "APPROVED",
+    "date": "2026-11-23"
+  },
+  "scope": {
+    "role": "CLIFF_FOOT",
+    "assets": [
+      "TER-005-A",
+      "TER-005-B",
+      "TER-005-C",
+      "TER-005-D"
+    ],
+    "logicalOwner": "CliffFeature"
+  },
+  "cardinality": "exactly one CLIFF_FOOT placement per logical CliffFeature segment requiring a foot band",
+  "dtoFields": {
+    "contractId": {
+      "type": "string",
+      "required": true
+    },
+    "placementId": {
+      "type": "string",
+      "required": true,
+      "identityInputs": [
+        "documentRef.documentId",
+        "featureRef.featureId",
+        "featureSegmentRef",
+        "role",
+        "authoredOrientation"
+      ],
+      "mustNotDependOn": [
+        "array traversal order",
+        "wall clock",
+        "random state"
+      ]
+    },
+    "documentRef": {
+      "type": "object",
+      "requiredFields": [
+        "documentId",
+        "sourceRevision"
+      ],
+      "coordinateSpace": "logical document identity"
+    },
+    "featureRef": {
+      "type": "object",
+      "requiredFields": [
+        "featureId",
+        "featureRevision"
+      ],
+      "owner": "CliffFeature"
+    },
+    "featureSegmentRef": {
+      "type": "object",
+      "requiredFields": [
+        "featureSegmentId",
+        "upperAttachment",
+        "lowerAttachment"
+      ],
+      "referenceSpace": "map-scoped authoritative boundarySegments collection",
+      "persistentSegmentIdIntroduced": false,
+      "referenceShape": {
+        "upperAttachment": {
+          "requiredFields": [
+            "boundarySegmentId",
+            "ownerFeatureId"
+          ]
+        },
+        "lowerAttachment": {
+          "requiredFields": [
+            "boundarySegmentId",
+            "ownerFeatureId"
+          ]
+        },
+        "resolution": "Each boundarySegmentId resolves to exactly one map-scoped boundarySegments record; geometry is read from that canonical record, not copied into the DTO."
+      },
+      "featureSegmentId": {
+        "type": "stable string",
+        "required": true,
+        "semantics": "one identity per logical CliffFeature run; disconnected runs use distinct IDs"
+      }
+    },
+    "role": {
+      "const": "CLIFF_FOOT"
+    },
+    "assetRef": {
+      "type": "approved asset catalog reference",
+      "allowedAssets": [
+        "TER-005-A",
+        "TER-005-B",
+        "TER-005-C",
+        "TER-005-D"
+      ],
+      "variantPairingRule": null
+    },
+    "sourceConstraints": {
+      "upper": {
+        "name": "FOOT_UPPER_JOIN_EDGE",
+        "coordinateSpace": "source-image-pixels",
+        "locus": {
+          "x": [
+            0,
+            63
+          ],
+          "y": 0
+        }
+      },
+      "lower": {
+        "name": "FOOT_GROUND_JOIN_EDGE",
+        "coordinateSpace": "source-image-pixels",
+        "locus": {
+          "x": [
+            0,
+            63
+          ],
+          "y": 63
+        }
+      }
+    },
+    "drawBand": {
+      "const": "CLIFF_FOOT",
+      "coordinateSpace": "semantic-order-only",
+      "numericZIndex": null
+    },
+    "geometryProfileRef": {
+      "type": "versioned approved geometry profile reference",
+      "status": "UNRESOLVED"
+    },
+    "geometryResolution": {
+      "status": "UNRESOLVED",
+      "requiredBeforePixi": [
+        "sourceCrop",
+        "scaleConversion",
+        "namedAnchor",
+        "drawOffset",
+        "destinationBounds",
+        "overhang",
+        "clipPolicy",
+        "clipBounds",
+        "profileRevisionAndApproval"
+      ]
+    },
+    "provenance": {
+      "requiredFields": [
+        "sourcePackage",
+        "sourcePath",
+        "sourceSha256",
+        "reviewStatus"
+      ]
+    }
+  },
+  "topologySemantics": {
+    "collectionScope": "map-wide sidecar boundarySegments collection; not nested or duplicated per feature",
+    "canonicalRecordFields": [
+      "id",
+      "ownerFeatureId",
+      "featureSegmentId",
+      "boundaryRole",
+      "adjacentFeatureId",
+      "from",
+      "to",
+      "lowSideElevation"
+    ],
+    "attachmentReferenceFields": [
+      "boundarySegmentId",
+      "ownerFeatureId"
+    ],
+    "upperAttachment": "references the feature-owned logical boundary used for the TER-003/TER-005 face-to-foot join",
+    "lowerAttachment": "references the feature-owned boundary constrained against the TER-002-v2 upper ground edge",
+    "bothAttachmentsMustResolveToFeatureOwner": true,
+    "ownerRule": "The referenced segment ownerFeatureId must equal featureRef.featureId; map-wide ownership rules decide the canonical owner before rendering.",
+    "geometrySource": "Resolve from canonical segment record: integer grid vertices from/to, lower-side elevation lowSideElevation; never from source pixels.",
+    "doesNotIntroduce": [
+      "new persisted schema implementation",
+      "MapDocument v1 migration",
+      "runtime sidecar parser or serializer",
+      "source-pixel-to-logical-boundary selector"
+    ],
+    "attachmentSelectionStatus": "OWNER_APPROVED_EXPLICIT_BOUNDARY_ROLE_DESIGN_NOT_PERSISTED_OR_INTEGRATED",
+    "candidateAnalyzer": "analyze-ter005-topology-attachment-candidates.mjs",
+    "candidateAnalyzerGuarantees": [
+      "only canonical ownerFeatureId matches are considered",
+      "only strict owner elevation > lowSideElevation edges are enumerated",
+      "higher-neighbor-owned shared edges are not reassigned",
+      "equal-height edges do not emit cliff candidates",
+      "candidate analyzer remains diagnostic-only and does not write role annotations"
+    ],
+    "boundaryRoleContract": {
+      "status": "OWNER_APPROVED_DESIGN_ONLY",
+      "allowedValues": [
+        "upper_attachment",
+        "lower_attachment"
+      ],
+      "scope": "canonical map-wide boundarySegments record",
+      "requiresUniqueRecordPerRole": true,
+      "requiresDistinctRecordsForRoles": true,
+      "requiresUpstreamCornerJunctionDisambiguation": true,
+      "oneToManyAttachmentsAllowed": false,
+      "failClosed": "Any missing, duplicate, contradictory, malformed, wrong-owner, wrong-segment, or elevation-ineligible annotation returns both attachments null."
+    },
+    "semanticResolver": "resolve-ter005-boundary-role-attachments.mjs",
+    "semanticResolverStatus": "PURE_STAGING_PROPOSAL_NOT_WIRED_TO_PERSISTED_TOPOLOGY_OR_RUNTIME"
+  },
+  "invariants": [
+    "one placement contains both upper and lower source datum constraints",
+    "two source datums never create two placements",
+    "source pixel loci are not logical map anchors",
+    "collision and walkability remain outside visual placement DTO",
+    "no geometry fallback defaults",
+    "no 0.5x or 32x32 geometry assumption",
+    "no TER-003/TER-005 variant suffix pairing rule"
+  ],
+  "pixiGate": {
+    "requiresFullyApprovedGeometryProfile": true,
+    "currentStatus": "BLOCKED_NO_ACTIVE_CLIFF_OVERLAY_PATH_OR_PIXI_HARNESS"
+  },
+  "governance": {
+    "stagingOnly": true,
+    "runtimeChanged": false,
+    "plannerImplementationChanged": false,
+    "sourceAssetsChanged": false,
+    "worldOfVendrithChanged": false,
+    "commitPushPrMergeDeploy": false,
+    "persistedSchemaChanged": false,
+    "sidecarChanged": false
+  },
+  "reconciliation": {
+    "source": "docs/asset-candidates/terrain/Vendrith-Terrain-TER-001-TER-007/WORLD-OF-VENDRITH-CLIFF-FEATURE-RECONCILIATION.md",
+    "decision": "map-wide boundarySegments with stable segment id and ownerFeatureId/adjacentFeatureId",
+    "status": "design-contract-only; no persisted TypeScript schema or runtime implementation",
+    "supersedes": "earlier staging wording start.cell/start.edge/end.cell/end.edge"
+  }
+}

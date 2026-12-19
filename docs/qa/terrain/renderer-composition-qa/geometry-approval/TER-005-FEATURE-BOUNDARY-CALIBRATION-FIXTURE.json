@@ -1,0 +1,115 @@
+{
+  "contractId": "VMA-TER-005-FEATURE-BOUNDARY-CALIBRATION-FIXTURE-001",
+  "status": "MODEL_OWNER_APPROVED_RENDERER_HARNESS_PENDING",
+  "ownerDecision": {
+    "model": "FEATURE_BOUNDARY",
+    "status": "APPROVED",
+    "date": "2026-11-23"
+  },
+  "scope": {
+    "assets": [
+      "TER-003-A..D",
+      "TER-005-A..D",
+      "TER-002-v2"
+    ],
+    "logicalOwner": "CliffFeature"
+  },
+  "placementInvariant": {
+    "visualBand": "CLIFF_FOOT",
+    "placementCardinality": "one placement per logical CliffFeature segment",
+    "topologySource": "authoritative CliffFeature topology",
+    "sourceDatums": {
+      "upper": {
+        "name": "FOOT_UPPER_JOIN_EDGE",
+        "x": [
+          0,
+          63
+        ],
+        "y": 0
+      },
+      "lower": {
+        "name": "FOOT_GROUND_JOIN_EDGE",
+        "x": [
+          0,
+          63
+        ],
+        "y": 63
+      }
+    },
+    "datumSemantics": "constraints on opposite ends of one visual band; neither datum is a point anchor",
+    "collisionWalkabilitySource": "logical feature data only"
+  },
+  "calibrationCases": [
+    {
+      "id": "straight-chain",
+      "required": true,
+      "description": "TER-003 to TER-005 to TER-002 continuity for a straight CliffFeature"
+    },
+    {
+      "id": "multi-cell-face",
+      "required": true,
+      "description": "multi-cell vertical face depth with both TER-005 datums visible"
+    },
+    {
+      "id": "tile-size-variation",
+      "required": true,
+      "tileSizes": [
+        "two or more distinct document.tileSize values"
+      ],
+      "description": "prove transform is not hard-coded to 32px"
+    },
+    {
+      "id": "map-edge-clipping",
+      "required": true,
+      "description": "feature terminates at map edge; capture actual clipping output"
+    },
+    {
+      "id": "stable-feature-identity",
+      "required": true,
+      "description": "placement identity remains stable and variant selection deterministic"
+    },
+    {
+      "id": "draw-band-overlap",
+      "required": true,
+      "description": "capture overlap against ground and world objects using semantic bands"
+    },
+    {
+      "id": "logical-gameplay-data",
+      "required": true,
+      "description": "assert collision/walkability from logical feature data, independent of art"
+    }
+  ],
+  "requiredCapture": [
+    "logical CliffFeature input",
+    "placement DTO",
+    "source asset and variant identity",
+    "document.tileSize",
+    "destination bounds once implemented",
+    "actual Pixi render output",
+    "clipping result",
+    "semantic draw band"
+  ],
+  "prohibitedInThisFixture": [
+    "invented numeric anchor",
+    "assumed 0.5x scale",
+    "assumed 32x32 destination",
+    "inferred offset or overhang",
+    "two placements solely because there are two datums",
+    "variant pairing rule",
+    "sprite-derived collision or walkability"
+  ],
+  "implementationState": "NOT_IMPLEMENTED \u2014 target workspace has no active Pixi cliff-overlay placement path or harness; this is a renderer-neutral contract fixture only.",
+  "placementDtoContract": {
+    "contractId": "VMA-TER-005-FEATURE-BOUNDARY-PLACEMENT-DTO-001",
+    "markdown": "TER-005-FEATURE-BOUNDARY-PLACEMENT-DTO.md",
+    "machineReadable": "TER-005-FEATURE-BOUNDARY-PLACEMENT-DTO.json",
+    "status": "DESIGN_CONTRACT_NOT_IMPLEMENTED",
+    "topologyReferenceModel": "map-wide boundarySegments; attachments resolve by boundarySegmentId + ownerFeatureId",
+    "validator": "validate-ter005-feature-boundary-placement.mjs",
+    "validatorTests": "ter005-feature-boundary-placement-validator.test.mjs",
+    "topologyReconciled": true,
+    "candidateAnalyzer": "analyze-ter005-topology-attachment-candidates.mjs",
+    "candidateAnalyzerTests": "ter005-topology-attachment-candidates.test.mjs",
+    "attachmentSelectionStatus": "UNRESOLVED_NO_APPROVED_SEMANTIC_SELECTOR"
+  }
+}

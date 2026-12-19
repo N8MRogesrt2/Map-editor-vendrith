@@ -1,0 +1,102 @@
+# PRODUCTION-BRIEF — TER-018: Swamp Ground Base Terrain
+
+## 1. Identity and scope
+
+| Parameter | Requirement |
+|---|---|
+| Asset ID | `TER-018` (provisional sequential assignment after TER-017; roadmap numbering not yet amended) |
+| Name | Swamp Ground Base Terrain |
+| Category | Ground Terrain — Base Tile |
+| Project / target repository | Vendrith World / `rakarakaa775/Map-editor-vendrith` |
+| Pack | Vendrith Map Asset Pack — Terrain Pack v1.1 |
+| Source file | `TER-018-swamp-ground.png` |
+| Semantic key | `terrain.base.swamp` |
+| Native dimensions | Exactly 64×64 pixels |
+| Format / mode | PNG, RGBA, 8-bit channels |
+| Alpha | Fully opaque: alpha 255 for all 4,096 pixels |
+| Camera | Orthographic top-down ground plane; no isometric or perspective view |
+| Tiling | Seamless toroidal tiling on all four edges and all four corners |
+| Runtime target | Source-to-runtime mapping is not to be assumed; retain the established 64×64 source and defer renderer validation |
+| Scope | A standalone swamp/peat ground fill only; no transition, shoreline, water-edge, cliff, prop, or gameplay object |
+
+## 2. Material identity
+
+The tile must read unmistakably as **wet swamp soil / peat bog ground**, not generic mud, forest litter, grass, or water.
+
+- Primary surface: dark, saturated peat and decomposed organic soil.
+- Surface structure: irregular compact peat clods, damp soil patches, subtle organic mottling, and small restrained areas of stagnant moisture.
+- Moisture cues may use a few discrete darker or muted green-brown patches. Any puddle-like marks must remain shallow surface coloration, not depict a water body, shoreline, or reflective pool.
+- Optional moss/algae coloration must be sparse and integrated into the ground material; it must not turn the tile into a grassy or leafy forest-floor tile.
+- The overall texture should feel heavy, waterlogged, soft, and organic, with lower granular contrast than gravel and less smooth raised-clay structure than TER-015 Mud.
+- Keep the material readable at 64×64 and when viewed as a 32×32 logical tile.
+
+## 3. Distinction from existing base terrain
+
+Explicitly compare the candidate against these references before finalizing:
+
+- TER-015 Mud: swamp must look more waterlogged and peat-rich, with subtle organic/moss coloration; do not reuse its broad smooth raised-clay forms.
+- TER-016 Forest Floor: swamp must not become a carpet of leaves, twigs, or dry litter; avoid its dry debris/high-frequency leaf character.
+- TER-001 Grass and TER-017 Dry Grass: no dominant blades, tufts, or straw coverage.
+- TER-002 Dirt: avoid generic dry granular soil.
+- TER-008 Sand: avoid pale sandy/beige coverage.
+- TER-012 Stone and TER-014 Gravel: no dominant exposed rock slabs or pebble/grit field.
+
+Use the actual repository source PNGs for side-by-side comparison if available. Do not invent or regenerate reference assets.
+
+## 4. Pixel-art and palette constraints
+
+- Crisp, deliberate pixel clusters and hard pixel edges.
+- Maximum 8 unique RGBA colors in the native source.
+- Fully opaque alpha; no transparency.
+- Discrete color steps only; no anti-aliasing, blur, smooth gradients, photographic noise, or 3D-render effects.
+- Consistent restrained top-left lighting, matching the existing terrain pack where lighting is visible.
+- No black outlines, drop shadows, border/frame, text, labels, watermark, UI, characters, plants as separate props, rocks as separate props, reeds, logs, mushrooms, bones, or decorative objects.
+- No post-generation resizing, smoothing, interpolation, or lossy conversion of the 64×64 master.
+
+## 5. Seam and repetition requirements
+
+- The source must tile seamlessly left-to-right and top-to-bottom, including all four corner joins.
+- Use genuinely periodic/toroidal construction or an equivalent verifiable method; do not merely place matching colors on the outermost pixels.
+- Avoid obvious repeated landmarks, rings, diagonal bands, grid patterns, mirrored halves, radial symmetry, and recognizable 3×3 or 5×5 motifs.
+- Review both 3×3 and 5×5 tiled compositions at nearest-neighbor scale.
+- Report seam diagnostics and repetition observations separately. Do not claim a numeric threshold unless the applicable repository contract defines one.
+
+## 6. Required production package
+
+Deliver the following as one organized candidate package, without modifying any existing TER folder or runtime asset:
+
+1. `TER-018-swamp-ground.png` — exact 64×64 RGBA master.
+2. `PRODUCTION-BRIEF.md` — this brief, included in the package.
+3. `PRODUCTION-REPORT.md` — tool/model/method, generation date, revision history, and exact production steps.
+4. `ASSET-METADATA.json` — ID, name, semantic key, dimensions, mode, alpha, palette count, file size, SHA-256, author/tool, method, date, status, and license/provenance fields.
+5. `SOURCE-PROMPT.md` — exact prompt and any revision prompts used.
+6. `SOURCE-AND-PROVENANCE.md` — disclose whether generated by Gemini, scripted, or edited; identify all reference inputs and their origins; do not fabricate prompt history or provenance.
+7. `TECHNICAL-QA-REPORT.md` — dimensions, PNG/RGBA validation, alpha scan, unique color count, pixel-art hygiene review, exact SHA-256, and reproducibility details where applicable.
+8. `SEAM-AND-TILING-QA.md` — edge/corner diagnostics and 3×3 plus 5×5 nearest-neighbor tiled evidence.
+9. `VISUAL-QA-REPORT.md` — native-size and enlarged inspection, material identity, repetition, and side-by-side comparison against TER-002, TER-015, TER-016, TER-001, and TER-017 where source references are accessible.
+10. `previews/` — clearly labelled nearest-neighbor previews only; never substitute previews for the native source.
+11. `SHA256SUMS.txt` and `MANIFEST.md` — exact package inventory and hashes.
+12. One ZIP containing the complete package, with a single top-level `TER-018/` directory. Verify ZIP CRC and re-check the PNG hash after extraction.
+
+If a requested check cannot be performed, mark it NOT TESTED or BLOCKED and explain why. Do not fabricate results, screenshots, hashes, dates, tool versions, or source files.
+
+## 7. Acceptance gates
+
+The package may be submitted for owner review only when:
+- Native image is exactly 64×64 PNG RGBA and fully opaque.
+- Palette is no more than 8 colors.
+- Swamp material identity is distinct from Mud, Forest Floor, Dirt, Grass, and Dry Grass.
+- Seam/corner joins are reviewed and supported by reproducible evidence.
+- 3×3 and 5×5 repetition review is documented.
+- All source/package hashes and ZIP CRC are verified.
+- Provenance and tool/method are honestly disclosed.
+
+Owner approval, independent QA, rights/license clearance, renderer QA, and runtime integration remain separate decisions. A technically valid candidate is not automatically approved, licensed, released, or integrated.
+
+## 8. Change-control restrictions
+
+- Work only on TER-018 candidate deliverables.
+- Do not modify TER-001 through TER-017, the production roadmap, runtime assets, editor code, or unrelated documentation.
+- Do not commit, push, merge, deploy, switch branches, reset, or delete files.
+- Preserve every source and revision. A revision must receive a new version, hash, and QA record.
+- Initial status: `PRODUCTION CANDIDATE — PENDING INDEPENDENT QA AND OWNER APPROVAL`.

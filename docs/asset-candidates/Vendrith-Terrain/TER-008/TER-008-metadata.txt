@@ -1,0 +1,42 @@
+ASSET_ID: TER-008
+ASSET_NAME: Sand Base Terrain
+PROJECT: Vendrith Map Editor
+CATEGORY: Ground Terrain / Base Surface
+SUBTYPE: Base Ground Tile (Homogeneous / Non-Edge)
+PRODUCTION_STAGE: Initial Asset Creation
+ACCEPTANCE_STATUS: CANDIDATE — PENDING INDEPENDENT QA AND OWNER APPROVAL
+
+[TECHNICAL_SPECIFICATIONS]
+CANVAS_WIDTH_PX: 64
+CANVAS_HEIGHT_PX: 64
+LOGICAL_CELL_SCALE: 32x32 (2x2 pixel-art cluster grid)
+FILE_FORMAT: PNG (Lossless, unscaled native binary)
+COLOR_MODE: RGBA (8-bit per channel, 32-bit total)
+ALPHA_RANGE: 255..255 (100% opaque, 0 transparent pixels)
+ORIENTATION: Neutral top-down ground surface
+TILING_MODE: Seamless toroidal repetition (Horizontal + Vertical)
+COLOR_COUNT: 8 indexed warm sandy beige tones
+
+[COLOR_PALETTE]
+SND0: #9C7F5B | RGB(156, 127,  91) |  36 px ( 0.88%) | Muted warm brown mineral grain
+SND1: #AC8F69 | RGB(172, 143, 105) | 140 px ( 3.42%) | Shaded warm tan micro-trough
+SND2: #BB9F77 | RGB(187, 159, 119) | 638 px (15.58%) | Soft shaded golden-tan sand
+SND3: #C9AE85 | RGB(201, 174, 133) | 1198 px (29.25%) | Lower midtone natural sand
+SND4: #D6BD93 | RGB(214, 189, 147) | 1544 px (37.70%) | Dominant warm sandy beige
+SND5: #E0CAA2 | RGB(224, 202, 162) | 417 px (10.18%) | Sunlit light tan sand crest
+SND6: #E9D6B0 | RGB(233, 214, 176) | 105 px ( 2.56%) | Soft pale sand highlight
+SND7: #F1E0BD | RGB(241, 224, 189) |  18 px ( 0.44%) | Subtle quartz/shell-dust glint
+
+[ART_AND_CONTENT_CONSTRAINTS]
+ORIGINAL_ARTWORK: True (synthesized independently for TER-008; zero pixel reuse from Grass or Dirt assets)
+CONTAINS_TRANSITIONS: False (no water, grass, dirt, cliff, or elevation edges)
+CONTAINS_PROPS: False (no rocks, shells, footprints, plants, or decorative objects)
+GAMEPLAY_PROPERTIES_DEFINED: None (reserved for downstream engine configuration)
+
+[QA_SUMMARY]
+TECHNICAL_QA_RESULT: PASS (Candidate)
+HORIZONTAL_SEAM_DELTA_RGB: 5.25 (Interior baseline: 8.82; ratio: 0.59x)
+VERTICAL_SEAM_DELTA_RGB: 8.28 (Interior baseline: 8.80; ratio: 0.94x)
+CORNER_CONTINUITY_DELTA_RGB: TL<->BR 9.50 | TR<->BL 7.08
+PREVIEW_3X3_FILE: previews/TER-008-preview-3x3.png (192x192 RGBA)
+PREVIEW_5X5_FILE: previews/TER-008-preview-5x5.png (320x320 RGBA)

@@ -1,0 +1,48 @@
+{
+  "asset_id": "TER-015",
+  "asset_name": "Mud Base Terrain",
+  "pack": "Vendrith Map Asset Pack \u2014 Terrain Pack v1.1",
+  "repository": "rakarakaa775/Map-editor-vendrith",
+  "standard_reference": "docs/standards/terrain-asset-standard.md",
+  "filename": "TER-015-mud-base.png",
+  "semantic_key": "terrain.base.mud",
+  "target_resolution_px": [
+    64,
+    64
+  ],
+  "actual_resolution_px": [
+    64,
+    64
+  ],
+  "runtime_logical_cell_px": [
+    32,
+    32
+  ],
+  "runtime_mapping": "1 source tile (64x64 px) -> 1 logical cell (32x32 px) at 2:1 scale",
+  "sampling_method": "nearest-neighbor",
+  "prohibited_filtering": [
+    "bilinear",
+    "bicubic"
+  ],
+  "format": "PNG",
+  "color_mode": "RGBA",
+  "alpha": 255,
+  "projection": "Orthographic top-down",
+  "visual_style": "HD top-down pixel art",
+  "intended_use": "Seamless terrain tile",
+  "unique_color_count": 8,
+  "file_size_bytes": 2426,
+  "sha256": "bd3f44aa38a255f5c46dfce51ae34714eeafb109970a75b5b5db341007ef908e",
+  "generator_script": "source/generate_ter015_mud_base.py",
+  "generator_seed": 202604152,
+  "reproducibility_status": "BYTE_FOR_BYTE_VERIFIED_IN_REFERENCE_ENV",
+  "visual_repetition_verdict": "CONDITIONAL PASS",
+  "reference_visual_differentiation_status": "PASS — compared directly with TER-002, TER-014, and TER-012 on 2026-12-18",
+  "runtime_integration_status": "NOT TESTED",
+  "production_status": "PRODUCTION CANDIDATE \u2014 PENDING INDEPENDENT QA AND OWNER APPROVAL",
+  "qa_status": "DOCUMENTATION_REVISED_PENDING_INDEPENDENT_AUDIT",
+  "license_status": "UNKNOWN",
+  "created_at": "2026-12-14T17:54:22Z",
+  "revised_at": "2026-12-14T18:02:57Z",
+  "production_tool": "Python 3.10.16 + NumPy 1.26.3 + Pillow 10.2.0 (Deterministic Toroidal Pixel-Art Synthesis)"
+}

@@ -1,0 +1,12 @@
+{
+  "specId": "VMA-CLIFF-RENDER-PATH-SPEC-001",
+  "status": "DESIGN_ONLY_NOT_IMPLEMENTED",
+  "target": "World Builder PixiJS map editor renderer",
+  "evidenceSnapshot": "ffb9d5b987c16264b33e45a1b36d8239604b4300",
+  "ownerApprovedDrawOrderBackToFront": ["GROUND_BASE", "CLIFF_FOOT", "CLIFF_FACE", "CLIFF_RIDGE_TOP", "WORLD_OBJECTS", "EDITOR_SELECTION_AND_DEBUG"],
+  "pipeline": ["logical-feature-validation", "pure-placement-planner", "approved-geometry-profile-resolution", "placement-plan-validation", "Pixi-adapter", "semantic-render-containers"],
+  "proposedModules": ["cliff-feature-model", "cliff-feature-validation", "cliff-asset-catalog", "cliff-placement-planner", "cliff-placement-geometry", "cliff-placement-validator", "pixi-cliff-overlay-renderer", "cliff-render-debug"],
+  "hardBlockers": ["role-specific source crop", "source-to-destination scale", "per-role anchor", "draw offsets", "destination bounds and overhang", "clip policy and bounds", "TER-007 corner band/overlap mapping", "variant pool and neighborhood policy", "asset provenance/license/final approval"],
+  "safeguards": ["no geometry fallback defaults", "no MapDocument v1 mutation", "no MapLayerKind change prescribed", "no collision derived from art", "TER-007 remains opaque composite", "no 32px hardcode", "actual Pixi golden renders only"],
+  "governance": {"runtimeChanged": false, "assetsChanged": false, "bindingsChanged": false, "productionIntegration": false, "commitPushPRMergeDeploy": false}
+}

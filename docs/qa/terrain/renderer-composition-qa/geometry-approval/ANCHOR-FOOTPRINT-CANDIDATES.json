@@ -1,0 +1,22 @@
+{
+  "reviewId": "VMA-TER-ANCHOR-REVIEW-001",
+  "status": "VISUAL_REVIEW_COMPLETE_CANDIDATES_NOT_APPROVED",
+  "sourceVisualReview": {"assetCount":16,"roles":["TER-003 CLIFF_FACE","TER-004 CLIFF_RIDGE_TOP","TER-005 CLIFF_FOOT","TER-007 OUTER/INNER CORNER COMPOSITES"],"allAssetsOpaque":true},
+  "candidateModels": [
+    {"id":"CELL_ORIGIN","description":"complete source placed at logical cell top-left","approved":false},
+    {"id":"FEATURE_BOUNDARY","description":"role-specific source landmark attached to named logical boundary","approved":false},
+    {"id":"FEATURE_BOUNDS","description":"placement against explicit feature-relative bounds/footprint","approved":false}
+  ],
+  "roleHypotheses": [
+    {"role":"CLIFF_RIDGE_TOP","asset":"TER-004-A..D","attachment":"grass/dirt transition associated with upper cliff boundary","numericAnchor":null,"selectedModel":null},
+    {"role":"CLIFF_FACE","asset":"TER-003-A..D","attachment":"face region associated with vertical cliff boundary below ridge","numericAnchor":null,"selectedModel":null},
+    {"role":"CLIFF_FOOT","asset":"TER-005-A..D","attachment":"lower transition associated with cliff base","numericAnchor":null,"selectedModel":null},
+    {"role":"CLIFF_CORNER_OUTER_LEFT","asset":"TER-007-A","attachment":"outer-turn feature footprint; opaque composite","numericAnchor":null,"selectedModel":null},
+    {"role":"CLIFF_CORNER_OUTER_RIGHT","asset":"TER-007-B","attachment":"outer-turn feature footprint; opaque composite","numericAnchor":null,"selectedModel":null},
+    {"role":"CLIFF_CORNER_INNER_LEFT","asset":"TER-007-C","attachment":"inner-turn feature footprint; opaque composite","numericAnchor":null,"selectedModel":null},
+    {"role":"CLIFF_CORNER_INNER_RIGHT","asset":"TER-007-D","attachment":"inner-turn feature footprint; opaque composite","numericAnchor":null,"selectedModel":null}
+  ],
+  "requiredFixtures": ["straight ridge-face-foot-ground stack","outer-left/right headland corners","inner-left/right alcove corners","corner-to-ridge-and-face continuation","map-edge-and-map-corner clipping","multiple document.tileSize values"],
+  "prohibitions": ["no universal anchor default","no alpha-derived crop","no scale inference from 64px source","no TER-007 decomposition","no collision inference from art"],
+  "governance": {"sourceAssetsChanged":false,"plannerChanged":false,"runtimeChanged":false,"assetBindingsChanged":false,"integrationPerformed":false}
+}

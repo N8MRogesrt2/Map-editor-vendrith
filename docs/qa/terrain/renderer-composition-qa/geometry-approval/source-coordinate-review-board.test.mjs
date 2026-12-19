@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+const d=path.dirname(new URL(import.meta.url).pathname);
+const m=JSON.parse(fs.readFileSync(path.join(d,'TER-SOURCE-COORDINATE-REVIEW-BOARD.json'),'utf8'));
+const svg=fs.readFileSync(path.join(d,'TER-SOURCE-COORDINATE-REVIEW-BOARD.svg'),'utf8');
+test('coordinate board includes all sixteen exact source assets with SHA-256',()=>{assert.equal(m.assets.length,16);assert.ok(m.assets.every(a=>/^[a-f0-9]{64}$/.test(a.sha256)&&a.canvas[0]===64&&a.canvas[1]===64));});
+test('grid is a source-coordinate aid and center marks are not anchor approvals',()=>{assert.equal(m.grid.stepSourcePixels,8);assert.equal(m.grid.displayScale,4);assert.match(m.status,/NOT_ANCHOR_APPROVAL/);assert.match(svg,/guides are measurement references, NOT approved anchors\/crops/);});
+test('TER-007 remains four opaque source composites',()=>{const c=m.assets.filter(a=>a.role.includes('TER-007'));assert.equal(c.length,4);assert.ok(c.every(a=>a.alpha==='opaque'));});
+test('no geometry or integration authority is implied',()=>{assert.ok(m.prohibitions.includes('no crop approval'));assert.ok(m.prohibitions.includes('no TER-007 decomposition'));});

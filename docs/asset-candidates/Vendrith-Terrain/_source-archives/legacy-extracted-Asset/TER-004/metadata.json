@@ -1,0 +1,393 @@
+{
+  "project": "Vendrith Map Asset Pack",
+  "asset_id": "TER-004",
+  "asset_name": "Grass Edge / Cliff Top Transition",
+  "version": "1.0",
+  "revision": "qa-revision2",
+  "revision_type": "ARCHIVE_INTEGRITY_RECONCILIATION",
+  "supersedes_documentation_of": {
+    "previous_revision_archive": {
+      "filename": "TER-004-grass-edge-cliff-top-v1-qa-revision1.zip",
+      "workspace_bytes": 128567,
+      "workspace_sha256": "1d94a732848dc5435637d6be04715ae2e70d50e057d6aa982b405d248b0adc57",
+      "external_repackaged_observation": {
+        "reported_bytes": 129106,
+        "reported_sha256_prefix": "956bb6a4...",
+        "note": "External repackaged container variant not present in sandbox /mnt/data; payload hashes match workspace binary."
+      }
+    },
+    "initial_candidate_archive": {
+      "filename": "TER-004-grass-edge-cliff-top-v1.zip",
+      "workspace_bytes": 132130,
+      "workspace_sha256": "7fc342c2233fd718686d2d32f1f0b8810f9a8f1a7ce658c20017821d866c8c15",
+      "external_repackaged_observation": {
+        "reported_bytes": 119353,
+        "reported_sha256_prefix": "b537b92d...",
+        "note": "External DEFLATE-recompressed container variant (~119 KB) not present in sandbox /mnt/data; workspace binary uses ZIP_STORED (compress_type=0, 132,130 bytes) with identical internal payloads."
+      }
+    }
+  },
+  "status": "CANDIDATE — ARCHIVE INTEGRITY RECONCILIATION COMPLETE — AWAITING OWNER REVIEW",
+  "repository_integration": "NOT_INTEGRATED",
+  "asset_preservation": {
+    "png_assets_modified": false,
+    "byte_for_byte_identical_to_v1": true,
+    "verified_png_count": 7
+  },
+  "native_resolution": [
+    64,
+    64
+  ],
+  "format": "PNG",
+  "color_mode": "RGBA",
+  "bit_depth": 8,
+  "alpha_mode": "opaque",
+  "art_style": "HD top-down pixel art with vertical cliff face readability",
+  "palette": {
+    "total_colors": 16,
+    "grass_colors_from_VMA_GRASS_003": [
+      [
+        8,
+        33,
+        11
+      ],
+      [
+        22,
+        42,
+        19
+      ],
+      [
+        12,
+        49,
+        17
+      ],
+      [
+        18,
+        67,
+        23
+      ],
+      [
+        29,
+        78,
+        25
+      ],
+      [
+        25,
+        87,
+        30
+      ],
+      [
+        34,
+        110,
+        38
+      ],
+      [
+        47,
+        134,
+        48
+      ]
+    ],
+    "dirt_colors_from_TER_003_V4": [
+      [
+        52,
+        33,
+        20
+      ],
+      [
+        68,
+        44,
+        27
+      ],
+      [
+        84,
+        55,
+        34
+      ],
+      [
+        98,
+        65,
+        40
+      ],
+      [
+        112,
+        76,
+        47
+      ],
+      [
+        126,
+        88,
+        56
+      ],
+      [
+        142,
+        104,
+        68
+      ],
+      [
+        156,
+        122,
+        86
+      ]
+    ]
+  },
+  "references_read_only": {
+    "VMA-GRASS-003": {
+      "archive_filename": "VMA-GRASS-003.zip",
+      "archive_bytes": 56844,
+      "archive_sha256": "6926873d679d35e419cff8ce3bf2aaeac4aec350de82326479fdd0a3b18f8477",
+      "v1_metadata_match": true,
+      "primary_payloads": {
+        "VMA-GRASS-003/grass_base.png": {
+          "bytes": 5048,
+          "sha256": "97682afaae999f282d06047b590d0725accb484c3c9735827a58291a8f573a32"
+        },
+        "VMA-GRASS-003/SHA256SUMS.txt": {
+          "bytes": 271,
+          "sha256": "30a182c2953f6930c72bc924aa202a5db7680947ac32fd9590b32b4489a41845"
+        }
+      }
+    },
+    "TER-003": {
+      "revision": "v4",
+      "synthesis_archive": {
+        "filename": "TER-003-dirt-cliff-face-v4.zip",
+        "structure": "flat_root",
+        "bytes": 53905,
+        "sha256": "ced0ff731be8beab17cbfb30b3df9972159d65049f6032a1c135df02334ee290"
+      },
+      "repackaged_wrapper_archive": {
+        "filename": "TER-003-dirt-cliff-face-v4.zip.zip",
+        "structure": "nested_root_directory (TER-003-dirt-cliff-face-v4.zip/)",
+        "bytes": 49247,
+        "sha256": "0671e6a6208667506cb59390227114ac5c9f6a11c9695226f125048ffe6f0aeb"
+      },
+      "external_audit_reference_note": "TER-003-dirt-cliff-face-v4-qa-revision1.zip is not present in sandbox /mnt/data (external owner-side archive filename). Both workspace archives above contain identical internal payload files (SHA256SUMS.txt = de0781522c2a49b5baa30ec3a775c80da0e0f08ba3ba16fca09ec4802217f915).",
+      "primary_payloads": {
+        "dirt_cliff_face_A_v4.png": {
+          "bytes": 1546,
+          "sha256": "fa0c6d81a2738edc174e7326b079ff2f1128a48a99015bc8089284d58d29eb53"
+        },
+        "dirt_cliff_face_B_v4.png": {
+          "bytes": 1701,
+          "sha256": "baa3ac5ab5ff474a6f3cb24b82aabf623069143962a7e1a346c2c1258709d238"
+        },
+        "dirt_cliff_face_C_v4.png": {
+          "bytes": 1871,
+          "sha256": "b48ce454545585bba191557ce475beef6d5ee041c893192125e648b47b655774"
+        },
+        "dirt_cliff_face_D_v4.png": {
+          "bytes": 1732,
+          "sha256": "aa91957329845e13a902b673857b994bee2b1ad816a05c6bc7a9a62b39e5e195"
+        },
+        "SHA256SUMS.txt": {
+          "bytes": 560,
+          "sha256": "de0781522c2a49b5baa30ec3a775c80da0e0f08ba3ba16fca09ec4802217f915"
+        }
+      }
+    },
+    "TER-002": {
+      "revision": "v2",
+      "flat_archive": {
+        "filename": "TER-002-dirt-base-v2.zip",
+        "structure": "flat_root",
+        "bytes": 30372,
+        "sha256": "1583b1e1d9afad3882cda4d069e12a12913ffcbcfd50711b2aef9e497902ab83"
+      },
+      "audited_wrapper_archive": {
+        "filename": "TER-002-dirt-base-v2.zip.zip",
+        "structure": "nested_root_directory (TER-002-dirt-base-v2.zip/)",
+        "bytes": 28511,
+        "sha256": "91994fd6cd64f9d9136f148d746b926445f524689c405b3516a9dbcf40f6c7cf"
+      },
+      "discrepancy_cause": "Container repackaging difference only: TER-002-dirt-base-v2.zip.zip wraps the flat archive contents inside a top-level TER-002-dirt-base-v2.zip/ directory with re-compressed ZIP headers. All 7 internal payload files are 100% byte-for-byte identical across both archives.",
+      "primary_payloads": {
+        "dirt_base_v2.png": {
+          "bytes": 2459,
+          "sha256": "c5ffea87b4dd5515801a49a2e6ee43c4bc5413e1acd952a13ad4499e43dddfc9"
+        },
+        "SHA256SUMS.txt": {
+          "bytes": 273,
+          "sha256": "7500c3ac70ae71fa3bd12709c7311aaf416c981cbe0e477b0ec1a86ac006635e"
+        }
+      }
+    }
+  },
+  "pixel_provenance_y0_to_y7": {
+    "reference_tile": "VMA-GRASS-003/grass_base.png",
+    "reference_tile_sha256": "97682afaae999f282d06047b590d0725accb484c3c9735827a58291a8f573a32",
+    "provenance_classification": "Visually derived from the grass reference palette and texture grammar (row y=0 is 100.00% pixel-identical [64/64 px] across all variants; rows y=1..7 incorporate x=0/63 horizontal seam harmonization and variant-specific tuft variation in y=5..7)",
+    "variants": {
+      "TER-004-A.png": {
+        "identical_pixels": 475,
+        "different_pixels": 37,
+        "total_pixels": 512,
+        "similarity_pct": 92.77,
+        "row_y0_identical": "64/64 (100.00%)",
+        "mean_rgb_delta_all_512": 1.2,
+        "max_channel_delta": 61
+      },
+      "TER-004-B.png": {
+        "identical_pixels": 407,
+        "different_pixels": 105,
+        "total_pixels": 512,
+        "similarity_pct": 79.49,
+        "row_y0_identical": "64/64 (100.00%)",
+        "mean_rgb_delta_all_512": 3.44,
+        "max_channel_delta": 85
+      },
+      "TER-004-C.png": {
+        "identical_pixels": 420,
+        "different_pixels": 92,
+        "total_pixels": 512,
+        "similarity_pct": 82.03,
+        "row_y0_identical": "64/64 (100.00%)",
+        "mean_rgb_delta_all_512": 3.11,
+        "max_channel_delta": 67
+      },
+      "TER-004-D.png": {
+        "identical_pixels": 425,
+        "different_pixels": 87,
+        "total_pixels": 512,
+        "similarity_pct": 83.01,
+        "row_y0_identical": "64/64 (100.00%)",
+        "mean_rgb_delta_all_512": 2.67,
+        "max_channel_delta": 85
+      }
+    }
+  },
+  "variants": {
+    "TER-004-A.png": "Balanced turf ridge overhang with natural staggered soil strata",
+    "TER-004-B.png": "Deep overhanging grass clumps with vertical soil fissures and embedded pebbles",
+    "TER-004-C.png": "Eroded upper soil notch with cloddy cliff slope",
+    "TER-004-D.png": "Wind-swept feathery grass blade fringe with pocketed erosion hollows"
+  },
+  "deliverables": {
+    "TER-004-A.png": {
+      "resolution": "64x64",
+      "width": 64,
+      "height": 64,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bit_depth": "8-bit per channel",
+      "unique_colors": 16,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "opacity": "fully opaque (255..255)",
+      "bytes": 3599,
+      "sha256": "a6288244d0682263ff267b016b3dab691a36450074ba7d324e4673f542910436"
+    },
+    "TER-004-B.png": {
+      "resolution": "64x64",
+      "width": 64,
+      "height": 64,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bit_depth": "8-bit per channel",
+      "unique_colors": 16,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "opacity": "fully opaque (255..255)",
+      "bytes": 3721,
+      "sha256": "7874f4a2583763410778740858d0d6d39082fd56a196c7dff2857df8b4896604"
+    },
+    "TER-004-C.png": {
+      "resolution": "64x64",
+      "width": 64,
+      "height": 64,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bit_depth": "8-bit per channel",
+      "unique_colors": 16,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "opacity": "fully opaque (255..255)",
+      "bytes": 3672,
+      "sha256": "3f9e89c647955dd879afcd79fcba9b00f058d35b65920f2bb5621aa9982a0beb"
+    },
+    "TER-004-D.png": {
+      "resolution": "64x64",
+      "width": 64,
+      "height": 64,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bit_depth": "8-bit per channel",
+      "unique_colors": 16,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "opacity": "fully opaque (255..255)",
+      "bytes": 3812,
+      "sha256": "d7aed42325edb34b5df0ae8bc3fd1b5a18e8c18cf3d198e8df9178473a80493d"
+    },
+    "preview_3x3.png": {
+      "resolution": "192x192",
+      "width": 192,
+      "height": 192,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bit_depth": "8-bit per channel",
+      "unique_colors": 16,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "opacity": "fully opaque (255..255)",
+      "bytes": 17286,
+      "sha256": "e54ff17ddc425966d7a23c6313418be403702da61684abfe11fcfae9f50e7cec"
+    },
+    "preview_5x5.png": {
+      "resolution": "320x320",
+      "width": 320,
+      "height": 320,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bit_depth": "8-bit per channel",
+      "unique_colors": 16,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "opacity": "fully opaque (255..255)",
+      "bytes": 33333,
+      "sha256": "f8f1d890b8407f97155faad0ab569c88fe897d2fa5cc454b85a06b8dcfcc0d17"
+    },
+    "variant_comparison.png": {
+      "resolution": "512x320",
+      "width": 512,
+      "height": 320,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bit_depth": "8-bit per channel",
+      "unique_colors": 16,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "opacity": "fully opaque (255..255)",
+      "bytes": 48976,
+      "sha256": "dcc8cceca9a052edc2a364504ea4b281d06432f6eadb1bd009afcc90b9a5aea5"
+    }
+  },
+  "archive_integrity_reconciliation": {
+    "reconciliation_report": "archive_integrity_reconciliation.md",
+    "workspace_candidate_v1": {
+      "filename": "TER-004-grass-edge-cliff-top-v1.zip",
+      "bytes": 132130,
+      "sha256": "7fc342c2233fd718686d2d32f1f0b8810f9a8f1a7ce658c20017821d866c8c15",
+      "compression_method": "ZIP_STORED (0)",
+      "entry_count": 12,
+      "payload_file_count": 11,
+      "uncompressed_payload_bytes": 130100,
+      "zip_testzip_result": "None (PASS)"
+    },
+    "workspace_qa_revision1": {
+      "filename": "TER-004-grass-edge-cliff-top-v1-qa-revision1.zip",
+      "bytes": 128567,
+      "sha256": "1d94a732848dc5435637d6be04715ae2e70d50e057d6aa982b405d248b0adc57",
+      "compression_method": "ZIP_DEFLATED (8) for files; ZIP_STORED (0) for root dir",
+      "entry_count": 14,
+      "payload_file_count": 13,
+      "uncompressed_payload_bytes": 153039,
+      "zip_testzip_result": "None (PASS)"
+    },
+    "root_cause_summary": [
+      "Container-level SHA-256 and byte sizes depend on ZIP compression method (ZIP_STORED vs ZIP_DEFLATED), entry timestamps, UNIX external attributes, entry ordering, and re-archiving wrappers.",
+      "Workspace TER-004-grass-edge-cliff-top-v1.zip (132,130 bytes, SHA-256 7fc342c2233fd718686d2d32f1f0b8810f9a8f1a7ce658c20017821d866c8c15) stores all 11 files uncompressed (ZIP_STORED). Re-compressing those exact 11 files with ZIP_DEFLATED yields ~119,017–119,353 bytes depending on directory entry and ZIP tool metadata, explaining the external 119,353-byte (b537b92d...) observation.",
+      "Workspace TER-004-grass-edge-cliff-top-v1-qa-revision1.zip (128,567 bytes, SHA-256 1d94a732848dc5435637d6be04715ae2e70d50e057d6aa982b405d248b0adc57) uses ZIP_DEFLATED across 13 payload files. Re-packaging by an external archive utility with OS timestamps/attributes yields ~129,106 bytes, explaining the external 129,106-byte (956bb6a4...) observation.",
+      "All 7 PNG assets are 100% byte-for-byte identical across v1.0 and qa-revision1."
+    ]
+  }
+}

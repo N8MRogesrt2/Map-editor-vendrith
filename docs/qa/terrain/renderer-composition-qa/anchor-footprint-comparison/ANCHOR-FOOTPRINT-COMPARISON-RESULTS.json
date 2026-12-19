@@ -1,0 +1,3588 @@
+{
+  "contractId": "VMA-TER-ANCHOR-COMPARISON-001",
+  "status": "HARNESS_READY_SYMBOLIC_COMPARISON_ONLY",
+  "stagingOnly": true,
+  "tileSizeProbes": [
+    16,
+    32,
+    48,
+    64
+  ],
+  "tileSizeProbePolicy": "coverage probes only; not defaults and not evidence of approved scale",
+  "modelIds": [
+    "CELL_ORIGIN",
+    "FEATURE_BOUNDARY",
+    "FEATURE_BOUNDS"
+  ],
+  "fixtureIds": [
+    "STRAIGHT_RIDGE_FACE_FOOT",
+    "OUTER_LEFT",
+    "OUTER_RIGHT",
+    "INNER_LEFT",
+    "INNER_RIGHT",
+    "CORNER_TO_STRAIGHT_CONTINUATION",
+    "CLIFF_AT_MAP_EDGE",
+    "CLIFF_AT_MAP_CORNER"
+  ],
+  "totalComparisons": 96,
+  "decision": "NO_MODEL_SELECTED",
+  "numericGeometryAssigned": false,
+  "sourceAssetsModified": false,
+  "plannerModified": false,
+  "runtimeModified": false,
+  "integrationPerformed": false,
+  "comparisons": [
+    {
+      "fixtureId": "STRAIGHT_RIDGE_FACE_FOOT",
+      "topology": "straight-stack",
+      "mapPosition": "interior",
+      "joins": [
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 16,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "STRAIGHT_RIDGE_FACE_FOOT",
+      "topology": "straight-stack",
+      "mapPosition": "interior",
+      "joins": [
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 16,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "feature-boundary.CLIFF_RIDGE_TOP.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-boundary.CLIFF_FACE.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "feature-boundary.CLIFF_FOOT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "STRAIGHT_RIDGE_FACE_FOOT",
+      "topology": "straight-stack",
+      "mapPosition": "interior",
+      "joins": [
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 16,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "feature-bounds.CLIFF_RIDGE_TOP.origin",
+          "boundsRef": "feature-bounds.CLIFF_RIDGE_TOP.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-bounds.CLIFF_FACE.origin",
+          "boundsRef": "feature-bounds.CLIFF_FACE.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "feature-bounds.CLIFF_FOOT.origin",
+          "boundsRef": "feature-bounds.CLIFF_FOOT.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "STRAIGHT_RIDGE_FACE_FOOT",
+      "topology": "straight-stack",
+      "mapPosition": "interior",
+      "joins": [
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 32,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "STRAIGHT_RIDGE_FACE_FOOT",
+      "topology": "straight-stack",
+      "mapPosition": "interior",
+      "joins": [
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 32,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "feature-boundary.CLIFF_RIDGE_TOP.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-boundary.CLIFF_FACE.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "feature-boundary.CLIFF_FOOT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "STRAIGHT_RIDGE_FACE_FOOT",
+      "topology": "straight-stack",
+      "mapPosition": "interior",
+      "joins": [
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 32,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "feature-bounds.CLIFF_RIDGE_TOP.origin",
+          "boundsRef": "feature-bounds.CLIFF_RIDGE_TOP.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-bounds.CLIFF_FACE.origin",
+          "boundsRef": "feature-bounds.CLIFF_FACE.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "feature-bounds.CLIFF_FOOT.origin",
+          "boundsRef": "feature-bounds.CLIFF_FOOT.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "STRAIGHT_RIDGE_FACE_FOOT",
+      "topology": "straight-stack",
+      "mapPosition": "interior",
+      "joins": [
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 48,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "STRAIGHT_RIDGE_FACE_FOOT",
+      "topology": "straight-stack",
+      "mapPosition": "interior",
+      "joins": [
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 48,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "feature-boundary.CLIFF_RIDGE_TOP.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-boundary.CLIFF_FACE.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "feature-boundary.CLIFF_FOOT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "STRAIGHT_RIDGE_FACE_FOOT",
+      "topology": "straight-stack",
+      "mapPosition": "interior",
+      "joins": [
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 48,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "feature-bounds.CLIFF_RIDGE_TOP.origin",
+          "boundsRef": "feature-bounds.CLIFF_RIDGE_TOP.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-bounds.CLIFF_FACE.origin",
+          "boundsRef": "feature-bounds.CLIFF_FACE.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "feature-bounds.CLIFF_FOOT.origin",
+          "boundsRef": "feature-bounds.CLIFF_FOOT.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "STRAIGHT_RIDGE_FACE_FOOT",
+      "topology": "straight-stack",
+      "mapPosition": "interior",
+      "joins": [
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 64,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "STRAIGHT_RIDGE_FACE_FOOT",
+      "topology": "straight-stack",
+      "mapPosition": "interior",
+      "joins": [
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 64,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "feature-boundary.CLIFF_RIDGE_TOP.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-boundary.CLIFF_FACE.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "feature-boundary.CLIFF_FOOT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "STRAIGHT_RIDGE_FACE_FOOT",
+      "topology": "straight-stack",
+      "mapPosition": "interior",
+      "joins": [
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 64,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "feature-bounds.CLIFF_RIDGE_TOP.origin",
+          "boundsRef": "feature-bounds.CLIFF_RIDGE_TOP.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-bounds.CLIFF_FACE.origin",
+          "boundsRef": "feature-bounds.CLIFF_FACE.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "feature-bounds.CLIFF_FOOT.origin",
+          "boundsRef": "feature-bounds.CLIFF_FOOT.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "OUTER_LEFT",
+      "topology": "outer-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 16,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "OUTER_LEFT",
+      "topology": "outer-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 16,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-boundary.CLIFF_CORNER_OUTER_LEFT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "OUTER_LEFT",
+      "topology": "outer-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 16,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-bounds.CLIFF_CORNER_OUTER_LEFT.origin",
+          "boundsRef": "feature-bounds.CLIFF_CORNER_OUTER_LEFT.rectangle",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "OUTER_LEFT",
+      "topology": "outer-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 32,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "OUTER_LEFT",
+      "topology": "outer-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 32,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-boundary.CLIFF_CORNER_OUTER_LEFT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "OUTER_LEFT",
+      "topology": "outer-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 32,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-bounds.CLIFF_CORNER_OUTER_LEFT.origin",
+          "boundsRef": "feature-bounds.CLIFF_CORNER_OUTER_LEFT.rectangle",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "OUTER_LEFT",
+      "topology": "outer-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 48,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "OUTER_LEFT",
+      "topology": "outer-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 48,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-boundary.CLIFF_CORNER_OUTER_LEFT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "OUTER_LEFT",
+      "topology": "outer-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 48,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-bounds.CLIFF_CORNER_OUTER_LEFT.origin",
+          "boundsRef": "feature-bounds.CLIFF_CORNER_OUTER_LEFT.rectangle",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "OUTER_LEFT",
+      "topology": "outer-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 64,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "OUTER_LEFT",
+      "topology": "outer-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 64,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-boundary.CLIFF_CORNER_OUTER_LEFT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "OUTER_LEFT",
+      "topology": "outer-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 64,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-bounds.CLIFF_CORNER_OUTER_LEFT.origin",
+          "boundsRef": "feature-bounds.CLIFF_CORNER_OUTER_LEFT.rectangle",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "OUTER_RIGHT",
+      "topology": "outer-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 16,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "OUTER_RIGHT",
+      "topology": "outer-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 16,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-boundary.CLIFF_CORNER_OUTER_RIGHT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "OUTER_RIGHT",
+      "topology": "outer-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 16,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-bounds.CLIFF_CORNER_OUTER_RIGHT.origin",
+          "boundsRef": "feature-bounds.CLIFF_CORNER_OUTER_RIGHT.rectangle",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "OUTER_RIGHT",
+      "topology": "outer-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 32,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "OUTER_RIGHT",
+      "topology": "outer-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 32,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-boundary.CLIFF_CORNER_OUTER_RIGHT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "OUTER_RIGHT",
+      "topology": "outer-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 32,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-bounds.CLIFF_CORNER_OUTER_RIGHT.origin",
+          "boundsRef": "feature-bounds.CLIFF_CORNER_OUTER_RIGHT.rectangle",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "OUTER_RIGHT",
+      "topology": "outer-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 48,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "OUTER_RIGHT",
+      "topology": "outer-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 48,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-boundary.CLIFF_CORNER_OUTER_RIGHT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "OUTER_RIGHT",
+      "topology": "outer-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 48,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-bounds.CLIFF_CORNER_OUTER_RIGHT.origin",
+          "boundsRef": "feature-bounds.CLIFF_CORNER_OUTER_RIGHT.rectangle",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "OUTER_RIGHT",
+      "topology": "outer-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 64,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "OUTER_RIGHT",
+      "topology": "outer-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 64,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-boundary.CLIFF_CORNER_OUTER_RIGHT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "OUTER_RIGHT",
+      "topology": "outer-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 64,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-bounds.CLIFF_CORNER_OUTER_RIGHT.origin",
+          "boundsRef": "feature-bounds.CLIFF_CORNER_OUTER_RIGHT.rectangle",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "INNER_LEFT",
+      "topology": "inner-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 16,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_INNER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "INNER_LEFT",
+      "topology": "inner-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 16,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_INNER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-boundary.CLIFF_CORNER_INNER_LEFT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "INNER_LEFT",
+      "topology": "inner-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 16,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_INNER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-bounds.CLIFF_CORNER_INNER_LEFT.origin",
+          "boundsRef": "feature-bounds.CLIFF_CORNER_INNER_LEFT.rectangle",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "INNER_LEFT",
+      "topology": "inner-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 32,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_INNER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "INNER_LEFT",
+      "topology": "inner-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 32,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_INNER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-boundary.CLIFF_CORNER_INNER_LEFT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "INNER_LEFT",
+      "topology": "inner-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 32,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_INNER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-bounds.CLIFF_CORNER_INNER_LEFT.origin",
+          "boundsRef": "feature-bounds.CLIFF_CORNER_INNER_LEFT.rectangle",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "INNER_LEFT",
+      "topology": "inner-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 48,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_INNER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "INNER_LEFT",
+      "topology": "inner-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 48,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_INNER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-boundary.CLIFF_CORNER_INNER_LEFT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "INNER_LEFT",
+      "topology": "inner-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 48,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_INNER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-bounds.CLIFF_CORNER_INNER_LEFT.origin",
+          "boundsRef": "feature-bounds.CLIFF_CORNER_INNER_LEFT.rectangle",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "INNER_LEFT",
+      "topology": "inner-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 64,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_INNER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "INNER_LEFT",
+      "topology": "inner-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 64,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_INNER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-boundary.CLIFF_CORNER_INNER_LEFT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "INNER_LEFT",
+      "topology": "inner-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 64,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_INNER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-bounds.CLIFF_CORNER_INNER_LEFT.origin",
+          "boundsRef": "feature-bounds.CLIFF_CORNER_INNER_LEFT.rectangle",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "INNER_RIGHT",
+      "topology": "inner-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 16,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_INNER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "INNER_RIGHT",
+      "topology": "inner-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 16,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_INNER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-boundary.CLIFF_CORNER_INNER_RIGHT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "INNER_RIGHT",
+      "topology": "inner-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 16,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_INNER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-bounds.CLIFF_CORNER_INNER_RIGHT.origin",
+          "boundsRef": "feature-bounds.CLIFF_CORNER_INNER_RIGHT.rectangle",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "INNER_RIGHT",
+      "topology": "inner-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 32,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_INNER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "INNER_RIGHT",
+      "topology": "inner-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 32,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_INNER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-boundary.CLIFF_CORNER_INNER_RIGHT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "INNER_RIGHT",
+      "topology": "inner-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 32,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_INNER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-bounds.CLIFF_CORNER_INNER_RIGHT.origin",
+          "boundsRef": "feature-bounds.CLIFF_CORNER_INNER_RIGHT.rectangle",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "INNER_RIGHT",
+      "topology": "inner-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 48,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_INNER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "INNER_RIGHT",
+      "topology": "inner-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 48,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_INNER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-boundary.CLIFF_CORNER_INNER_RIGHT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "INNER_RIGHT",
+      "topology": "inner-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 48,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_INNER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-bounds.CLIFF_CORNER_INNER_RIGHT.origin",
+          "boundsRef": "feature-bounds.CLIFF_CORNER_INNER_RIGHT.rectangle",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "INNER_RIGHT",
+      "topology": "inner-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 64,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_INNER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "INNER_RIGHT",
+      "topology": "inner-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 64,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_INNER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-boundary.CLIFF_CORNER_INNER_RIGHT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "INNER_RIGHT",
+      "topology": "inner-corner",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "corner-face"
+      ],
+      "tileSizeProbe": 64,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_INNER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-bounds.CLIFF_CORNER_INNER_RIGHT.origin",
+          "boundsRef": "feature-bounds.CLIFF_CORNER_INNER_RIGHT.rectangle",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CORNER_TO_STRAIGHT_CONTINUATION",
+      "topology": "corner-continuation",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 16,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CORNER_TO_STRAIGHT_CONTINUATION",
+      "topology": "corner-continuation",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 16,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-boundary.CLIFF_CORNER_OUTER_LEFT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "feature-boundary.CLIFF_RIDGE_TOP.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-boundary.CLIFF_FACE.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "feature-boundary.CLIFF_FOOT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CORNER_TO_STRAIGHT_CONTINUATION",
+      "topology": "corner-continuation",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 16,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-bounds.CLIFF_CORNER_OUTER_LEFT.origin",
+          "boundsRef": "feature-bounds.CLIFF_CORNER_OUTER_LEFT.rectangle",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "feature-bounds.CLIFF_RIDGE_TOP.origin",
+          "boundsRef": "feature-bounds.CLIFF_RIDGE_TOP.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-bounds.CLIFF_FACE.origin",
+          "boundsRef": "feature-bounds.CLIFF_FACE.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "feature-bounds.CLIFF_FOOT.origin",
+          "boundsRef": "feature-bounds.CLIFF_FOOT.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CORNER_TO_STRAIGHT_CONTINUATION",
+      "topology": "corner-continuation",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 32,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CORNER_TO_STRAIGHT_CONTINUATION",
+      "topology": "corner-continuation",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 32,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-boundary.CLIFF_CORNER_OUTER_LEFT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "feature-boundary.CLIFF_RIDGE_TOP.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-boundary.CLIFF_FACE.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "feature-boundary.CLIFF_FOOT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CORNER_TO_STRAIGHT_CONTINUATION",
+      "topology": "corner-continuation",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 32,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-bounds.CLIFF_CORNER_OUTER_LEFT.origin",
+          "boundsRef": "feature-bounds.CLIFF_CORNER_OUTER_LEFT.rectangle",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "feature-bounds.CLIFF_RIDGE_TOP.origin",
+          "boundsRef": "feature-bounds.CLIFF_RIDGE_TOP.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-bounds.CLIFF_FACE.origin",
+          "boundsRef": "feature-bounds.CLIFF_FACE.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "feature-bounds.CLIFF_FOOT.origin",
+          "boundsRef": "feature-bounds.CLIFF_FOOT.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CORNER_TO_STRAIGHT_CONTINUATION",
+      "topology": "corner-continuation",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 48,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CORNER_TO_STRAIGHT_CONTINUATION",
+      "topology": "corner-continuation",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 48,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-boundary.CLIFF_CORNER_OUTER_LEFT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "feature-boundary.CLIFF_RIDGE_TOP.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-boundary.CLIFF_FACE.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "feature-boundary.CLIFF_FOOT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CORNER_TO_STRAIGHT_CONTINUATION",
+      "topology": "corner-continuation",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 48,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-bounds.CLIFF_CORNER_OUTER_LEFT.origin",
+          "boundsRef": "feature-bounds.CLIFF_CORNER_OUTER_LEFT.rectangle",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "feature-bounds.CLIFF_RIDGE_TOP.origin",
+          "boundsRef": "feature-bounds.CLIFF_RIDGE_TOP.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-bounds.CLIFF_FACE.origin",
+          "boundsRef": "feature-bounds.CLIFF_FACE.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "feature-bounds.CLIFF_FOOT.origin",
+          "boundsRef": "feature-bounds.CLIFF_FOOT.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CORNER_TO_STRAIGHT_CONTINUATION",
+      "topology": "corner-continuation",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 64,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CORNER_TO_STRAIGHT_CONTINUATION",
+      "topology": "corner-continuation",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 64,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-boundary.CLIFF_CORNER_OUTER_LEFT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "feature-boundary.CLIFF_RIDGE_TOP.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-boundary.CLIFF_FACE.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "feature-boundary.CLIFF_FOOT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CORNER_TO_STRAIGHT_CONTINUATION",
+      "topology": "corner-continuation",
+      "mapPosition": "interior",
+      "joins": [
+        "corner-ridge",
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 64,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_LEFT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-bounds.CLIFF_CORNER_OUTER_LEFT.origin",
+          "boundsRef": "feature-bounds.CLIFF_CORNER_OUTER_LEFT.rectangle",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "feature-bounds.CLIFF_RIDGE_TOP.origin",
+          "boundsRef": "feature-bounds.CLIFF_RIDGE_TOP.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-bounds.CLIFF_FACE.origin",
+          "boundsRef": "feature-bounds.CLIFF_FACE.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "feature-bounds.CLIFF_FOOT.origin",
+          "boundsRef": "feature-bounds.CLIFF_FOOT.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CLIFF_AT_MAP_EDGE",
+      "topology": "edge-termination",
+      "mapPosition": "edge",
+      "joins": [
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 16,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CLIFF_AT_MAP_EDGE",
+      "topology": "edge-termination",
+      "mapPosition": "edge",
+      "joins": [
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 16,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "feature-boundary.CLIFF_RIDGE_TOP.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-boundary.CLIFF_FACE.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "feature-boundary.CLIFF_FOOT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CLIFF_AT_MAP_EDGE",
+      "topology": "edge-termination",
+      "mapPosition": "edge",
+      "joins": [
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 16,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "feature-bounds.CLIFF_RIDGE_TOP.origin",
+          "boundsRef": "feature-bounds.CLIFF_RIDGE_TOP.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-bounds.CLIFF_FACE.origin",
+          "boundsRef": "feature-bounds.CLIFF_FACE.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "feature-bounds.CLIFF_FOOT.origin",
+          "boundsRef": "feature-bounds.CLIFF_FOOT.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CLIFF_AT_MAP_EDGE",
+      "topology": "edge-termination",
+      "mapPosition": "edge",
+      "joins": [
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 32,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CLIFF_AT_MAP_EDGE",
+      "topology": "edge-termination",
+      "mapPosition": "edge",
+      "joins": [
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 32,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "feature-boundary.CLIFF_RIDGE_TOP.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-boundary.CLIFF_FACE.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "feature-boundary.CLIFF_FOOT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CLIFF_AT_MAP_EDGE",
+      "topology": "edge-termination",
+      "mapPosition": "edge",
+      "joins": [
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 32,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "feature-bounds.CLIFF_RIDGE_TOP.origin",
+          "boundsRef": "feature-bounds.CLIFF_RIDGE_TOP.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-bounds.CLIFF_FACE.origin",
+          "boundsRef": "feature-bounds.CLIFF_FACE.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "feature-bounds.CLIFF_FOOT.origin",
+          "boundsRef": "feature-bounds.CLIFF_FOOT.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CLIFF_AT_MAP_EDGE",
+      "topology": "edge-termination",
+      "mapPosition": "edge",
+      "joins": [
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 48,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CLIFF_AT_MAP_EDGE",
+      "topology": "edge-termination",
+      "mapPosition": "edge",
+      "joins": [
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 48,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "feature-boundary.CLIFF_RIDGE_TOP.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-boundary.CLIFF_FACE.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "feature-boundary.CLIFF_FOOT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CLIFF_AT_MAP_EDGE",
+      "topology": "edge-termination",
+      "mapPosition": "edge",
+      "joins": [
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 48,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "feature-bounds.CLIFF_RIDGE_TOP.origin",
+          "boundsRef": "feature-bounds.CLIFF_RIDGE_TOP.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-bounds.CLIFF_FACE.origin",
+          "boundsRef": "feature-bounds.CLIFF_FACE.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "feature-bounds.CLIFF_FOOT.origin",
+          "boundsRef": "feature-bounds.CLIFF_FOOT.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CLIFF_AT_MAP_EDGE",
+      "topology": "edge-termination",
+      "mapPosition": "edge",
+      "joins": [
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 64,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CLIFF_AT_MAP_EDGE",
+      "topology": "edge-termination",
+      "mapPosition": "edge",
+      "joins": [
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 64,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "feature-boundary.CLIFF_RIDGE_TOP.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-boundary.CLIFF_FACE.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "feature-boundary.CLIFF_FOOT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CLIFF_AT_MAP_EDGE",
+      "topology": "edge-termination",
+      "mapPosition": "edge",
+      "joins": [
+        "ridge-face",
+        "face-foot"
+      ],
+      "tileSizeProbe": 64,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_RIDGE_TOP",
+          "assetFamily": "TER-004",
+          "anchorRef": "feature-bounds.CLIFF_RIDGE_TOP.origin",
+          "boundsRef": "feature-bounds.CLIFF_RIDGE_TOP.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-bounds.CLIFF_FACE.origin",
+          "boundsRef": "feature-bounds.CLIFF_FACE.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FOOT",
+          "assetFamily": "TER-005",
+          "anchorRef": "feature-bounds.CLIFF_FOOT.origin",
+          "boundsRef": "feature-bounds.CLIFF_FOOT.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CLIFF_AT_MAP_CORNER",
+      "topology": "corner-termination",
+      "mapPosition": "corner",
+      "joins": [
+        "corner-face"
+      ],
+      "tileSizeProbe": 16,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CLIFF_AT_MAP_CORNER",
+      "topology": "corner-termination",
+      "mapPosition": "corner",
+      "joins": [
+        "corner-face"
+      ],
+      "tileSizeProbe": 16,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-boundary.CLIFF_CORNER_OUTER_RIGHT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-boundary.CLIFF_FACE.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CLIFF_AT_MAP_CORNER",
+      "topology": "corner-termination",
+      "mapPosition": "corner",
+      "joins": [
+        "corner-face"
+      ],
+      "tileSizeProbe": 16,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-bounds.CLIFF_CORNER_OUTER_RIGHT.origin",
+          "boundsRef": "feature-bounds.CLIFF_CORNER_OUTER_RIGHT.rectangle",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-bounds.CLIFF_FACE.origin",
+          "boundsRef": "feature-bounds.CLIFF_FACE.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CLIFF_AT_MAP_CORNER",
+      "topology": "corner-termination",
+      "mapPosition": "corner",
+      "joins": [
+        "corner-face"
+      ],
+      "tileSizeProbe": 32,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CLIFF_AT_MAP_CORNER",
+      "topology": "corner-termination",
+      "mapPosition": "corner",
+      "joins": [
+        "corner-face"
+      ],
+      "tileSizeProbe": 32,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-boundary.CLIFF_CORNER_OUTER_RIGHT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-boundary.CLIFF_FACE.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CLIFF_AT_MAP_CORNER",
+      "topology": "corner-termination",
+      "mapPosition": "corner",
+      "joins": [
+        "corner-face"
+      ],
+      "tileSizeProbe": 32,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-bounds.CLIFF_CORNER_OUTER_RIGHT.origin",
+          "boundsRef": "feature-bounds.CLIFF_CORNER_OUTER_RIGHT.rectangle",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-bounds.CLIFF_FACE.origin",
+          "boundsRef": "feature-bounds.CLIFF_FACE.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CLIFF_AT_MAP_CORNER",
+      "topology": "corner-termination",
+      "mapPosition": "corner",
+      "joins": [
+        "corner-face"
+      ],
+      "tileSizeProbe": 48,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CLIFF_AT_MAP_CORNER",
+      "topology": "corner-termination",
+      "mapPosition": "corner",
+      "joins": [
+        "corner-face"
+      ],
+      "tileSizeProbe": 48,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-boundary.CLIFF_CORNER_OUTER_RIGHT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-boundary.CLIFF_FACE.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CLIFF_AT_MAP_CORNER",
+      "topology": "corner-termination",
+      "mapPosition": "corner",
+      "joins": [
+        "corner-face"
+      ],
+      "tileSizeProbe": 48,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-bounds.CLIFF_CORNER_OUTER_RIGHT.origin",
+          "boundsRef": "feature-bounds.CLIFF_CORNER_OUTER_RIGHT.rectangle",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-bounds.CLIFF_FACE.origin",
+          "boundsRef": "feature-bounds.CLIFF_FACE.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CLIFF_AT_MAP_CORNER",
+      "topology": "corner-termination",
+      "mapPosition": "corner",
+      "joins": [
+        "corner-face"
+      ],
+      "tileSizeProbe": 64,
+      "model": "CELL_ORIGIN",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "logical-cell.top-left",
+          "boundsRef": "source-canvas-unscaled",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CLIFF_AT_MAP_CORNER",
+      "topology": "corner-termination",
+      "mapPosition": "corner",
+      "joins": [
+        "corner-face"
+      ],
+      "tileSizeProbe": 64,
+      "model": "FEATURE_BOUNDARY",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-boundary.CLIFF_CORNER_OUTER_RIGHT.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": false
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-boundary.CLIFF_FACE.landmark",
+          "boundsRef": "role-destination-bounds-unresolved",
+          "numeric": false,
+          "preferredCandidate": true
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    },
+    {
+      "fixtureId": "CLIFF_AT_MAP_CORNER",
+      "topology": "corner-termination",
+      "mapPosition": "corner",
+      "joins": [
+        "corner-face"
+      ],
+      "tileSizeProbe": 64,
+      "model": "FEATURE_BOUNDS",
+      "placements": [
+        {
+          "role": "CLIFF_CORNER_OUTER_RIGHT",
+          "assetFamily": "TER-007",
+          "anchorRef": "feature-bounds.CLIFF_CORNER_OUTER_RIGHT.origin",
+          "boundsRef": "feature-bounds.CLIFF_CORNER_OUTER_RIGHT.rectangle",
+          "numeric": false,
+          "preferredCandidate": true
+        },
+        {
+          "role": "CLIFF_FACE",
+          "assetFamily": "TER-003",
+          "anchorRef": "feature-bounds.CLIFF_FACE.origin",
+          "boundsRef": "feature-bounds.CLIFF_FACE.rectangle",
+          "numeric": false,
+          "preferredCandidate": false
+        }
+      ],
+      "status": "SYMBOLIC_ONLY_BLOCKED_FOR_GEOMETRIC_VERDICT",
+      "blockers": [
+        "source-to-destination scale is not approved",
+        "role-specific source landmark coordinates are not approved or measured",
+        "destination footprint and overhang bounds are unresolved",
+        "edge and corner clip policy is unresolved",
+        "opaque overlap ownership and pixel-level seam tolerances are unresolved"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# SHA-256 manifest — TER-014
+
+No source files have been received. No checksums are available.
+
+Populate this manifest only after the immutable native PNG and any approved deliverables exist. Never insert a placeholder or estimated digest.

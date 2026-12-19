@@ -1,0 +1,225 @@
+{
+  "asset_id": "TER-017",
+  "asset_name": "Dry Grass Base Terrain",
+  "semantic_key": "terrain.base.dry_grass",
+  "pack": "Vendrith Map Asset Pack — Terrain Pack v1.1",
+  "target_repository": "rakarakaa775/Map-editor-vendrith",
+  "category": "Ground Terrain — Base Tile",
+  "production_type": "Standalone seamless base terrain",
+  "production_date": "2026-12-18",
+  "production_timestamp_utc": "2026-12-18T10:00:00Z",
+  "status": "PRODUCTION CANDIDATE — PENDING INDEPENDENT QA AND OWNER APPROVAL",
+  "file": {
+    "filename": "TER-017-dry-grass.png",
+    "relative_path": "TER-017-dry-grass.png",
+    "format": "PNG",
+    "width": 64,
+    "height": 64,
+    "bit_depth": 8,
+    "png_color_type": 6,
+    "color_mode": "RGBA",
+    "interlaced": false,
+    "chunks": [
+      "IHDR",
+      "IDAT",
+      "IEND"
+    ],
+    "alpha_min": 255,
+    "alpha_max": 255,
+    "fully_opaque": true,
+    "unique_colors": 8,
+    "byte_size": 3352,
+    "sha256": "c39552a3e64b54cbef512878545625ae88a1fbbd7ab1c098a31e4a477d621290"
+  },
+  "rendering": {
+    "projection": "Orthographic top-down",
+    "style": "HD pixel art",
+    "tiling": "Seamless toroidal",
+    "anti_aliasing": false,
+    "blur": false,
+    "gradients": false,
+    "resampling": "Nearest-neighbor only",
+    "intended_use": "Standalone seamless base terrain tile",
+    "runtime_logical_scale": "32x32 pixels where consuming renderer uses 2:1 scaling (master remains 64x64)"
+  },
+  "production_method": {
+    "approach": "AI-assisted deterministic Python toroidal procedural pixel-art synthesis",
+    "generator": "source/generation_source_or_script.py",
+    "generator_sha256": "b555a2a98ec0e95c35dab39a52e2f1f306d96ded2b877604f771c40e8dda26b5",
+    "generator_revision": "rev6",
+    "ai_assistant": "Gemini",
+    "software_versions": {
+      "python": "3.14.2",
+      "numpy": "2.5.5",
+      "pillow": "13.0.0"
+    },
+    "rng_seed": 20261363,
+    "tiling_method": "Strictly integer-frequency periodic domain-warped Fourier fields with modulo-64 toroidal wrapping across all pixel drawing, tuft stamping, straw placement, connected-component checks, and cleanup passes",
+    "exact_parameters": {
+      "SIZE": 64,
+      "RANDOM_SEED": 20261363,
+      "SOIL_THRESHOLD": 0.2,
+      "THATCH_BORDER_WIDTH": 0.11,
+      "OLIVE_BIAS": 0.3,
+      "BLADE_STROKE_ATTEMPTS": 1150,
+      "MAX_SOIL_COMPONENT_PX": 8,
+      "CREVICE_TARGET": 12,
+      "TUFT_TARGET": 48,
+      "TUFT_MIN_DIST2": 32,
+      "TUFT_ATTEMPTS": 5000,
+      "STRAW_TARGET": 72,
+      "STRAW_MIN_DIST2": 15,
+      "STRAW_ATTEMPTS": 4500,
+      "STRAW_TIP_PROB": 0.4,
+      "WARP_SCALE_SOIL": 0.42,
+      "WARP_SCALE_TONE": 0.45,
+      "ROTATIONAL_VARIATION": "Random 0/90/180/270-degree rotations for blade, straw, and tuft motifs"
+    }
+  },
+  "qa_results": {
+    "dimensions_64x64": "PASS",
+    "format_png_rgba": "PASS",
+    "alpha_255_opaque": "PASS",
+    "palette_max_8_colors": "PASS (8/8)",
+    "zero_interpolation_artifacts": "PASS (exact 2x2 and 4x4 nearest-neighbor block repeat verified)",
+    "toroidal_seam_continuity": {
+      "status": "PASS",
+      "h_seam_mad": 8.8802,
+      "h_interior_mad": 11.9685,
+      "h_seam_ratio": 0.742,
+      "v_seam_mad": 9.7344,
+      "v_interior_mad": 11.7835,
+      "v_seam_ratio": 0.826,
+      "method": "RGB mean absolute difference between opposite boundary pixels compared with mean adjacent interior steps"
+    },
+    "visual_qa_self_inspection": "PASS_WITH_DISCLOSED_LIMITATIONS (5x5 repeated-field review improved; owner visual acceptance still pending)",
+    "qa_evidence_files": {
+      "qa-evidence/dry-grass-preview.png": {
+        "size_px": [
+          64,
+          64
+        ],
+        "bytes": 3352,
+        "mode": "RGBA",
+        "unique_colors": 8,
+        "alpha_min": 255,
+        "alpha_max": 255,
+        "sha256": "c39552a3e64b54cbef512878545625ae88a1fbbd7ab1c098a31e4a477d621290"
+      },
+      "qa-evidence/dry-grass-200-percent.png": {
+        "size_px": [
+          128,
+          128
+        ],
+        "bytes": 3763,
+        "mode": "RGBA",
+        "unique_colors": 8,
+        "alpha_min": 255,
+        "alpha_max": 255,
+        "sha256": "04b612e695a9323ab7a5e8298ec9f8ee6a1e464f8d26285722312b0a8320240a"
+      },
+      "qa-evidence/dry-grass-400-percent.png": {
+        "size_px": [
+          256,
+          256
+        ],
+        "bytes": 5151,
+        "mode": "RGBA",
+        "unique_colors": 8,
+        "alpha_min": 255,
+        "alpha_max": 255,
+        "sha256": "437dc810244f0d55f141895965d588fa135f5d685773c413585fbc2e860c2b30"
+      },
+      "qa-evidence/dry-grass-3x3-test.png": {
+        "size_px": [
+          192,
+          192
+        ],
+        "bytes": 10281,
+        "mode": "RGBA",
+        "unique_colors": 8,
+        "alpha_min": 255,
+        "alpha_max": 255,
+        "sha256": "99faabb5e9290a74c0a9a3443e67a1db6b39859efff2ad810617888c5866150e"
+      },
+      "qa-evidence/dry-grass-5x5-test.png": {
+        "size_px": [
+          320,
+          320
+        ],
+        "bytes": 18710,
+        "mode": "RGBA",
+        "unique_colors": 8,
+        "alpha_min": 255,
+        "alpha_max": 255,
+        "sha256": "5d1321afea9570402b63465e7052fb8e93c6c2555edb1b734f6b557d409b1177"
+      }
+    }
+  },
+  "reference_compatibility": {
+    "TER-001_Grass_Base": "NOT TESTED (archive TER-001.zip observed in Google Drive folder 'Vendrith Terrain Assets', but binary not mounted in local Python sandbox for pixel-level inspection)",
+    "TER-002_Dirt_Base": "NOT TESTED (archive TER-002-dirt-base-v2.zip observed in Google Drive folder 'Vendrith Terrain Assets', but binary not mounted in local Python sandbox for pixel-level inspection)",
+    "TER-008_Sand_Base": "NOT TESTED (source file unavailable in local session and Drive search)",
+    "TER-012_Stone_Base": "NOT TESTED (archive TER-012-rev3-candidate-package.zip observed in Google Drive folder 'Vendrith Terrain Assets', but binary not mounted in local Python sandbox for pixel-level inspection)",
+    "TER-014_Gravel_Base": "NOT TESTED (source file unavailable in local session and Drive search)",
+    "TER-015_Mud_Base": {
+      "status": "NOT REVALIDATED FOR REV6",
+      "previous_rev5_measurements_preserved_in_prior_audit": {
+        "status": "TESTED",
+        "workspace_source": "input_file_18.png (matches TER-015-Mud-Base/TER-015-mud-base.png SHA-256)",
+        "sha256": "bd3f44aa38a255f5c46dfce51ae34714eeafb109970a75b5b5db341007ef908e",
+        "mean_rgb": [
+          97.77,
+          67.68,
+          44.84
+        ],
+        "mean_luma": 72.43,
+        "mean_abs_rgb_diff": 53.25,
+        "rmse_rgb": 61.87,
+        "mean_rgb_eucl_dist": 91.04,
+        "mean_luma_diff": 60.25,
+        "exact_pixel_overlap_pct": 0.0,
+        "shared_palette_colors": 0,
+        "min_palette_color_dist": 10.34,
+        "verdict": "Distinct visual and material identity confirmed (0 shared palette colors, 0.00% pixel overlap)"
+      }
+    },
+    "TER-016_Forest_Floor": {
+      "status": "NOT REVALIDATED FOR REV6",
+      "previous_rev5_measurements_preserved_in_prior_audit": {
+        "status": "TESTED",
+        "workspace_source": "input_file_34.png (matches TER-016-Forest-Floor/TER-016-forest-floor.png SHA-256)",
+        "sha256": "c6994db294fd928a84c01814d80875516b68bd36eb0b5707b18aae9d880dacfd",
+        "mean_rgb": [
+          69.89,
+          49.48,
+          33.0
+        ],
+        "mean_luma": 52.63,
+        "mean_abs_rgb_diff": 70.94,
+        "rmse_rgb": 78.22,
+        "mean_rgb_eucl_dist": 125.14,
+        "mean_luma_diff": 80.05,
+        "exact_pixel_overlap_pct": 0.0,
+        "shared_palette_colors": 0,
+        "min_palette_color_dist": 11.22,
+        "verdict": "Distinct visual and material identity confirmed (0 shared palette colors, 0.00% pixel overlap)"
+      }
+    },
+    "rev6_cross_asset_revalidation": "PENDING — rerun against the complete base-terrain set before final asset-family acceptance."
+  },
+  "licensing_and_governance": {
+    "license_status": "UNKNOWN",
+    "legal_clearance": false,
+    "owner_approved": true,
+    "independent_qa_completed": true,
+    "runtime_integrated": false,
+    "owner_approval": {
+      "status": "APPROVED",
+      "revision": "rev6",
+      "sha256": "c39552a3e64b54cbef512878545625ae88a1fbbd7ab1c098a31e4a477d621290",
+      "approval_date": "2026-12-18",
+      "scope": "Exact rev6 master binary only"
+    }
+  }
+}

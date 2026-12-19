@@ -1,0 +1,71 @@
+{
+  "status": "THREE_FEATURE_ADJACENCY_PATH_CONTRACT_ONLY_NOT_RENDERER_GOLDEN",
+  "placement": "directed source-edge adjacency graph; no common pixel junction, overlap, scale, crop, clipping, or logical cell mapping",
+  "paths": [
+    {
+      "id": "OUTER-LEFT-CORNER-RIDGE-FACE",
+      "features": [
+        "TER-007-A",
+        "TER-004-A",
+        "TER-003-A"
+      ],
+      "steps": [
+        "OUTER-LEFT-CORNER-TO-RIDGE",
+        "RIDGE-TO-FACE"
+      ],
+      "description": "Outer-left authored corner continues horizontally into straight ridge, then vertically into cliff face.",
+      "measuredJoins": [
+        {
+          "id": "OUTER-LEFT-CORNER-TO-RIDGE",
+          "relation": "A right edge → TER-004-A left edge",
+          "meanRgbDelta": 4.703125,
+          "maxChannelDelta": 42,
+          "exactRgbPixels": 40
+        },
+        {
+          "id": "RIDGE-TO-FACE",
+          "relation": "TER-004-A bottom edge → TER-003-A top edge",
+          "meanRgbDelta": 0,
+          "maxChannelDelta": 0,
+          "exactRgbPixels": 64
+        }
+      ]
+    },
+    {
+      "id": "INNER-LEFT-CORNER-RIDGE-FACE",
+      "features": [
+        "TER-007-C",
+        "TER-004-A",
+        "TER-003-A"
+      ],
+      "steps": [
+        "INNER-LEFT-CORNER-TO-RIDGE",
+        "RIDGE-TO-FACE"
+      ],
+      "description": "Inner-left authored corner continues horizontally into straight ridge, then vertically into cliff face.",
+      "measuredJoins": [
+        {
+          "id": "INNER-LEFT-CORNER-TO-RIDGE",
+          "relation": "C right edge → TER-004-A left edge",
+          "meanRgbDelta": 4.0625,
+          "maxChannelDelta": 32,
+          "exactRgbPixels": 41
+        },
+        {
+          "id": "RIDGE-TO-FACE",
+          "relation": "TER-004-A bottom edge → TER-003-A top edge",
+          "meanRgbDelta": 0,
+          "maxChannelDelta": 0,
+          "exactRgbPixels": 64
+        }
+      ]
+    }
+  ],
+  "guards": [
+    "Each path is a chain of two independently documented directed edge joins, not a simultaneous three-way pixel junction.",
+    "TER-007 remains one opaque composite; it is not decomposed or layered with TER-004/003.",
+    "The TER-007-to-TER-004 horizontal relation and TER-004-to-TER-003 vertical relation are separate adjacency edges; this contract does not define a shared renderer anchor or coordinate.",
+    "No logical occupancy, sprite anchor, offset, clipping, occlusion, collision, or walkability is inferred.",
+    "All numeric values are inherited from the source-edge topology metrics; they are not visual acceptance scores."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "stage": "10O",
+  "asset_id": "TER-007",
+  "date": "2026-11-27",
+  "owner_approved_visual_traces": ["A", "B", "C", "D"],
+  "raster_axis_registration": {"positive_x": "east", "positive_y": "south", "source_transform": "none"},
+  "directional_reference": "R1",
+  "source_edge_adjacency": [
+    {"relationship": "outer-headland", "from": "A.right", "to": "B.left", "meaning": "inter-image authored adjacency only"},
+    {"relationship": "inner-alcove", "from": "C.right", "to": "D.left", "meaning": "inter-image authored adjacency only"},
+    {"relationship": "inner-left-to-outer-right", "from": "C.bottom", "to": "B.top", "meaning": "inter-image authored adjacency only"},
+    {"relationship": "inner-right-to-outer-left", "from": "D.bottom", "to": "A.top", "meaning": "inter-image authored adjacency only"}
+  ],
+  "registration": {
+    "V": "OPEN_NO_SOURCE_PIXEL_ATTACHMENT_EVIDENCE",
+    "R_in": "OPEN_NO_SOURCE_EDGE_OR_POLYLINE_BINDING",
+    "R_out": "OPEN_NO_SOURCE_EDGE_OR_POLYLINE_BINDING",
+    "high_ground_source_attachment": "PARTIALLY_CONSTRAINED_WORLD_LEFT_ONLY",
+    "turf_cap_and_side_turf": "SUPPORTING_VISUAL_EVIDENCE_NOT_LOGICAL_BOUNDARY"
+  },
+  "eight_turn_exact_variant_lookup": "OPEN",
+  "renderer_placement": "NOT_AUTHORIZED",
+  "implementation": "NOT_AUTHORIZED"
+}

@@ -1,0 +1,720 @@
+{
+  "date": "2026-11-23",
+  "status": "PASS",
+  "scope": "standalone logical-geometry contract harness; not application/runtime code",
+  "fixtureCount": 5,
+  "validFixtures": [
+    {
+      "id": "FIX-01-single-cell",
+      "valid": true,
+      "cliffEmission": true,
+      "emissionExpectation": true,
+      "errors": []
+    },
+    {
+      "id": "FIX-02-rectangle-3x2",
+      "valid": true,
+      "cliffEmission": true,
+      "emissionExpectation": true,
+      "errors": []
+    },
+    {
+      "id": "FIX-03-L-shape",
+      "valid": true,
+      "cliffEmission": true,
+      "emissionExpectation": true,
+      "errors": []
+    },
+    {
+      "id": "FIX-04-equal-elevation",
+      "valid": true,
+      "cliffEmission": false,
+      "emissionExpectation": false,
+      "errors": []
+    },
+    {
+      "id": "FIX-05-map-edge",
+      "valid": true,
+      "cliffEmission": true,
+      "emissionExpectation": true,
+      "errors": []
+    }
+  ],
+  "orientationProbes": [
+    {
+      "name": "top",
+      "edge": "1,0>0,0",
+      "status": "PASS"
+    },
+    {
+      "name": "right",
+      "edge": "1,1>1,0",
+      "status": "PASS"
+    },
+    {
+      "name": "bottom",
+      "edge": "0,1>1,1",
+      "status": "PASS"
+    },
+    {
+      "name": "left",
+      "edge": "0,0>0,1",
+      "status": "PASS"
+    }
+  ],
+  "negativeProbes": [
+    {
+      "name": "reversed perimeter edge",
+      "status": "PASS"
+    },
+    {
+      "name": "diagonal replacement edge",
+      "status": "PASS"
+    }
+  ],
+  "sharedBoundaryCases": [
+    {
+      "name": "PAIR-01-high-west-low-east",
+      "status": "PASS",
+      "totalUniqueEdges": 7,
+      "sharedEdges": 1,
+      "cliffEdges": 1,
+      "cliffOwners": [
+        "high-west"
+      ]
+    },
+    {
+      "name": "PAIR-02-low-west-high-east",
+      "status": "PASS",
+      "totalUniqueEdges": 7,
+      "sharedEdges": 1,
+      "cliffEdges": 1,
+      "cliffOwners": [
+        "high-east"
+      ]
+    },
+    {
+      "name": "PAIR-03-equal-height",
+      "status": "PASS",
+      "totalUniqueEdges": 7,
+      "sharedEdges": 1,
+      "cliffEdges": 0,
+      "cliffOwners": []
+    },
+    {
+      "name": "JUNCTION-01-one-high-three-low",
+      "status": "PASS",
+      "totalUniqueEdges": 13,
+      "sharedEdges": 3,
+      "cliffEdges": 3,
+      "cliffOwners": [
+        "high-center"
+      ]
+    }
+  ],
+  "complexTopologyCases": [
+    {
+      "name": "JUNCTION-02-four-way-four-features",
+      "status": "PASS",
+      "totalUniqueEdges": 12,
+      "sharedEdges": 4,
+      "cliffEdges": 4,
+      "cliffOwners": [
+        "quad-nw",
+        "quad-se"
+      ]
+    },
+    {
+      "name": "CORNER-ONLY-two-high-features-diagonal",
+      "status": "PASS",
+      "sharedEdges": 0,
+      "rule": "vertex contact is not edge adjacency"
+    },
+    {
+      "name": "CORNER-TOPOLOGY-convex-and-concave-turns",
+      "status": "PASS",
+      "outerConvexTurns": 4,
+      "innerConcaveTurns": 1,
+      "concavePerimeterEdges": 8,
+      "convexPerimeterEdges": 4
+    }
+  ],
+  "ter007MappingVerification": {
+    "status": "PASS",
+    "mapping": {
+      "outerLeft": {
+        "variant": "A",
+        "file": "TER-007-A.png",
+        "role": "outer-left"
+      },
+      "outerRight": {
+        "variant": "B",
+        "file": "TER-007-B.png",
+        "role": "outer-right"
+      },
+      "innerLeft": {
+        "variant": "C",
+        "file": "TER-007-C.png",
+        "role": "inner-left"
+      },
+      "innerRight": {
+        "variant": "D",
+        "file": "TER-007-D.png",
+        "role": "inner-right"
+      }
+    },
+    "sourceHashes": [
+      {
+        "file": "TER-007-A.png",
+        "sha256": "c5dc70f2b052622bfd5d932bf0bcc124603176f1d261e2891f8637aa563a8c7c",
+        "status": "PASS"
+      },
+      {
+        "file": "TER-007-B.png",
+        "sha256": "8c6f9f897b18a099957173ea36b8ec9e106e928d37903cbcaf9feac4cf57080c",
+        "status": "PASS"
+      },
+      {
+        "file": "TER-007-C.png",
+        "sha256": "317058624f7eac6bd47e21f2312a38b5d0fa2d944202de5519b7911e48e9ad48",
+        "status": "PASS"
+      },
+      {
+        "file": "TER-007-D.png",
+        "sha256": "93ddcd9187b95a4115ad5d73fddeb95dec09613a9e20a76ea27a8546e627cf54",
+        "status": "PASS"
+      }
+    ],
+    "forbiddenFallbacks": [
+      "horizontal-flip",
+      "vertical-flip",
+      "90-degree-rotation",
+      "180-degree-rotation",
+      "270-degree-rotation"
+    ],
+    "note": "Exact authored source selection only; no renderer pixels or anchors tested"
+  },
+  "overlayJoinVerification": {
+    "status": "PASS_NUMERIC_EDGE_GATES_VISUAL_REVIEW_PENDING",
+    "ter007CornerJoins": [
+      {
+        "id": "CORNER-JOIN-01",
+        "from": "TER-007-A",
+        "edge": "right",
+        "to": "TER-007-B",
+        "toEdge": "left",
+        "meanRgb": 2.43,
+        "maxChannel": 42,
+        "role": "outer headland"
+      },
+      {
+        "id": "CORNER-JOIN-02",
+        "from": "TER-007-C",
+        "edge": "right",
+        "to": "TER-007-D",
+        "toEdge": "left",
+        "meanRgb": 3.16,
+        "maxChannel": 16,
+        "role": "inner alcove"
+      },
+      {
+        "id": "CORNER-JOIN-03",
+        "from": "TER-007-C",
+        "edge": "bottom",
+        "to": "TER-007-B",
+        "toEdge": "top",
+        "meanRgb": 10.9,
+        "maxChannel": 67,
+        "role": "inner-left to outer-right"
+      },
+      {
+        "id": "CORNER-JOIN-04",
+        "from": "TER-007-D",
+        "edge": "bottom",
+        "to": "TER-007-A",
+        "toEdge": "top",
+        "meanRgb": 12.02,
+        "maxChannel": 77,
+        "role": "inner-right to outer-left"
+      }
+    ],
+    "cornerRidgeJoins": [
+      {
+        "id": "CORNER-RIDGE-01",
+        "corner": "TER-007-A",
+        "edge": "right",
+        "ridge": "TER-004-A",
+        "ridgeEdge": "left",
+        "meanRgb": 4.7
+      },
+      {
+        "id": "CORNER-RIDGE-02",
+        "corner": "TER-007-B",
+        "edge": "left",
+        "ridge": "TER-004-A",
+        "ridgeEdge": "right",
+        "meanRgb": 4.21
+      },
+      {
+        "id": "CORNER-RIDGE-03",
+        "corner": "TER-007-C",
+        "edge": "right",
+        "ridge": "TER-004-A",
+        "ridgeEdge": "left",
+        "meanRgb": 4.06
+      },
+      {
+        "id": "CORNER-RIDGE-04",
+        "corner": "TER-007-D",
+        "edge": "left",
+        "ridge": "TER-004-A",
+        "ridgeEdge": "right",
+        "meanRgb": 4.68
+      }
+    ],
+    "ridgeFaceMeanRgb": [
+      [
+        0,
+        4.47,
+        5.94,
+        11.79
+      ],
+      [
+        4.47,
+        0,
+        3.74,
+        10.45
+      ],
+      [
+        5.94,
+        3.74,
+        0,
+        13.56
+      ],
+      [
+        11.79,
+        10.45,
+        13.56,
+        0
+      ]
+    ],
+    "stackContract": [
+      {
+        "id": "STACK-01-grass-to-ridge",
+        "upper": "VMA-GRASS-003",
+        "lower": "TER-004",
+        "edge": "bottom-to-top",
+        "meanRgb": 14.76,
+        "evidence": "TER-004/seam_diagnostic.md",
+        "status": "DOCUMENTED_BASELINE"
+      },
+      {
+        "id": "STACK-02-ridge-to-face",
+        "upper": "TER-004",
+        "lower": "TER-003",
+        "edge": "bottom-to-top",
+        "meanRgbRange": [
+          0,
+          13.56
+        ],
+        "evidence": "TER-004/seam_diagnostic.md",
+        "status": "DOCUMENTED_16_PAIR_MATRIX"
+      },
+      {
+        "id": "STACK-03-face-to-foot",
+        "upper": "TER-003",
+        "lower": "TER-005",
+        "edge": "bottom-to-top",
+        "meanRgbRange": [
+          5.9583,
+          12.974
+        ],
+        "evidence": "fixtures/ter003-ter005-edge-verification.json",
+        "status": "PASS_ALL_16_NUMERIC_EDGE_GATES"
+      },
+      {
+        "id": "STACK-04-foot-to-lower-dirt",
+        "upper": "TER-005",
+        "lower": "TER-002",
+        "edge": "bottom-to-top",
+        "meanRgb": 0,
+        "evidence": "TER-005/TER-005_seam_diagnostic.md",
+        "status": "DOCUMENTED_EXACT_EDGE_MATCH"
+      }
+    ],
+    "faceFootPixelVerification": {
+      "acceptancePolicy": {
+        "policyId": "VMA-SEAM-01",
+        "status": "OWNER-SET",
+        "meanRgbDeltaMax": 14.76,
+        "alphaDeltaMax": 0,
+        "baseline": "VMA-GRASS-003 native vertical self-tiling mean RGB delta = 14.76",
+        "variantCompatibility": "All 16 TER-003 A-D x TER-005 A-D combinations are allowed; A-D are texture variants, not directional variants.",
+        "maxChannelDelta": "Diagnostic only; not an independent hard gate because natural texture detail can produce local outliers.",
+        "visualReview": "Required for composed-map acceptance; numeric edge pass does not replace visual QA."
+      },
+      "status": "PASS_ALL_16_NUMERIC_EDGE_GATES",
+      "method": "Direct PNG decode using Python standard library (struct+zlib); unfiltered RGBA pixels compared at adjacent boundary scanlines.",
+      "orientation": "TER-003 bottom row y=63 -> TER-005 top row y=0; x=0..63; same left-to-right pixel index.",
+      "dimensions": "64x64 RGBA 8-bit non-interlaced; all 8 source tiles verified opaque.",
+      "metricDefinition": "meanRgbDelta = arithmetic mean of absolute R/G/B channel differences over 64 pixels (192 channel comparisons); mean luminance uses Rec.601 coefficients 0.299/0.587/0.114.",
+      "sourceHashes": {
+        "TER-003-A": "fa0c6d81a2738edc174e7326b079ff2f1128a48a99015bc8089284d58d29eb53",
+        "TER-003-B": "baa3ac5ab5ff474a6f3cb24b82aabf623069143962a7e1a346c2c1258709d238",
+        "TER-003-C": "b48ce454545585bba191557ce475beef6d5ee041c893192125e648b47b655774",
+        "TER-003-D": "aa91957329845e13a902b673857b994bee2b1ad816a05c6bc7a9a62b39e5e195",
+        "TER-005-A": "9f511bc375027cf6ed1b84e2ac4a2adc2bb2114b52272fa028b2502a1c856a50",
+        "TER-005-B": "21bc169b89a3de39db8b17ca74519c6f01e32c34478c5cc5f3df63f7f008efa3",
+        "TER-005-C": "fb9bac3c40c56d332524d751b626d3edc297a239d95e143e4c1b99f262e30da3",
+        "TER-005-D": "d2942161db58e2a0be8d04c3e757460c69f6719c9fc2eecd509c3359de3870c9"
+      },
+      "pairCount": 16,
+      "meanRgbRange": [
+        5.9583,
+        12.974
+      ],
+      "pairs": [
+        {
+          "id": "TER003-A__TER005-A",
+          "upper": "TER-003-A",
+          "lower": "TER-005-A",
+          "meanRgbDelta": 10.2656,
+          "maxChannelDelta": 44,
+          "meanLuminanceDeltaRec601": 10.9867,
+          "maxLuminanceDeltaRec601": 34.437,
+          "meanAlphaDelta": 0,
+          "maxAlphaDelta": 0,
+          "numericEdgeGate": "PASS"
+        },
+        {
+          "id": "TER003-A__TER005-B",
+          "upper": "TER-003-A",
+          "lower": "TER-005-B",
+          "meanRgbDelta": 6.8854,
+          "maxChannelDelta": 32,
+          "meanLuminanceDeltaRec601": 7.3738,
+          "maxLuminanceDeltaRec601": 24.078,
+          "meanAlphaDelta": 0,
+          "maxAlphaDelta": 0,
+          "numericEdgeGate": "PASS"
+        },
+        {
+          "id": "TER003-A__TER005-C",
+          "upper": "TER-003-A",
+          "lower": "TER-005-C",
+          "meanRgbDelta": 7.7656,
+          "maxChannelDelta": 30,
+          "meanLuminanceDeltaRec601": 8.3274,
+          "maxLuminanceDeltaRec601": 22.779,
+          "meanAlphaDelta": 0,
+          "maxAlphaDelta": 0,
+          "numericEdgeGate": "PASS"
+        },
+        {
+          "id": "TER003-A__TER005-D",
+          "upper": "TER-003-A",
+          "lower": "TER-005-D",
+          "meanRgbDelta": 8.8229,
+          "maxChannelDelta": 46,
+          "meanLuminanceDeltaRec601": 9.4161,
+          "maxLuminanceDeltaRec601": 44.604,
+          "meanAlphaDelta": 0,
+          "maxAlphaDelta": 0,
+          "numericEdgeGate": "PASS"
+        },
+        {
+          "id": "TER003-B__TER005-A",
+          "upper": "TER-003-B",
+          "lower": "TER-005-A",
+          "meanRgbDelta": 10.5052,
+          "maxChannelDelta": 30,
+          "meanLuminanceDeltaRec601": 11.2457,
+          "maxLuminanceDeltaRec601": 23.697,
+          "meanAlphaDelta": 0,
+          "maxAlphaDelta": 0,
+          "numericEdgeGate": "PASS"
+        },
+        {
+          "id": "TER003-B__TER005-B",
+          "upper": "TER-003-B",
+          "lower": "TER-005-B",
+          "meanRgbDelta": 5.9583,
+          "maxChannelDelta": 46,
+          "meanLuminanceDeltaRec601": 6.3779,
+          "maxLuminanceDeltaRec601": 34.818,
+          "meanAlphaDelta": 0,
+          "maxAlphaDelta": 0,
+          "numericEdgeGate": "PASS"
+        },
+        {
+          "id": "TER003-B__TER005-C",
+          "upper": "TER-003-B",
+          "lower": "TER-005-C",
+          "meanRgbDelta": 8.6927,
+          "maxChannelDelta": 30,
+          "meanLuminanceDeltaRec601": 9.3233,
+          "maxLuminanceDeltaRec601": 23.697,
+          "meanAlphaDelta": 0,
+          "maxAlphaDelta": 0,
+          "numericEdgeGate": "PASS"
+        },
+        {
+          "id": "TER003-B__TER005-D",
+          "upper": "TER-003-B",
+          "lower": "TER-005-D",
+          "meanRgbDelta": 10.375,
+          "maxChannelDelta": 58,
+          "meanLuminanceDeltaRec601": 11.0832,
+          "maxLuminanceDeltaRec601": 56.045,
+          "meanAlphaDelta": 0,
+          "maxAlphaDelta": 0,
+          "numericEdgeGate": "PASS"
+        },
+        {
+          "id": "TER003-C__TER005-A",
+          "upper": "TER-003-C",
+          "lower": "TER-005-A",
+          "meanRgbDelta": 12.974,
+          "maxChannelDelta": 44,
+          "meanLuminanceDeltaRec601": 13.8943,
+          "maxLuminanceDeltaRec601": 34.22,
+          "meanAlphaDelta": 0,
+          "maxAlphaDelta": 0,
+          "numericEdgeGate": "PASS"
+        },
+        {
+          "id": "TER003-C__TER005-B",
+          "upper": "TER-003-C",
+          "lower": "TER-005-B",
+          "meanRgbDelta": 7.0938,
+          "maxChannelDelta": 46,
+          "meanLuminanceDeltaRec601": 7.5964,
+          "maxLuminanceDeltaRec601": 34.818,
+          "meanAlphaDelta": 0,
+          "maxAlphaDelta": 0,
+          "numericEdgeGate": "PASS"
+        },
+        {
+          "id": "TER003-C__TER005-C",
+          "upper": "TER-003-C",
+          "lower": "TER-005-C",
+          "meanRgbDelta": 9.9115,
+          "maxChannelDelta": 28,
+          "meanLuminanceDeltaRec601": 10.6294,
+          "maxLuminanceDeltaRec601": 23.697,
+          "meanAlphaDelta": 0,
+          "maxAlphaDelta": 0,
+          "numericEdgeGate": "PASS"
+        },
+        {
+          "id": "TER003-C__TER005-D",
+          "upper": "TER-003-C",
+          "lower": "TER-005-D",
+          "meanRgbDelta": 12.1771,
+          "maxChannelDelta": 58,
+          "meanLuminanceDeltaRec601": 13.0168,
+          "maxLuminanceDeltaRec601": 56.045,
+          "meanAlphaDelta": 0,
+          "maxAlphaDelta": 0,
+          "numericEdgeGate": "PASS"
+        },
+        {
+          "id": "TER003-D__TER005-A",
+          "upper": "TER-003-D",
+          "lower": "TER-005-A",
+          "meanRgbDelta": 7.724,
+          "maxChannelDelta": 44,
+          "meanLuminanceDeltaRec601": 8.2614,
+          "maxLuminanceDeltaRec601": 34.437,
+          "meanAlphaDelta": 0,
+          "maxAlphaDelta": 0,
+          "numericEdgeGate": "PASS"
+        },
+        {
+          "id": "TER003-D__TER005-B",
+          "upper": "TER-003-D",
+          "lower": "TER-005-B",
+          "meanRgbDelta": 12.8021,
+          "maxChannelDelta": 60,
+          "meanLuminanceDeltaRec601": 13.7253,
+          "maxLuminanceDeltaRec601": 46.259,
+          "meanAlphaDelta": 0,
+          "maxAlphaDelta": 0,
+          "numericEdgeGate": "PASS"
+        },
+        {
+          "id": "TER003-D__TER005-C",
+          "upper": "TER-003-D",
+          "lower": "TER-005-C",
+          "meanRgbDelta": 11.6823,
+          "maxChannelDelta": 44,
+          "meanLuminanceDeltaRec601": 12.5337,
+          "maxLuminanceDeltaRec601": 34.437,
+          "meanAlphaDelta": 0,
+          "maxAlphaDelta": 0,
+          "numericEdgeGate": "PASS"
+        },
+        {
+          "id": "TER003-D__TER005-D",
+          "upper": "TER-003-D",
+          "lower": "TER-005-D",
+          "meanRgbDelta": 12.0729,
+          "maxChannelDelta": 72,
+          "meanLuminanceDeltaRec601": 12.9073,
+          "maxLuminanceDeltaRec601": 66.785,
+          "meanAlphaDelta": 0,
+          "maxAlphaDelta": 0,
+          "numericEdgeGate": "PASS"
+        }
+      ],
+      "qaDisposition": "Measurements are now available, but no numeric acceptance threshold or approved variant-pair compatibility matrix exists in the source contract. Do not label the seam PASS/FAIL or pixel-continuous until the owner defines acceptance criteria and allowed pairings."
+    },
+    "forbiddenRidgeVerticalStack": {
+      "id": "NEG-STACK-TER004-ON-TER004",
+      "status": "REJECT",
+      "reason": "TER-004 bottom is cliff soil and top is turf; vertical self-stacking is a known directional boundary",
+      "meanRgbRange": [
+        37.82,
+        40.84
+      ]
+    },
+    "sourceIntegrityCounts": {
+      "TER003": 6,
+      "TER004": 7,
+      "TER005": 6,
+      "TER007": 4
+    },
+    "evidenceMode": "TER-003/TER-005 edge pixels independently decoded from native PNG files; other seam values remain cross-checked from existing package reports"
+  },
+  "overlaySourceIntegrity": {
+    "TER003": [
+      {
+        "file": "dirt_cliff_face_A_v4.png",
+        "sha256": "fa0c6d81a2738edc174e7326b079ff2f1128a48a99015bc8089284d58d29eb53",
+        "status": "PASS"
+      },
+      {
+        "file": "dirt_cliff_face_B_v4.png",
+        "sha256": "baa3ac5ab5ff474a6f3cb24b82aabf623069143962a7e1a346c2c1258709d238",
+        "status": "PASS"
+      },
+      {
+        "file": "dirt_cliff_face_C_v4.png",
+        "sha256": "b48ce454545585bba191557ce475beef6d5ee041c893192125e648b47b655774",
+        "status": "PASS"
+      },
+      {
+        "file": "dirt_cliff_face_D_v4.png",
+        "sha256": "aa91957329845e13a902b673857b994bee2b1ad816a05c6bc7a9a62b39e5e195",
+        "status": "PASS"
+      },
+      {
+        "file": "dirt_cliff_face_preview_3x3.png",
+        "sha256": "a03a788bbebdf2c0466a7d588a8386a9c7e881dde580c1d50ab83aed5eebf7a8",
+        "status": "PASS"
+      },
+      {
+        "file": "dirt_cliff_face_preview_5x5.png",
+        "sha256": "5132127224dad241917d9a22400aa7042cfd09acb386ad535eb5233c5134b60c",
+        "status": "PASS"
+      }
+    ],
+    "TER004": [
+      {
+        "file": "TER-004-A.png",
+        "sha256": "a6288244d0682263ff267b016b3dab691a36450074ba7d324e4673f542910436",
+        "status": "PASS"
+      },
+      {
+        "file": "TER-004-B.png",
+        "sha256": "7874f4a2583763410778740858d0d6d39082fd56a196c7dff2857df8b4896604",
+        "status": "PASS"
+      },
+      {
+        "file": "TER-004-C.png",
+        "sha256": "3f9e89c647955dd879afcd79fcba9b00f058d35b65920f2bb5621aa9982a0beb",
+        "status": "PASS"
+      },
+      {
+        "file": "TER-004-D.png",
+        "sha256": "d7aed42325edb34b5df0ae8bc3fd1b5a18e8c18cf3d198e8df9178473a80493d",
+        "status": "PASS"
+      },
+      {
+        "file": "preview_3x3.png",
+        "sha256": "e54ff17ddc425966d7a23c6313418be403702da61684abfe11fcfae9f50e7cec",
+        "status": "PASS"
+      },
+      {
+        "file": "preview_5x5.png",
+        "sha256": "f8f1d890b8407f97155faad0ab569c88fe897d2fa5cc454b85a06b8dcfcc0d17",
+        "status": "PASS"
+      },
+      {
+        "file": "variant_comparison.png",
+        "sha256": "dcc8cceca9a052edc2a364504ea4b281d06432f6eadb1bd009afcc90b9a5aea5",
+        "status": "PASS"
+      }
+    ],
+    "TER005": [
+      {
+        "file": "TER-005-A.png",
+        "sha256": "9f511bc375027cf6ed1b84e2ac4a2adc2bb2114b52272fa028b2502a1c856a50",
+        "status": "PASS"
+      },
+      {
+        "file": "TER-005-B.png",
+        "sha256": "21bc169b89a3de39db8b17ca74519c6f01e32c34478c5cc5f3df63f7f008efa3",
+        "status": "PASS"
+      },
+      {
+        "file": "TER-005-C.png",
+        "sha256": "fb9bac3c40c56d332524d751b626d3edc297a239d95e143e4c1b99f262e30da3",
+        "status": "PASS"
+      },
+      {
+        "file": "TER-005-D.png",
+        "sha256": "d2942161db58e2a0be8d04c3e757460c69f6719c9fc2eecd509c3359de3870c9",
+        "status": "PASS"
+      },
+      {
+        "file": "TER-005_preview_3x3.png",
+        "sha256": "90cc88ee139a5224e266b272c671cd881099583e5d6b225bc81b6a2da7f7b118",
+        "status": "PASS"
+      },
+      {
+        "file": "TER-005_preview_5x5.png",
+        "sha256": "e0a36ecdf854b95a3f99edcdab381f7dabd057b56543e88d60c98e2990174f18",
+        "status": "PASS"
+      }
+    ],
+    "TER007": [
+      {
+        "file": "TER-007-A.png",
+        "sha256": "c5dc70f2b052622bfd5d932bf0bcc124603176f1d261e2891f8637aa563a8c7c",
+        "status": "PASS"
+      },
+      {
+        "file": "TER-007-B.png",
+        "sha256": "8c6f9f897b18a099957173ea36b8ec9e106e928d37903cbcaf9feac4cf57080c",
+        "status": "PASS"
+      },
+      {
+        "file": "TER-007-C.png",
+        "sha256": "317058624f7eac6bd47e21f2312a38b5d0fa2d944202de5519b7911e48e9ad48",
+        "status": "PASS"
+      },
+      {
+        "file": "TER-007-D.png",
+        "sha256": "93ddcd9187b95a4115ad5d73fddeb95dec09613a9e20a76ea27a8546e627cf54",
+        "status": "PASS"
+      }
+    ]
+  },
+  "limitations": [
+    "No app schema, renderer, persistence, MapDocument v1, undo/redo, or browser runtime was changed or exercised.",
+    "This harness validates map-wide geometric edge uniqueness and high-feature ownership for adjacent-cell fixtures, a four-way junction, and diagonal-only corner contact; holes/nested loops and disconnected multi-loop features remain outside scope.",
+    "All 16 TER-003/TER-005 variant pairs pass owner-set VMA-SEAM-01 numeric gates; composed-map visual review remains pending.",
+    "No runtime topology-to-sprite resolver, pixel composition, crop/anchor/clip, or renderer draw-order test was run."
+  ]
+}

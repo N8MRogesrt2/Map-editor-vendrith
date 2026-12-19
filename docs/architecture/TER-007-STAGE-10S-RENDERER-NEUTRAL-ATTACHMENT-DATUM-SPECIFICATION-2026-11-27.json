@@ -1,0 +1,90 @@
+{
+  "stage": "10S",
+  "asset_id": "TER-007",
+  "date": "2026-11-27",
+  "status": "contract-specified-not-instantiable",
+  "contract_kind": "ter007.visual-attachment",
+  "contract_version": "UNASSIGNED",
+  "authority_model": "option-b-topology-owned-vertex-and-rays-with-separate-renderer-neutral-visual-datum",
+  "owner_decision": {
+    "decision": "APPROVED_OPTION_B",
+    "date": "2026-11-27",
+    "scope": "contract-principle-only"
+  },
+  "topology": {
+    "vertex_owner": "authoritative-cliff-topology",
+    "incoming_ray_owner": "authoritative-cliff-topology",
+    "outgoing_ray_owner": "authoritative-cliff-topology",
+    "attachment_identity_candidate": [
+      "ownerFeatureId",
+      "gridVertex",
+      "incomingBoundarySegmentId",
+      "outgoingBoundarySegmentId"
+    ],
+    "identity_candidate_approval": "OPEN",
+    "producer_and_persistence": "OPEN",
+    "unique_incidence_validation_required": true,
+    "fail_closed_on_ambiguous_or_unsupported_topology": true
+  },
+  "raster_basis": {
+    "positive_x": "east",
+    "positive_y": "south",
+    "source_transform": "PROHIBITED"
+  },
+  "source": {
+    "asset_id": "TER-007",
+    "variants": ["A", "B", "C", "D"],
+    "dimensions_px": [64, 64],
+    "format": "RGBA",
+    "source_bounds": { "x": 0, "y": 0, "width": 64, "height": 64 },
+    "crop": "NOT_APPROVED",
+    "rotation": "PROHIBITED",
+    "reflection": "PROHIBITED",
+    "mirroring": "PROHIBITED",
+    "resampling": "NOT_APPROVED",
+    "exact_variant_per_turn": "OPEN",
+    "sha256_evidence": "STAGE_10M"
+  },
+  "turn_matrix": [
+    { "incoming": "E", "outgoing": "N", "class": "convex-outer", "eligible": ["A", "B"], "exact_source": "OPEN" },
+    { "incoming": "E", "outgoing": "S", "class": "concave-inner", "eligible": ["C", "D"], "exact_source": "OPEN" },
+    { "incoming": "W", "outgoing": "N", "class": "concave-inner", "eligible": ["C", "D"], "exact_source": "OPEN" },
+    { "incoming": "W", "outgoing": "S", "class": "convex-outer", "eligible": ["A", "B"], "exact_source": "OPEN" },
+    { "incoming": "N", "outgoing": "E", "class": "concave-inner", "eligible": ["C", "D"], "exact_source": "OPEN" },
+    { "incoming": "N", "outgoing": "W", "class": "convex-outer", "eligible": ["A", "B"], "exact_source": "OPEN" },
+    { "incoming": "S", "outgoing": "E", "class": "convex-outer", "eligible": ["A", "B"], "exact_source": "OPEN" },
+    { "incoming": "S", "outgoing": "W", "class": "concave-inner", "eligible": ["C", "D"], "exact_source": "OPEN" }
+  ],
+  "source_pair_composition": {
+    "status": "NORMATIVE_PAIRED_COMPOSITION",
+    "joins": [
+      "A.right<->B.left",
+      "C.right<->D.left",
+      "C.bottom<->B.top",
+      "D.bottom<->A.top"
+    ],
+    "pair_to_topology_cardinality": "OPEN",
+    "source_edges_are_topology_rays": false
+  },
+  "placement_fields": {
+    "coordinate_space": "OPEN",
+    "anchor_origin": "OPEN",
+    "translation": "OPEN",
+    "scale": "OPEN",
+    "destination_bounds": "OPEN",
+    "composite_footprint": "OPEN",
+    "straight_role_suppression": "OPEN",
+    "overlap_clipping_occlusion": "OPEN",
+    "draw_order": "OPEN",
+    "sampling_policy": "OPEN"
+  },
+  "runtime_gates": {
+    "asset_owner_approval": "OPEN",
+    "license_provenance_clearance": "OPEN",
+    "runtime_eligibility": "NOT_ESTABLISHED",
+    "renderer_golden_qa": "NOT_RUN"
+  },
+  "renderer_placement": "NOT_AUTHORIZED",
+  "implementation": "NOT_AUTHORIZED",
+  "next_stage": "10T-topology-attachment-identity-and-producer-feasibility-audit"
+}

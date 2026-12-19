@@ -1,0 +1,64 @@
+{
+  "asset_id": "TER-016",
+  "asset_name": "Forest Floor Base Terrain",
+  "pack": "Vendrith Map Asset Pack \u2014 Terrain Pack v1.1",
+  "target_repository": "rakarakaa775/Map-editor-vendrith",
+  "category": "Ground Terrain \u2014 Base Tile",
+  "production_date": "2026-12-16",
+  "production_timestamp_utc9": "2026-12-16T03:14:00+09:00",
+  "status": "PRODUCTION CANDIDATE \u2014 PENDING INDEPENDENT QA AND OWNER APPROVAL",
+  "file": {
+    "filename": "TER-016-forest-floor.png",
+    "relative_path": "TER-016-forest-floor.png",
+    "format": "PNG",
+    "width": 64,
+    "height": 64,
+    "color_mode": "RGBA",
+    "alpha_min": 255,
+    "alpha_max": 255,
+    "fully_opaque": true,
+    "unique_colors": 8,
+    "byte_size": 4037,
+    "sha256": "c6994db294fd928a84c01814d80875516b68bd36eb0b5707b18aae9d880dacfd"
+  },
+  "rendering": {
+    "projection": "Orthographic top-down",
+    "style": "HD pixel art",
+    "tiling": "Seamless toroidal",
+    "lighting_direction": "Upper-left consistent directional relief",
+    "intended_use": "Seamless base terrain tile",
+    "runtime_logical_scale": "32x32 pixels where consuming renderer requires 2:1 scaling"
+  },
+  "production_method": {
+    "approach": "AI-assisted deterministic Python procedural pixel-art synthesis",
+    "language_and_libraries": [
+      "Python 3",
+      "NumPy",
+      "Pillow (PIL)"
+    ],
+    "ai_assistant": "Gemini",
+    "source_script": "source/generation_source_or_script.py",
+    "rng_seed": 202612167
+  },
+  "reference_compatibility": {
+    "TER-001_Grass_Base": "NOT TESTED (source file unavailable in local session)",
+    "TER-002_Dirt_Base": "NOT TESTED (source file unavailable in local session)",
+    "TER-008_Sand_Base": "NOT TESTED (source file unavailable in local session)",
+    "TER-012_Stone_Base": "NOT TESTED (source file unavailable in local session)",
+    "TER-014_Gravel_Base": "NOT TESTED (source file unavailable in local session)",
+    "TER-015_Mud_Base": {
+      "status": "TESTED",
+      "source_file": "TER-015-Mud-Base/TER-015-mud-base.png",
+      "sha256": "bd3f44aa38a255f5c46dfce51ae34714eeafb109970a75b5b5db341007ef908e",
+      "mean_abs_rgb_difference": 29.35,
+      "exact_pixel_overlap_percent": 0.0,
+      "verdict": "Distinct visual and material identity confirmed"
+    }
+  },
+  "licensing_and_governance": {
+    "license_status": "UNKNOWN",
+    "legal_clearance": false,
+    "owner_approved": false,
+    "runtime_integrated": false
+  }
+}

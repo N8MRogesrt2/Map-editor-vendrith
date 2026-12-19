@@ -1,0 +1,74 @@
+{
+  "contractId": "VMA-TER-005-002-EDGE-COMPATIBILITY-OBSERVATIONS-001",
+  "status": "ALL_FOUR_TER005_VARIANTS_PIXEL_EXACT_TO_TER002_TOP_EDGE",
+  "method": "Native RGBA source pixels; compare each TER-005 bottom source row y=63 with TER-002-v2 top source row y=0 at matching x indices 0..63; no resampling, offset, rotation, mirroring, crop, or asset edits.",
+  "interpretation": "All four TER-005 bottom rows exactly equal the single TER-002-v2 top row. This confirms source-row pixel equality for this directed edge only; it does not prove rendered seam continuity, authored semantic ownership, placement, collision, walkability, or a renderer geometry contract.",
+  "pairs": [
+    {
+      "foot": "TER-005-A",
+      "ground": "TER-002-v2",
+      "foot_bottom_row_y": 63,
+      "ground_top_row_y": 0,
+      "compared_pixels": 64,
+      "exact_rgba_matches": 64,
+      "exact_match_fraction": 1.0,
+      "mean_rgb_l1_distance_per_channel": 0.0,
+      "max_rgb_l1_distance_per_pixel": 0,
+      "alpha_mismatches": 0,
+      "foot_sha256": "9f511bc375027cf6ed1b84e2ac4a2adc2bb2114b52272fa028b2502a1c856a50",
+      "ground_sha256": "c5ffea87b4dd5515801a49a2e6ee43c4bc5413e1acd952a13ad4499e43dddfc9",
+      "authority": "SOURCE_EDGE_PIXEL_EQUALITY_ONLY_NOT_RENDERER_OR_SEMANTIC_APPROVAL"
+    },
+    {
+      "foot": "TER-005-B",
+      "ground": "TER-002-v2",
+      "foot_bottom_row_y": 63,
+      "ground_top_row_y": 0,
+      "compared_pixels": 64,
+      "exact_rgba_matches": 64,
+      "exact_match_fraction": 1.0,
+      "mean_rgb_l1_distance_per_channel": 0.0,
+      "max_rgb_l1_distance_per_pixel": 0,
+      "alpha_mismatches": 0,
+      "foot_sha256": "21bc169b89a3de39db8b17ca74519c6f01e32c34478c5cc5f3df63f7f008efa3",
+      "ground_sha256": "c5ffea87b4dd5515801a49a2e6ee43c4bc5413e1acd952a13ad4499e43dddfc9",
+      "authority": "SOURCE_EDGE_PIXEL_EQUALITY_ONLY_NOT_RENDERER_OR_SEMANTIC_APPROVAL"
+    },
+    {
+      "foot": "TER-005-C",
+      "ground": "TER-002-v2",
+      "foot_bottom_row_y": 63,
+      "ground_top_row_y": 0,
+      "compared_pixels": 64,
+      "exact_rgba_matches": 64,
+      "exact_match_fraction": 1.0,
+      "mean_rgb_l1_distance_per_channel": 0.0,
+      "max_rgb_l1_distance_per_pixel": 0,
+      "alpha_mismatches": 0,
+      "foot_sha256": "fb9bac3c40c56d332524d751b626d3edc297a239d95e143e4c1b99f262e30da3",
+      "ground_sha256": "c5ffea87b4dd5515801a49a2e6ee43c4bc5413e1acd952a13ad4499e43dddfc9",
+      "authority": "SOURCE_EDGE_PIXEL_EQUALITY_ONLY_NOT_RENDERER_OR_SEMANTIC_APPROVAL"
+    },
+    {
+      "foot": "TER-005-D",
+      "ground": "TER-002-v2",
+      "foot_bottom_row_y": 63,
+      "ground_top_row_y": 0,
+      "compared_pixels": 64,
+      "exact_rgba_matches": 64,
+      "exact_match_fraction": 1.0,
+      "mean_rgb_l1_distance_per_channel": 0.0,
+      "max_rgb_l1_distance_per_pixel": 0,
+      "alpha_mismatches": 0,
+      "foot_sha256": "d2942161db58e2a0be8d04c3e757460c69f6719c9fc2eecd509c3359de3870c9",
+      "ground_sha256": "c5ffea87b4dd5515801a49a2e6ee43c4bc5413e1acd952a13ad4499e43dddfc9",
+      "authority": "SOURCE_EDGE_PIXEL_EQUALITY_ONLY_NOT_RENDERER_OR_SEMANTIC_APPROVAL"
+    }
+  ],
+  "prohibitions": [
+    "do not infer TER-005 A-D to TER-002 variant pairing; TER-002 has one measured v2 source",
+    "do not infer offsets, anchors, scale, crop, destination bounds, clipping, overlap, or renderer placement",
+    "do not infer collision or walkability from artwork",
+    "do not edit or integrate source PNG assets from this measurement"
+  ]
+}

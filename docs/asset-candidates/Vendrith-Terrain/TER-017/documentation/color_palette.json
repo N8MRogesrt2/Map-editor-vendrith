@@ -1,0 +1,205 @@
+{
+  "asset_id": "TER-017",
+  "asset_name": "Dry Grass Base Terrain",
+  "semantic_key": "terrain.base.dry_grass",
+  "target_repository": "rakarakaa775/Map-editor-vendrith",
+  "source_resolution": {
+    "width": 64,
+    "height": 64,
+    "total_pixels": 4096
+  },
+  "color_mode": "RGBA",
+  "alpha_min": 255,
+  "alpha_max": 255,
+  "alpha_verified_opaque": true,
+  "discrete_color_count": 8,
+  "max_allowed_colors": 8,
+  "palette": [
+    {
+      "index": 0,
+      "name": "soil_shadow",
+      "hex": "#4C3C2A",
+      "rgba": [
+        76,
+        60,
+        42,
+        255
+      ],
+      "role": "root occlusion & dry soil micro-fissures",
+      "hsv_deg_pct": [
+        31.8,
+        44.7,
+        29.8
+      ],
+      "relative_luminance_srgb": 0.0494,
+      "luma_bt709_255": 62.1,
+      "pixel_count": 28,
+      "coverage_pct": 0.68
+    },
+    {
+      "index": 1,
+      "name": "dark_dry_soil",
+      "hex": "#6A563C",
+      "rgba": [
+        106,
+        86,
+        60,
+        255
+      ],
+      "role": "compact exposed dry earth pockets",
+      "hsv_deg_pct": [
+        33.9,
+        43.4,
+        41.6
+      ],
+      "relative_luminance_srgb": 0.1005,
+      "luma_bt709_255": 88.37,
+      "pixel_count": 269,
+      "coverage_pct": 6.57
+    },
+    {
+      "index": 2,
+      "name": "thatch_soil",
+      "hex": "#806947",
+      "rgba": [
+        128,
+        105,
+        71,
+        255
+      ],
+      "role": "weathered brown thatch & soil margin transition",
+      "hsv_deg_pct": [
+        35.8,
+        44.5,
+        50.2
+      ],
+      "relative_luminance_srgb": 0.1515,
+      "luma_bt709_255": 107.43,
+      "pixel_count": 583,
+      "coverage_pct": 14.23
+    },
+    {
+      "index": 3,
+      "name": "muted_olive",
+      "hex": "#7C7748",
+      "rgba": [
+        124,
+        119,
+        72,
+        255
+      ],
+      "role": "dormant muted olive grass undertone",
+      "hsv_deg_pct": [
+        54.2,
+        41.9,
+        48.6
+      ],
+      "relative_luminance_srgb": 0.1795,
+      "luma_bt709_255": 116.67,
+      "pixel_count": 281,
+      "coverage_pct": 6.86
+    },
+    {
+      "index": 4,
+      "name": "olive_straw",
+      "hex": "#938751",
+      "rgba": [
+        147,
+        135,
+        81,
+        255
+      ],
+      "role": "weathered olive-ochre grass mid-low tone",
+      "hsv_deg_pct": [
+        49.1,
+        44.9,
+        57.6
+      ],
+      "relative_luminance_srgb": 0.2413,
+      "luma_bt709_255": 133.65,
+      "pixel_count": 1546,
+      "coverage_pct": 37.74
+    },
+    {
+      "index": 5,
+      "name": "muted_ochre",
+      "hex": "#A89458",
+      "rgba": [
+        168,
+        148,
+        88,
+        255
+      ],
+      "role": "primary muted ochre dry grass mat",
+      "hsv_deg_pct": [
+        45.0,
+        47.6,
+        65.9
+      ],
+      "relative_luminance_srgb": 0.3021,
+      "luma_bt709_255": 147.92,
+      "pixel_count": 973,
+      "coverage_pct": 23.75
+    },
+    {
+      "index": 6,
+      "name": "dry_straw",
+      "hex": "#BDA96B",
+      "rgba": [
+        189,
+        169,
+        107,
+        255
+      ],
+      "role": "crisp short dry straw fragments & blades",
+      "hsv_deg_pct": [
+        45.4,
+        43.4,
+        74.1
+      ],
+      "relative_luminance_srgb": 0.4026,
+      "luma_bt709_255": 168.78,
+      "pixel_count": 341,
+      "coverage_pct": 8.33
+    },
+    {
+      "index": 7,
+      "name": "bleached_straw",
+      "hex": "#D0C18C",
+      "rgba": [
+        208,
+        193,
+        140,
+        255
+      ],
+      "role": "restrained pale sun-bleached straw tips",
+      "hsv_deg_pct": [
+        46.8,
+        32.7,
+        81.6
+      ],
+      "relative_luminance_srgb": 0.5344,
+      "luma_bt709_255": 192.36,
+      "pixel_count": 75,
+      "coverage_pct": 1.83
+    }
+  ],
+  "material_group_coverage": {
+    "exposed_dry_soil_and_root_shadow_idx_0_1": {
+      "pixels": 297,
+      "coverage_pct": 7.25
+    },
+    "weathered_thatch_margin_idx_2": {
+      "pixels": 583,
+      "coverage_pct": 14.23
+    },
+    "dry_grass_and_olive_turf_idx_3_4_5": {
+      "pixels": 2800,
+      "coverage_pct": 68.36
+    },
+    "loose_straw_and_sun_bleached_tips_idx_6_7": {
+      "pixels": 416,
+      "coverage_pct": 10.16
+    }
+  }
+}

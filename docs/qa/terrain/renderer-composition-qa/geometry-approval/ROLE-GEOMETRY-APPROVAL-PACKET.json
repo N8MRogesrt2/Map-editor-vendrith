@@ -1,0 +1,24 @@
+{
+  "packetId": "VMA-TER-GEOMETRY-APPROVAL-001",
+  "status": "SOURCE_MEASUREMENTS_VERIFIED_NUMERIC_PLACEMENT_DECISIONS_OPEN",
+  "source": {"canvas": [64,64], "mode": "RGBA", "alpha": [255,255], "primaryAssetCount": 16, "evidencedSourceCrop": {"x":0,"y":0,"width":64,"height":64}},
+  "scaleEvidence": {
+    "TER007Metadata": "64px source art / stated 32px logical cell / nearest-neighbor 2x authoring convention",
+    "otherRoles": "64x64 source dimensions only; no universal destination scale established",
+    "sweepCandidates": [0.5,0.75,1.0],
+    "approvedScale": null
+  },
+  "roles": [
+    {"role":"CLIFF_RIDGE_TOP","asset":"TER-004-A..D","crop":"FULL_SOURCE_CANVAS_EVIDENCED","scale":null,"anchor":null,"offset":null,"destinationBounds":null,"clipPolicy":null},
+    {"role":"CLIFF_FACE","asset":"TER-003-A..D","crop":"FULL_SOURCE_CANVAS_EVIDENCED","scale":null,"anchor":null,"offset":null,"destinationBounds":null,"clipPolicy":null},
+    {"role":"CLIFF_FOOT","asset":"TER-005-A..D","crop":"FULL_SOURCE_CANVAS_EVIDENCED","scale":null,"anchor":null,"offset":null,"destinationBounds":null,"clipPolicy":null},
+    {"role":"CLIFF_CORNER_OUTER_LEFT","asset":"TER-007-A","composite":true,"crop":"FULL_SOURCE_CANVAS_EVIDENCED","scale":null,"anchor":null,"offset":null,"destinationBounds":null,"clipPolicy":null},
+    {"role":"CLIFF_CORNER_OUTER_RIGHT","asset":"TER-007-B","composite":true,"crop":"FULL_SOURCE_CANVAS_EVIDENCED","scale":null,"anchor":null,"offset":null,"destinationBounds":null,"clipPolicy":null},
+    {"role":"CLIFF_CORNER_INNER_LEFT","asset":"TER-007-C","composite":true,"crop":"FULL_SOURCE_CANVAS_EVIDENCED","scale":null,"anchor":null,"offset":null,"destinationBounds":null,"clipPolicy":null},
+    {"role":"CLIFF_CORNER_INNER_RIGHT","asset":"TER-007-D","composite":true,"crop":"FULL_SOURCE_CANVAS_EVIDENCED","scale":null,"anchor":null,"offset":null,"destinationBounds":null,"clipPolicy":null}
+  ],
+  "anchorCandidatesTested": ["TOP_LEFT","TOP_CENTER","TOP_RIGHT","CENTER_LEFT","CENTER","CENTER_RIGHT","BOTTOM_LEFT","BOTTOM_CENTER","BOTTOM_RIGHT"],
+  "ownerApprovedDrawOrderBackToFront": ["GROUND_BASE","CLIFF_FOOT","CLIFF_FACE","CLIFF_RIDGE_TOP","WORLD_OBJECTS","EDITOR_SELECTION_AND_DEBUG"],
+  "openDecisions": ["role-specific anchor attachment", "per-role destination scale", "multi-cell footprint", "TER-007 opaque-composite suppression/overlap", "map-edge clip ownership", "offset and overhang"],
+  "governance": {"sourceAssetsChanged":false,"plannerGeometryValuesAdded":false,"runtimeChanged":false,"bindingsChanged":false,"integrationPerformed":false}
+}

@@ -1,0 +1,12 @@
+67d829128a99dfd44fa79496dc526ee38dae01333f17eb37b4d0d204ed66ecbf  OWNER-APPROVAL-ADDENDUM-2026-12-18.md
+51a2685dc71a8040b7b7bf195470603d014d34e627bcfe45831189cedfd9f4c5  QA-REPORT.md
+80881df8ee403a28921c379038ca09181ec9c3919e17d51a4548bc11634ae2f3  TER-015-mud-base-v3.png
+8cafc7d575af1df9fb3da7ac4a7b0397d0c0bb6e9cbc0acb96fade13ee88d6b0  asset_metadata.json
+fa352fead0a72c5b5c0d5a7ea5a9a3a863d020dc9e1e4d1fe585a2ed0a8fb63c  qa-evidence/SEAMLESS-AND-RENDERER-QA-2026-12-18.md
+debc75283d4cbbbf395b372b249e1b470f6951520d402ccd475c05cc1e7fd9a0  qa-evidence/mud-base-v3-300-percent.png
+4525c20fce3e7f8773c8c342face64be5535739528baba4cd348df730e139aa4  qa-evidence/mud-base-v3-3x3.png
+57b1d21353ef4cec2a546ece9f6d9d9d0fae4b9e1cf27644351aee626243f74e  qa-evidence/mud-base-v3-runtime-32px-3x3-400-percent.png
+da7d22f75c1b7e0a522b1980462af3392c0a79099b6e5a29ebc2076e4fe9aaf1  qa-evidence/mud-base-v3-runtime-32px-3x3.png
+4525c20fce3e7f8773c8c342face64be5535739528baba4cd348df730e139aa4  qa-evidence/mud-base-v3-toroidal-3x3-native.png
+43a8d3334b0a4eef80dd963f3fad08075f9e8524f2f4c5e3a08f13d841a3ba75  qa-evidence/v2-vs-v3-3x3-comparison.png
+87d377cb42a62c58e14d8394931e3da831243007854fe85dac52e01b556bd22f  source/generate_ter015_mud_base_v3.py

@@ -1,0 +1,267 @@
+PRODUCTION PROMPT — TER-017: DRY GRASS BASE TERRAIN
+
+1. PROJECT IDENTITY
+
+You are producing a production candidate for the Vendrith Map Asset Pack — Terrain Pack v1.1.
+
+- Asset ID: TER-017
+- Asset Name: Dry Grass Base Terrain
+- Target Repository: "rakarakaa775/Map-editor-vendrith"
+- Project: Vendrith World
+- Category: Ground Terrain — Base Tile
+- Semantic Key: "terrain.base.dry_grass"
+- Production Type: Standalone seamless base terrain.
+
+This task is the continuation of TER-015 (Mud Base) and TER-016 (Forest Floor).
+
+IMPORTANT: Produce only the TER-017 base terrain. Do not create transition tiles, biome decorations, cliffs, or renderer modifications.
+
+2. VISUAL DESIGN
+
+Create an authentic dry grass ground surface.
+
+The terrain should communicate:
+
+- Dry, weathered grass.
+- Sparse short straw-like grass fragments.
+- Subtle exposed dry soil between grass patches.
+- Small variations in yellow-brown and muted olive tones.
+- Naturally irregular distribution of dry vegetation.
+- Compact, slightly weathered ground material.
+
+Suggested palette:
+
+- Muted ochre.
+- Dry straw yellow.
+- Desaturated golden brown.
+- Muted olive.
+- Dark earthy brown.
+- Small amounts of restrained warm highlights.
+
+Avoid:
+
+- Bright saturated yellow.
+- Lush green grass.
+- Forest leaf litter.
+- Muddy or wet surfaces.
+- Sand dune appearance.
+- Large isolated decorative objects.
+- Repetitive obvious patterns.
+- Strong gradients or artificial lighting effects.
+
+The visual identity must be clearly distinguishable from TER-001 Grass, TER-002 Dirt, TER-008 Sand, TER-012 Stone, TER-014 Gravel, TER-015 Mud, and TER-016 Forest Floor.
+
+3. TECHNICAL SPECIFICATIONS
+
+The primary asset must satisfy:
+
+Parameter| Requirement
+Resolution| 64 × 64 pixels
+Format| PNG
+Color mode| RGBA
+Alpha| 255 throughout
+Palette| Maximum 8 discrete colors
+Style| HD pixel art
+Projection| Orthographic top-down
+Tiling| Seamless toroidal
+Anti-aliasing| Prohibited
+Blur| Prohibited
+Gradients| Prohibited
+Resampling| Nearest-neighbor only
+
+The asset is a 64 × 64 source tile intended for a 32 × 32 logical runtime footprint when the consuming renderer uses 2:1 scaling.
+
+Do not resize the master asset to 32 × 32.
+
+4. SEAMLESS TILING REQUIREMENTS
+
+The image must tile seamlessly in both horizontal and vertical directions.
+
+Requirements:
+
+- Left and right boundaries must wrap seamlessly.
+- Top and bottom boundaries must wrap seamlessly.
+- Corner wrapping must be correct.
+- No visible discontinuities.
+- No obvious repeating clusters.
+- No mirrored-edge artifacts.
+- No artificial border.
+
+Use deterministic toroidal procedural synthesis if appropriate.
+
+If Python is used, preserve the generation script, random seed, dependencies, and exact production parameters.
+
+5. VISUAL QUALITY REQUIREMENTS
+
+The terrain must have convincing natural variation.
+
+Pay particular attention to:
+
+1. Distribution of dry grass fragments.
+2. Balance between exposed soil and vegetation.
+3. Avoidance of obvious repeated motifs.
+4. Pixel-level clarity at native resolution.
+5. Visual consistency at enlarged scales.
+6. Distinction from existing Vendrith terrain assets.
+
+Do not artificially add noise merely to increase visual complexity.
+
+Every pixel must contribute to a coherent terrain material.
+
+6. REQUIRED QA EVIDENCE
+
+Generate and include:
+
+- Native 64 × 64 preview.
+- 200% nearest-neighbor enlargement.
+- 400% nearest-neighbor enlargement.
+- 3 × 3 seamless tiling test.
+- 5 × 5 seamless tiling test.
+
+Verify:
+
+- Exact dimensions.
+- RGBA color mode.
+- Fully opaque alpha.
+- Maximum 8 colors.
+- Toroidal boundary continuity.
+- No unintended transparent pixels.
+- No interpolation artifacts.
+
+Report objective measurements where possible.
+
+Do not claim PASS for any test that has not actually been performed.
+
+7. COMPARISON WITH EXISTING TERRAIN
+
+Compare the candidate visually against existing base terrain references when available:
+
+- TER-001 Grass
+- TER-002 Dirt
+- TER-008 Sand
+- TER-012 Stone
+- TER-014 Gravel
+- TER-015 Mud
+- TER-016 Forest Floor
+
+The purpose is to ensure Dry Grass has its own distinct material identity.
+
+If a reference asset is unavailable, explicitly report NOT TESTED.
+
+Do not fabricate comparison results.
+
+8. REQUIRED SOURCE AND DOCUMENTATION
+
+The production ZIP must contain the following structure:
+
+"TER-017-Dry-Grass-Production-Candidate.zip"
+
+Inside:
+
+"TER-017-Dry-Grass/"
+
+- "TER-017-dry-grass.png"
+- "SHA256SUMS.txt"
+
+"documentation/"
+
+- "README.md"
+- "PRODUCTION-BRIEF.md"
+- "production_report.md"
+- "technical_qa_report.md"
+- "visual_qa_report.md"
+- "asset_metadata.json"
+- "color_palette.json"
+- "PROVENANCE.md"
+- "LICENSE-AND-PROVENANCE-RECORD.md"
+- "OWNER-APPROVAL-RECORD.md"
+- "RELEASE-STATUS.md"
+
+"qa-evidence/"
+
+- "dry-grass-preview.png"
+- "dry-grass-200-percent.png"
+- "dry-grass-400-percent.png"
+- "dry-grass-3x3-test.png"
+- "dry-grass-5x5-test.png"
+
+"source/"
+
+- "original_prompt.txt"
+- "generation_source_or_script.py"
+- "revision_history.md"
+
+Include only files that actually exist. Do not create empty evidence or fabricate production history.
+
+9. METADATA
+
+The metadata must record:
+
+- Asset ID and name.
+- Semantic key.
+- Target repository.
+- Production date and UTC timestamp.
+- Native dimensions.
+- PNG format and RGBA mode.
+- Alpha range.
+- Unique color count.
+- File size.
+- SHA-256.
+- Production method.
+- Generator and software versions.
+- Random seed, if applicable.
+- Tiling method.
+- QA results.
+- License status.
+- Approval status.
+
+Use "UNKNOWN" for unverified license information.
+
+10. GOVERNANCE AND RELEASE STATUS
+
+The initial release classification must be:
+
+"PRODUCTION CANDIDATE — PENDING INDEPENDENT QA AND OWNER APPROVAL"
+
+Do not mark TER-017 as approved.
+
+Do not claim legal clearance or assign a license without explicit authorization.
+
+Do not integrate the asset into runtime production.
+
+11. FINAL PACKAGE VALIDATION
+
+Before delivering:
+
+1. Verify the PNG technically.
+2. Run the seamless tiling tests.
+3. Inspect all preview images.
+4. Validate every SHA-256 entry.
+5. Ensure the ZIP opens successfully.
+6. Ensure there are no missing files.
+7. Ensure documentation matches the actual asset.
+8. Verify the package contains no unrelated assets.
+
+Use ZIP_STORED compression if practical for deterministic preservation.
+
+12. FINAL DELIVERABLE
+
+Provide:
+
+1. "TER-017-Dry-Grass-Production-Candidate.zip"
+2. Production summary.
+3. Technical QA results.
+4. Visual QA results.
+5. SHA-256 of the ZIP.
+6. SHA-256 of the primary PNG.
+7. Any outstanding limitations.
+
+The deliverable must be ready for independent inspection and extraction into:
+
+"docs/asset-candidates/Vendrith-Terrain/TER-017/"
+
+FINAL INSTRUCTION:
+
+Prioritize technical correctness, visual quality, natural material identity, and reproducibility.
+
+Do not sacrifice pixel-art quality to satisfy numerical specifications. If any requirement cannot be met, disclose it explicitly rather than reporting a false PASS.

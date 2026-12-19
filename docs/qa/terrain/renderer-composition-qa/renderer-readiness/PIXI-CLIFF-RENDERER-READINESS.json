@@ -1,0 +1,26 @@
+{
+  "auditDate": "2026-11-23",
+  "repository": "rakarakaa775/World-of-vendrith",
+  "sourceCommit": "ffb9d5b987c16264b33e45a1b36d8239604b4300",
+  "status": "PIXI_GROUND_RENDERER_CONFIRMED_CLIFF_OVERLAY_PATH_ABSENT_GOLDEN_RENDER_BLOCKED",
+  "pixiDependency": "^8.19.0",
+  "activeMapDocumentVersion": 1,
+  "activeLayerKinds": ["ground", "objects", "collision"],
+  "groundTransform": "x * document.tileSize, y * document.tileSize; destination width/height=document.tileSize",
+  "cliffPlacementPlan": "ABSENT",
+  "cliffPixiRenderBranch": "ABSENT",
+  "cliffDrawBand": "ABSENT",
+  "roleAnchorsOffsetsBounds": "UNRESOLVED",
+  "clipOverhangPolicy": "UNRESOLVED",
+  "pixiGoldenImageHarness": "NOT_FOUND_IN_REPOSITORY_TREE",
+  "actualCliffPixiRender": "NOT_RUN",
+  "governance": "STAGING_ONLY_NO_RUNTIME_ASSET_SCHEMA_OR_INTEGRATION_CHANGES",
+  "sourceFiles": {
+    "apps/map-editor/package.json": "93f3ed17c33583c5daf4383c0f62fac62fd68e05",
+    "apps/map-editor/components/pixi-map-canvas.tsx": "3f04c1a9b7c712b15684648e4338125cce3717b2",
+    "apps/map-editor/editor/map-document.ts": "4799404458da776bf4d0c69bb7aa2e3799d9a06d",
+    "apps/map-editor/editor/terrain-renderer.ts": "d9d66eaee4cb4a5a25a6e2e93eeb8b96589a2dc1",
+    "apps/map-editor/editor/terrain-resolver.ts": "NOT_CAPTURED_IN_THIS_AUDIT",
+    "apps/map-editor/editor/terrain-asset-binding.ts": "NOT_CAPTURED_IN_THIS_AUDIT"
+  }
+}

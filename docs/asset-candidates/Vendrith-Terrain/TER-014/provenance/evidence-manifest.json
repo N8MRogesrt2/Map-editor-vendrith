@@ -1,0 +1,87 @@
+{
+  "project": "Vendrith World",
+  "target_repository": "rakarakaa775/Map-editor-vendrith",
+  "asset_id": "TER-014 — Gravel Base Terrain",
+  "audit_date": "2026-12-11",
+  "archive_filename": null,
+  "provenance_files": [
+    {
+      "filename": "docs/asset-candidates/Vendrith-Terrain/TER-014/provenance/conversation-01-original.md",
+      "size_bytes": 1057,
+      "sha256": "c0bccb85b9e76893e5a874a1a4c255b861c1044cdcfdf4d89b3a280d8e944776",
+      "evidence_source": "Prior ChatGPT history identifies the owner-submitted Gemini session and timestamp; verbatim message body/export unavailable in current retrieval.",
+      "completeness_status": "SOURCE_SESSION_IDENTIFIED — VERBATIM_TRANSCRIPT_NOT_RETRIEVED"
+    },
+    {
+      "filename": "docs/asset-candidates/Vendrith-Terrain/TER-014/provenance/conversation-02-original.md",
+      "size_bytes": 1076,
+      "sha256": "bf4e9ae88af6e1def1a7a1f8f732e0fb76fa3ee852d3110795f9043b50043c99",
+      "evidence_source": "Prior ChatGPT history identifies the owner-submitted Gemini session and timestamp; verbatim message body/export unavailable in current retrieval.",
+      "completeness_status": "SOURCE_SESSION_IDENTIFIED — VERBATIM_TRANSCRIPT_NOT_RETRIEVED"
+    },
+    {
+      "filename": "docs/asset-candidates/Vendrith-Terrain/TER-014/provenance/provenance-index.md",
+      "size_bytes": 2047,
+      "sha256": "b3c143ade4cc02b25c740a4d5a4a81ac0a6b59c5c5aa415ec985bbe3bfc1425a",
+      "evidence_source": "Prior ChatGPT conversation history identifying both owner-submitted Gemini sessions and associated deliverables.",
+      "completeness_status": "PARTIAL — SESSION_IDENTITIES_CONFIRMED / VERBATIM_TRANSCRIPTS_UNAVAILABLE"
+    },
+    {
+      "filename": "docs/asset-candidates/Vendrith-Terrain/TER-014/provenance/missing-evidence.md",
+      "size_bytes": 2129,
+      "sha256": "8770d4396b65184cb0d0d6de837abc9d31fb867310da1fe20bd6b533c65aa0f7",
+      "evidence_source": "Prior ChatGPT conversation history plus current source retrieval result.",
+      "completeness_status": "CURRENT_LIMITATION_RECORDED"
+    },
+    {
+      "filename": "docs/asset-candidates/Vendrith-Terrain/TER-014/provenance/evidence-manifest.json",
+      "size_bytes": "self-referential (omitted to prevent hash recursion)",
+      "sha256": "self-referential (omitted to prevent hash recursion)",
+      "evidence_source": "This manifest inventories the TER-014 provenance directory.",
+      "completeness_status": "STRUCTURE_COMPLETE — CONTENT_STATUS_RECORDED"
+    },
+    {
+      "filename": "docs/asset-candidates/Vendrith-Terrain/TER-014/provenance/owner-submitted-chat-evidence.md",
+      "size_bytes": 7823,
+      "sha256": "becc794537f4696dbc0bf7b5c2535b6ce2c809cee9f4f97cb9707c115409edb4",
+      "evidence_source": "Recovered verbatim from TER-014-gravel-base-deliverables-synchronized-v5.zip member TER-014/OWNER-SUBMITTED-CHAT-EVIDENCE-2026-12-11.md.",
+      "completeness_status": "OWNER_SUBMITTED_CHAT_REPORT — NOT ORIGINAL GEMINI TRANSCRIPT"
+    }
+  ],
+  "verified_secondary_artifacts_in_local_workspace": [
+    {
+      "filename": "TER-014-gravel-base-deliverables.zip",
+      "size_bytes": 43852,
+      "sha256": "c203900b8c4be4485832e65e9e826a6c7161a871b1dbc48f57a4a867730a6a7b",
+      "zip_entry_timestamps": "2026-12-11 09:53:46 to 2026-12-11 09:54:38",
+      "role": "Stage 1 candidate deliverable archive (v1.0-cand1, Seed 409)"
+    },
+    {
+      "filename": "TER-014-gravel-base-deliverables-corrected.zip",
+      "size_bytes": 45236,
+      "sha256": "c0e9fd8e9c3d75bf4da68783a5cb7ec0509f92cef3667927e6cd6bb08514314b",
+      "zip_entry_timestamps": "2026-12-11 10:05:50",
+      "role": "Stage 2 corrected candidate deliverable archive (documentation & audit fixes)"
+    },
+    {
+      "filename": "TER-014/TER-014-gravel-base.png",
+      "size_bytes": 5236,
+      "sha256": "0d9b6a059c348f2fda9da419f548f3ced9594a20eb07d86b720ac6e2b951800d",
+      "role": "Primary 64x64 RGBA gravel base tile (byte-identical across both archives)"
+    },
+    {
+      "filename": "TER-014/TER-014-preview.png",
+      "size_bytes": 6632,
+      "sha256": "48586bc5815da1c89a4bcc8494f3a58fcff19cd435383ea7d1978f382acb6be8",
+      "role": "256x256 RGBA 4x preview (byte-identical across both archives)"
+    },
+    {
+      "filename": "TER-014/TER-014-tiling-preview.png",
+      "size_bytes": 18091,
+      "sha256": "990b7b2b42e99d3a41d5a54bc107806c92ff089da9b98c1ae4066d9910b9ca87",
+      "role": "192x192 RGBA 3x3 tiling preview (byte-identical across both archives)"
+    }
+  ],
+  "archive_status": "No standalone provenance ZIP is present in the repository; the provenance package is stored as this directory.",
+  "provenance_directory": "docs/asset-candidates/Vendrith-Terrain/TER-014/provenance"
+}

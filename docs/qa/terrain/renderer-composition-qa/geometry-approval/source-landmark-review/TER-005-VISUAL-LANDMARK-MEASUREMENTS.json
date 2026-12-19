@@ -1,0 +1,272 @@
+{
+  "contractId": "VMA-TER-005-VISUAL-LANDMARK-NOMINATION-001",
+  "status": "OWNER_APPROVED_SOURCE_EDGE_DATUMS_RENDERER_GEOMETRY_PENDING",
+  "date": "2026-11-23",
+  "coordinateConvention": "zero-based source pixel centers; each datum is a horizontal locus of 64 source pixels, not a single anchor point",
+  "visualReview": {
+    "method": "native 64x64 RGBA images reviewed at 8x nearest-neighbor scale with 8-source-pixel grid; no resampling of source assets",
+    "finding": "No unique internal semantic landmark or silhouette boundary is visually isolated across A-D. The two authored connection edges are the only defensible source landmarks.",
+    "reviewImage": ".terrain-transfer-staging/renderer-composition-qa/geometry-approval/source-landmark-review/TER-005-VISUAL-LANDMARK-REVIEW.png"
+  },
+  "logicalOwnership": "Owner-approved Model A derived transition shared across A-D; upper join derives from CliffFeature lower boundary; lower join is constrained by TER-002 lower-ground upper boundary.",
+  "landmarks": [
+    {
+      "name": "FOOT_UPPER_JOIN_EDGE",
+      "meaning": "TER-005 top source edge used for authored face-to-foot continuation",
+      "locus": {
+        "x": [
+          0,
+          63
+        ],
+        "y": 0
+      }
+    },
+    {
+      "name": "FOOT_GROUND_JOIN_EDGE",
+      "meaning": "TER-005 bottom source edge used for authored foot-to-ground continuation",
+      "locus": {
+        "x": [
+          0,
+          63
+        ],
+        "y": 63
+      }
+    }
+  ],
+  "assets": [
+    {
+      "asset": "TER-005-A",
+      "sourcePath": ".terrain-transfer-staging/extracted/Asset/TER-005/TER-005-A.png",
+      "sourceSha256": "9f511bc375027cf6ed1b84e2ac4a2adc2bb2114b52272fa028b2502a1c856a50",
+      "canvas": [
+        64,
+        64
+      ],
+      "alphaValues": [
+        255
+      ],
+      "upperJoin": {
+        "landmark": "FOOT_UPPER_JOIN_EDGE",
+        "sourcePixelLocus": {
+          "x": [
+            0,
+            63
+          ],
+          "y": 0
+        },
+        "pixels": 64,
+        "rowRgbaSha256": "805f734820eb8fb203c2bed311558c188591a34192450652dff207a94347d507",
+        "comparisonEvidence": {
+          "faceVariantsMeasured": 4,
+          "meanRgbL1Min": 7.724,
+          "meanRgbL1Max": 12.974,
+          "alphaDelta": 0,
+          "gate": "VMA-SEAM-01 PASS all 4 pairings"
+        },
+        "pairingSelected": false,
+        "authority": "SOURCE_EDGE_LANDMARK_CANDIDATE_NOT_RENDERER_ANCHOR"
+      },
+      "groundJoin": {
+        "landmark": "FOOT_GROUND_JOIN_EDGE",
+        "sourcePixelLocus": {
+          "x": [
+            0,
+            63
+          ],
+          "y": 63
+        },
+        "pixels": 64,
+        "rowRgbaSha256": "ac8f143e43b6fe8c0e97d94abfe3069a73182c1dd107c04274f5ec51eec18b10",
+        "comparisonEvidence": {
+          "groundAsset": "TER-002-v2",
+          "exactRgbaPixels": 64,
+          "meanRgbL1PerChannel": 0.0,
+          "alphaMismatches": 0
+        },
+        "authority": "SOURCE_EDGE_LANDMARK_CANDIDATE_NOT_RENDERER_ANCHOR"
+      }
+    },
+    {
+      "asset": "TER-005-B",
+      "sourcePath": ".terrain-transfer-staging/extracted/Asset/TER-005/TER-005-B.png",
+      "sourceSha256": "21bc169b89a3de39db8b17ca74519c6f01e32c34478c5cc5f3df63f7f008efa3",
+      "canvas": [
+        64,
+        64
+      ],
+      "alphaValues": [
+        255
+      ],
+      "upperJoin": {
+        "landmark": "FOOT_UPPER_JOIN_EDGE",
+        "sourcePixelLocus": {
+          "x": [
+            0,
+            63
+          ],
+          "y": 0
+        },
+        "pixels": 64,
+        "rowRgbaSha256": "64239271dda7ca7e627bfeaa5588de38f793dd327f4a118ce8a266a9536b95f2",
+        "comparisonEvidence": {
+          "faceVariantsMeasured": 4,
+          "meanRgbL1Min": 5.9583,
+          "meanRgbL1Max": 12.8021,
+          "alphaDelta": 0,
+          "gate": "VMA-SEAM-01 PASS all 4 pairings"
+        },
+        "pairingSelected": false,
+        "authority": "SOURCE_EDGE_LANDMARK_CANDIDATE_NOT_RENDERER_ANCHOR"
+      },
+      "groundJoin": {
+        "landmark": "FOOT_GROUND_JOIN_EDGE",
+        "sourcePixelLocus": {
+          "x": [
+            0,
+            63
+          ],
+          "y": 63
+        },
+        "pixels": 64,
+        "rowRgbaSha256": "ac8f143e43b6fe8c0e97d94abfe3069a73182c1dd107c04274f5ec51eec18b10",
+        "comparisonEvidence": {
+          "groundAsset": "TER-002-v2",
+          "exactRgbaPixels": 64,
+          "meanRgbL1PerChannel": 0.0,
+          "alphaMismatches": 0
+        },
+        "authority": "SOURCE_EDGE_LANDMARK_CANDIDATE_NOT_RENDERER_ANCHOR"
+      }
+    },
+    {
+      "asset": "TER-005-C",
+      "sourcePath": ".terrain-transfer-staging/extracted/Asset/TER-005/TER-005-C.png",
+      "sourceSha256": "fb9bac3c40c56d332524d751b626d3edc297a239d95e143e4c1b99f262e30da3",
+      "canvas": [
+        64,
+        64
+      ],
+      "alphaValues": [
+        255
+      ],
+      "upperJoin": {
+        "landmark": "FOOT_UPPER_JOIN_EDGE",
+        "sourcePixelLocus": {
+          "x": [
+            0,
+            63
+          ],
+          "y": 0
+        },
+        "pixels": 64,
+        "rowRgbaSha256": "da8aa2110ef464450630914be75c5bde60940509b87a51aa295427ee07496d4c",
+        "comparisonEvidence": {
+          "faceVariantsMeasured": 4,
+          "meanRgbL1Min": 7.7656,
+          "meanRgbL1Max": 11.6823,
+          "alphaDelta": 0,
+          "gate": "VMA-SEAM-01 PASS all 4 pairings"
+        },
+        "pairingSelected": false,
+        "authority": "SOURCE_EDGE_LANDMARK_CANDIDATE_NOT_RENDERER_ANCHOR"
+      },
+      "groundJoin": {
+        "landmark": "FOOT_GROUND_JOIN_EDGE",
+        "sourcePixelLocus": {
+          "x": [
+            0,
+            63
+          ],
+          "y": 63
+        },
+        "pixels": 64,
+        "rowRgbaSha256": "ac8f143e43b6fe8c0e97d94abfe3069a73182c1dd107c04274f5ec51eec18b10",
+        "comparisonEvidence": {
+          "groundAsset": "TER-002-v2",
+          "exactRgbaPixels": 64,
+          "meanRgbL1PerChannel": 0.0,
+          "alphaMismatches": 0
+        },
+        "authority": "SOURCE_EDGE_LANDMARK_CANDIDATE_NOT_RENDERER_ANCHOR"
+      }
+    },
+    {
+      "asset": "TER-005-D",
+      "sourcePath": ".terrain-transfer-staging/extracted/Asset/TER-005/TER-005-D.png",
+      "sourceSha256": "d2942161db58e2a0be8d04c3e757460c69f6719c9fc2eecd509c3359de3870c9",
+      "canvas": [
+        64,
+        64
+      ],
+      "alphaValues": [
+        255
+      ],
+      "upperJoin": {
+        "landmark": "FOOT_UPPER_JOIN_EDGE",
+        "sourcePixelLocus": {
+          "x": [
+            0,
+            63
+          ],
+          "y": 0
+        },
+        "pixels": 64,
+        "rowRgbaSha256": "ee29057ba7106a575fc944f50d4ec1534202267daf6dd313280fb0927a6fc471",
+        "comparisonEvidence": {
+          "faceVariantsMeasured": 4,
+          "meanRgbL1Min": 8.8229,
+          "meanRgbL1Max": 12.1771,
+          "alphaDelta": 0,
+          "gate": "VMA-SEAM-01 PASS all 4 pairings"
+        },
+        "pairingSelected": false,
+        "authority": "SOURCE_EDGE_LANDMARK_CANDIDATE_NOT_RENDERER_ANCHOR"
+      },
+      "groundJoin": {
+        "landmark": "FOOT_GROUND_JOIN_EDGE",
+        "sourcePixelLocus": {
+          "x": [
+            0,
+            63
+          ],
+          "y": 63
+        },
+        "pixels": 64,
+        "rowRgbaSha256": "ac8f143e43b6fe8c0e97d94abfe3069a73182c1dd107c04274f5ec51eec18b10",
+        "comparisonEvidence": {
+          "groundAsset": "TER-002-v2",
+          "exactRgbaPixels": 64,
+          "meanRgbL1PerChannel": 0.0,
+          "alphaMismatches": 0
+        },
+        "authority": "SOURCE_EDGE_LANDMARK_CANDIDATE_NOT_RENDERER_ANCHOR"
+      }
+    }
+  ],
+  "ownerDecision": "APPROVED \u2014 2026-11-23. FOOT_UPPER_JOIN_EDGE and FOOT_GROUND_JOIN_EDGE are approved as source-art edge loci for TER-005 A-D. They are not point anchors or destination coordinates.",
+  "prohibitions": [
+    "these edge loci are not point anchors",
+    "do not infer logical feature bounds, destination rectangle, scale, offset, crop, clipping, overlap, collision, or walkability",
+    "do not select a TER-003/TER-005 variant pairing",
+    "no runtime, planner, MapDocument, source PNG, or World-of-vendrith integration changes"
+  ],
+  "ownerDecisionDate": "2026-11-23",
+  "rendererGeometryDisposition": "FEATURE_BOUNDARY OWNER-APPROVED \u2014 2026-11-23. Logical ownership and topology-derived attachment approved; numeric anchor, scale, destination bounds, offsets, clipping, overlap, draw order, and renderer implementation remain pending.",
+  "ownerRendererGeometryDecision": {
+    "model": "FEATURE_BOUNDARY",
+    "status": "OWNER_APPROVED",
+    "date": "2026-11-23",
+    "meaning": "TER-005 placement ownership and attachment are derived from the authoritative CliffFeature topology; both approved source-edge datums constrain one CLIFF_FOOT visual placement.",
+    "doesNotApprove": [
+      "numeric point anchor",
+      "source-to-destination scale",
+      "destination bounds",
+      "offset",
+      "overhang",
+      "clipping",
+      "overlap policy",
+      "numeric z-index",
+      "renderer implementation"
+    ]
+  }
+}
